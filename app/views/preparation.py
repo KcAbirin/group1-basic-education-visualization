@@ -33,7 +33,14 @@ with right:
 
 st.markdown("#### Checks run on the processed file")
 checks = [
-    ("Duplicate region–year keys", "0"),
+    ("Missing values", "732 of 1,547 regional cells are empty because PSA did not publish that indicator for that "
+     "year (e.g. NAT after SY 2016–17, NER before SY 2016–17). They were left empty, not filled in; each chart "
+     "uses only the years that have data."),
+    ("Duplicate records", "0 duplicate region–year keys. Values repeated across the two yearbooks were reconciled "
+     "and kept once."),
+    ("Outliers", "None removed. Net enrolment above 100% (4 values) is kept as published. BARMM is kept, and the "
+     "scatterplot correlation is also reported without it."),
+    ("Normalization", "Z-scores (sample SD) for the 13 indicators, SY 2016–17, in the cluster map only."),
     ("Regions per school year", "17 in every year"),
     ("Yearbook overlap", "539 of 540 identical; 1 difference resolved with the 2022 value"),
     ("Values above 100%", "4 net enrolment values kept as published"),

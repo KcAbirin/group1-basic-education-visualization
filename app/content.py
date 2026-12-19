@@ -6,7 +6,7 @@ TITLE = ("Visualization of Basic Education Participation, Retention and Achievem
 SHORT_TITLE = "Basic Education Across Philippine Regions"
 COURSE = "ITD112 Data Visualization Techniques · ITD105 Big Data Analytics · IT4D"
 GROUP = "Group 1 · Education and Student Academic Performance"
-MEMBERS = ["KC Jane Abirin", "Shirley Mae S. Derong", "Manuel John R. Mabalod", "Alsodais Manungering"]
+MEMBERS = ["Kc Jane Abirin", "Shirley Mae S. Derong", "Manuel John R. Mabalod", "Alsodais Manungering"]
 INSTRUCTOR = "Johnny Logronio Curaza"
 SOURCE = "DepEd data published by PSA, 2019 and 2022 Philippine Statistical Yearbooks (Ch. 10)"
 
@@ -142,8 +142,8 @@ CHARTS = {
                   "both tools.",
         "reading": [
             "Group A is BARMM alone. It sits more than 2 SD below the mean on all three enrolment rates and on "
-            "elementary survival (elementary NER 77.3%, SHS NER 6.0%), yet about 2 SD above the mean on Grade 6 "
-            "NAT (45.3). Its junior high survival (80.9%) is close to average.",
+            "elementary survival (elementary NER 77.3%, SHS NER 6.0%) and about 2.5 SD below on Grade 10 NAT (37.2), "
+            "yet about 2 SD above the mean on Grade 6 NAT (45.3). Its junior high survival (80.9%) is close to average.",
             "Group B (Bicol, Cagayan Valley, Caraga, MIMAROPA, SOCCSKSARGEN, Zamboanga Peninsula) is near the "
             "average on elementary enrolment and survival, below it on junior high survival (79.0%) and "
             "Grade 10 NAT, and above it on Grade 6 NAT (mean 40.5).",
@@ -165,6 +165,43 @@ CLUSTER_NAMES = {
           "Northern Mindanao, Western Visayas",
           "Above-average participation, retention and Grade 10 NAT"),
 }
+
+COLOUR_SCALES = [
+    ("3a · YlGnBu (sequential)",
+     "Light yellow marks the lowest survival rates (about 40%) and dark blue the highest (close to 100%). "
+     "Each cell also prints its value, so colour shows the pattern and the number gives the exact rate. "
+     "Both tools use the same palette, stretched from the lowest value in the grid (39.36) to the highest (100.00)."),
+    ("3b · BrBG (diverging, centred at 0)",
+     "Teal and green mean two indicators rise together across regions (positive ρ); brown means one rises while "
+     "the other falls (negative ρ); near-white means little relationship. The scale is fixed from −1 to +1 so "
+     "the strength of a colour means the same thing in every cell."),
+    ("Cluster map · RdBu (diverging, centred at 0)",
+     "Red cells are above the regional average for that indicator and blue cells below it, in standard "
+     "deviations (z-scores from −3 to +3)."),
+]
+
+STRENGTHS = [
+    ("ggplot2 (R)",
+     ["One grammar for every chart: data, aesthetics and layers, so the four scripts share one structure.",
+      "facet_wrap() split the line plot into island-group panels in one line.",
+      "One theme() call controlled fonts, grid and legend for the whole chart."],
+     ["No built-in clustered heatmap: the cluster map needed pheatmap, which is not a ggplot2 object and is "
+      "styled differently.",
+      "Numbers inside heatmap cells need a separate geom_text() layer and a rule for white text on dark cells.",
+      "pheatmap's PNG output needed the Cairo device to print the en dash in the title."]),
+    ("Seaborn (Python)",
+     ["sns.heatmap(annot=True) and sns.clustermap() produce the annotated heatmap and the cluster map directly.",
+      "Works on pandas DataFrames, and clustering uses SciPy's tested linkage functions.",
+      "Short code for single-panel charts."],
+     ["Multi-panel layouts, shared axes and end-of-line labels needed matplotlib code written by hand.",
+      "Fit lines per school year needed a loop of sns.regplot() calls.",
+      "The cluster map's colour bar overlapped the dendrogram until its position was set manually."]),
+]
+
+SUITABILITY = ("Both tools produced every required chart from the same CSV, with identical correlations and "
+               "cluster groups, so either is suitable for this case study. ggplot2 fit the faceted regional "
+               "trend chart best; Seaborn needed less code for the correlation heatmap and the cluster map. "
+               "Neither was better overall: each was easier for different charts.")
 
 # ---------------------------------------------------------------- R vs Python
 TOOL_ROWS = [

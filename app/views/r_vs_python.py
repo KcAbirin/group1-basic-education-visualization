@@ -41,6 +41,17 @@ for i, (title, body) in enumerate(C.TOOL_NOTES):
     with cols[i % 2]:
         ui.card(ui.esc(title), f'<p class="muted">{ui.esc(body)}</p>')
 
+st.markdown("#### Strengths and limitations")
+cols = st.columns(2, gap="medium")
+for col, (tool, plus, minus) in zip(cols, C.STRENGTHS):
+    with col:
+        ui.card(ui.esc(tool),
+                '<p class="kicker" style="margin:0.2rem 0">Strengths</p><ul style="margin-top:0">'
+                + "".join(f"<li>{ui.esc(x)}</li>" for x in plus) + "</ul>"
+                + '<p class="kicker" style="margin:0.6rem 0 0.2rem;color:var(--down)">Limitations</p><ul style="margin-top:0">'
+                + "".join(f"<li>{ui.esc(x)}</li>" for x in minus) + "</ul>")
+ui.takeaway(C.SUITABILITY, "Suitability for this case study")
+
 st.markdown("#### Same chart, two tools")
 pick = st.segmented_control("Chart", ["Scatterplot", "Line plot", "Heatmap 3a", "Heatmap 3b", "Cluster map"],
                             default="Scatterplot")

@@ -91,6 +91,12 @@ section[data-testid="stSidebar"] > div {{ background:var(--surface); border-righ
 
 /* widgets */
 [data-baseweb="select"] > div {{ background:var(--surface2) !important; border-color:var(--border) !important; color:var(--text) !important; }}
+[data-testid="stSelectbox"] [role="group"], [data-testid="stSelectbox"] [data-baseweb="select"] div {{ background-color:var(--surface2) !important;
+  border-color:var(--border) !important; }}
+[data-testid="stSelectbox"] input {{ color:var(--text) !important; -webkit-text-fill-color:var(--text); }}
+[data-testid="stSelectbox"] svg {{ color:var(--muted); fill:var(--muted); }}
+[role="listbox"] {{ background:var(--surface) !important; }}
+[role="option"] {{ color:var(--text) !important; }}
 [data-baseweb="select"] svg {{ fill:var(--muted); }}
 [data-baseweb="popover"] ul, [data-baseweb="popover"] [role="listbox"] {{ background:var(--surface) !important; }}
 [data-baseweb="popover"] li {{ color:var(--text) !important; }}
@@ -118,6 +124,8 @@ button[data-variant="segmented_control"] p, button[data-variant="pills"] p {{ co
 [data-testid="stPills"] button[kind="pillsActive"] {{ background:var(--accent); color:var(--bg); border-color:var(--accent); }}
 [data-testid="stPills"] button p {{ color:inherit; }}
 hr {{ border-color:var(--border) !important; }}
+.stApp [data-testid="stMarkdownContainer"] code {{ background:var(--surface2) !important; color:var(--accent2) !important;
+  border-radius:6px; padding:0.05rem 0.35rem; }}
 
 /* components */
 .kicker {{ color:var(--accent); font-size:0.75rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; margin-bottom:0.35rem; }}

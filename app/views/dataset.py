@@ -26,7 +26,9 @@ with c1:
 the PSA errata page, transcribed to CSV (<code>data/raw/psy2019/</code>).</p>
 <p><b>2022 Philippine Statistical Yearbook</b>, Tables 10.2b, 10.3a, 10.3b, 10.4 and 10.5, the original Excel files
 (<code>data/raw/psy2022/</code>).</p>
-<p class="muted">Raw tables are wide: one column per school year and sex, with headers, notes and footnotes.</p>""")
+<p class="muted">Raw tables are wide: one column per school year and sex, with headers, notes and footnotes.</p>
+<p>Dataset URL: <a href="https://psa.gov.ph/philippine-statistical-yearbook" target="_blank" style="color:var(--accent)">psa.gov.ph/philippine-statistical-yearbook</a>
+and the 2019 errata page, <a href="https://psa.gov.ph/content/errata-2019-philippine-statistical-yearbook-psy" target="_blank" style="color:var(--accent)">psa.gov.ph/content/errata-2019-philippine-statistical-yearbook-psy</a></p>""")
 with c2:
     ui.card("Processed dataset (clean)", """
 <p><code>group1_education_wide.csv</code>: 126 rows × 16 columns, both sexes, one row per region and school year.
@@ -71,9 +73,15 @@ st.markdown(f'<div class="card"><div class="cov" style="grid-template-columns:15
 
 st.markdown("#### Data dictionary")
 dic = labels.rename(columns={"column": "Column", "label": "Meaning", "short_label": "Chart label", "group": "Group"})
+dic["Type"] = "float (2 decimals)"
 dic["Unit"] = ["% of school-age population"] * 3 + ["% of a starting cohort reaching the final grade"] * 2 + \
               ["mean percentage score (MPS)"] * 8
-ui.html_table(dic[["Column", "Group", "Meaning", "Chart label", "Unit"]], wrap_cols=("Meaning", "Unit"))
+import pandas as pd
+ids = pd.DataFrame([("region", "Identifier", "Region name as published (ARMM/BARMM merged)", "", "text"),
+                    ("is_national", "Identifier", "True for the Philippines (national) row", "", "boolean"),
+                    ("school_year", "Identifier", "School year, e.g. 2016-2017", "", "text")],
+                   columns=["Column", "Group", "Meaning", "Unit", "Type"])
+ui.html_table(pd.concat([ids, dic[["Column", "Group", "Meaning", "Unit", "Type"]]]), wrap_cols=("Meaning", "Unit"))
 
 st.markdown("#### Browse the processed data")
 f1, f2 = st.columns([1.3, 2])
