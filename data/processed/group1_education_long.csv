@@ -1,0 +1,1839 @@
+region,school_year,indicator,sex,value_pct,source_table,is_national
+ARMM/BARMM,2014-2015,nat_g10_english,total,41.54,PSY 2019 Table 10.9,False
+ARMM/BARMM,2014-2015,nat_g10_mathematics,total,43.13,PSY 2019 Table 10.9,False
+ARMM/BARMM,2014-2015,nat_g10_overall,total,41.07,PSY 2019 Table 10.9,False
+ARMM/BARMM,2014-2015,nat_g10_science,total,37.02,PSY 2019 Table 10.9,False
+ARMM/BARMM,2014-2015,nat_g6_english,total,64.86,PSY 2019 Table 10.8,False
+ARMM/BARMM,2014-2015,nat_g6_mathematics,total,60.84,PSY 2019 Table 10.8,False
+ARMM/BARMM,2014-2015,nat_g6_overall,total,59.64,PSY 2019 Table 10.8,False
+ARMM/BARMM,2014-2015,nat_g6_science,total,55.42,PSY 2019 Table 10.8,False
+ARMM/BARMM,2015-2016,csr_elementary,female,42.27,PSY 2019 Table 10.4,False
+ARMM/BARMM,2015-2016,csr_elementary,male,36.4,PSY 2019 Table 10.4,False
+ARMM/BARMM,2015-2016,csr_elementary,total,39.36,PSY 2019 Table 10.4,False
+ARMM/BARMM,2015-2016,csr_jhs,female,75.08,PSY 2019 Table 10.5,False
+ARMM/BARMM,2015-2016,csr_jhs,male,71.8,PSY 2019 Table 10.5,False
+ARMM/BARMM,2015-2016,csr_jhs,total,73.66,PSY 2019 Table 10.5,False
+ARMM/BARMM,2015-2016,nat_g6_english,total,43.74,PSY 2019 Table 10.8,False
+ARMM/BARMM,2015-2016,nat_g6_mathematics,total,38.35,PSY 2019 Table 10.8,False
+ARMM/BARMM,2015-2016,nat_g6_overall,total,45.32,PSY 2019 Table 10.8,False
+ARMM/BARMM,2015-2016,nat_g6_science,total,39.76,PSY 2019 Table 10.8,False
+ARMM/BARMM,2016-2017,csr_elementary,female,70.91,PSY 2019 Table 10.4,False
+ARMM/BARMM,2016-2017,csr_elementary,male,64.63,PSY 2019 Table 10.4,False
+ARMM/BARMM,2016-2017,csr_elementary,total,67.83,PSY 2019 Table 10.4,False
+ARMM/BARMM,2016-2017,csr_jhs,female,82.2,PSY 2019 Table 10.5,False
+ARMM/BARMM,2016-2017,csr_jhs,male,79.16,PSY 2019 Table 10.5,False
+ARMM/BARMM,2016-2017,csr_jhs,total,80.88,PSY 2019 Table 10.5,False
+ARMM/BARMM,2016-2017,nat_g10_english,total,39.73,PSY 2019 Table 10.9,False
+ARMM/BARMM,2016-2017,nat_g10_mathematics,total,35.24,PSY 2019 Table 10.9,False
+ARMM/BARMM,2016-2017,nat_g10_overall,total,37.15,PSY 2019 Table 10.9,False
+ARMM/BARMM,2016-2017,nat_g10_science,total,31.46,PSY 2019 Table 10.9,False
+ARMM/BARMM,2016-2017,nat_g6_english,total,47.01,PSY 2019 Table 10.8,False
+ARMM/BARMM,2016-2017,nat_g6_mathematics,total,38.46,PSY 2019 Table 10.8,False
+ARMM/BARMM,2016-2017,nat_g6_overall,total,45.32,PSY 2019 Table 10.8,False
+ARMM/BARMM,2016-2017,nat_g6_science,total,34.84,PSY 2019 Table 10.8,False
+ARMM/BARMM,2016-2017,ner_elementary,female,80.79,PSY 2019 Table 10.2,False
+ARMM/BARMM,2016-2017,ner_elementary,male,73.86,PSY 2019 Table 10.2,False
+ARMM/BARMM,2016-2017,ner_elementary,total,77.29,PSY 2019 Table 10.2,False
+ARMM/BARMM,2016-2017,ner_jhs,female,38.09,PSY 2019 Table 10.3a,False
+ARMM/BARMM,2016-2017,ner_jhs,male,26.05,PSY 2019 Table 10.3a,False
+ARMM/BARMM,2016-2017,ner_jhs,total,32.03,PSY 2019 Table 10.3a,False
+ARMM/BARMM,2016-2017,ner_shs,female,8.08,PSY 2019 Table 10.3b,False
+ARMM/BARMM,2016-2017,ner_shs,male,3.98,PSY 2019 Table 10.3b,False
+ARMM/BARMM,2016-2017,ner_shs,total,6.02,PSY 2019 Table 10.3b,False
+ARMM/BARMM,2017-2018,csr_elementary,female,55.63,PSY 2022 Table 10.4,False
+ARMM/BARMM,2017-2018,csr_elementary,male,53.49,PSY 2022 Table 10.4,False
+ARMM/BARMM,2017-2018,csr_elementary,total,54.6,PSY 2022 Table 10.4,False
+ARMM/BARMM,2017-2018,csr_jhs,female,63.15,PSY 2022 Table 10.5,False
+ARMM/BARMM,2017-2018,csr_jhs,male,63.26,PSY 2022 Table 10.5,False
+ARMM/BARMM,2017-2018,csr_jhs,total,63.17,PSY 2022 Table 10.5,False
+ARMM/BARMM,2017-2018,ner_elementary,female,75.82,PSY 2022 Table 10.2b,False
+ARMM/BARMM,2017-2018,ner_elementary,male,69.51,PSY 2022 Table 10.2b,False
+ARMM/BARMM,2017-2018,ner_elementary,total,72.63,PSY 2022 Table 10.2b,False
+ARMM/BARMM,2017-2018,ner_jhs,female,35.62,PSY 2022 Table 10.3a,False
+ARMM/BARMM,2017-2018,ner_jhs,male,25.18,PSY 2022 Table 10.3a,False
+ARMM/BARMM,2017-2018,ner_jhs,total,30.37,PSY 2022 Table 10.3a,False
+ARMM/BARMM,2017-2018,ner_shs,female,11.24,PSY 2022 Table 10.3b,False
+ARMM/BARMM,2017-2018,ner_shs,male,6.19,PSY 2022 Table 10.3b,False
+ARMM/BARMM,2017-2018,ner_shs,total,8.7,PSY 2022 Table 10.3b,False
+ARMM/BARMM,2018-2019,csr_elementary,female,79.14,PSY 2022 Table 10.4,False
+ARMM/BARMM,2018-2019,csr_elementary,male,74.2,PSY 2022 Table 10.4,False
+ARMM/BARMM,2018-2019,csr_elementary,total,76.72,PSY 2022 Table 10.4,False
+ARMM/BARMM,2018-2019,csr_jhs,female,94.49,PSY 2022 Table 10.5,False
+ARMM/BARMM,2018-2019,csr_jhs,male,93.55,PSY 2022 Table 10.5,False
+ARMM/BARMM,2018-2019,csr_jhs,total,94.65,PSY 2022 Table 10.5,False
+ARMM/BARMM,2018-2019,ner_elementary,female,76.39,PSY 2022 Table 10.2b,False
+ARMM/BARMM,2018-2019,ner_elementary,male,70.19,PSY 2022 Table 10.2b,False
+ARMM/BARMM,2018-2019,ner_elementary,total,73.24,PSY 2022 Table 10.2b,False
+ARMM/BARMM,2018-2019,ner_jhs,female,41.36,PSY 2022 Table 10.3a,False
+ARMM/BARMM,2018-2019,ner_jhs,male,30.22,PSY 2022 Table 10.3a,False
+ARMM/BARMM,2018-2019,ner_jhs,total,35.76,PSY 2022 Table 10.3a,False
+ARMM/BARMM,2018-2019,ner_shs,female,14.05,PSY 2022 Table 10.3b,False
+ARMM/BARMM,2018-2019,ner_shs,male,8.06,PSY 2022 Table 10.3b,False
+ARMM/BARMM,2018-2019,ner_shs,total,11.04,PSY 2022 Table 10.3b,False
+ARMM/BARMM,2019-2020,csr_elementary,female,77.16,PSY 2022 Table 10.4,False
+ARMM/BARMM,2019-2020,csr_elementary,male,73.05,PSY 2022 Table 10.4,False
+ARMM/BARMM,2019-2020,csr_elementary,total,75.15,PSY 2022 Table 10.4,False
+ARMM/BARMM,2019-2020,csr_jhs,female,89.14,PSY 2022 Table 10.5,False
+ARMM/BARMM,2019-2020,csr_jhs,male,85.36,PSY 2022 Table 10.5,False
+ARMM/BARMM,2019-2020,csr_jhs,total,87.43,PSY 2022 Table 10.5,False
+ARMM/BARMM,2019-2020,ner_elementary,female,74.7,PSY 2022 Table 10.2b,False
+ARMM/BARMM,2019-2020,ner_elementary,male,68.42,PSY 2022 Table 10.2b,False
+ARMM/BARMM,2019-2020,ner_elementary,total,71.51,PSY 2022 Table 10.2b,False
+ARMM/BARMM,2019-2020,ner_jhs,female,41.96,PSY 2022 Table 10.3a,False
+ARMM/BARMM,2019-2020,ner_jhs,male,31.07,PSY 2022 Table 10.3a,False
+ARMM/BARMM,2019-2020,ner_jhs,total,36.48,PSY 2022 Table 10.3a,False
+ARMM/BARMM,2019-2020,ner_shs,female,13.73,PSY 2022 Table 10.3b,False
+ARMM/BARMM,2019-2020,ner_shs,male,7.49,PSY 2022 Table 10.3b,False
+ARMM/BARMM,2019-2020,ner_shs,total,10.59,PSY 2022 Table 10.3b,False
+ARMM/BARMM,2020-2021,csr_elementary,female,67.11,PSY 2022 Table 10.4,False
+ARMM/BARMM,2020-2021,csr_elementary,male,62.36,PSY 2022 Table 10.4,False
+ARMM/BARMM,2020-2021,csr_elementary,total,64.75,PSY 2022 Table 10.4,False
+ARMM/BARMM,2020-2021,csr_jhs,female,78.5,PSY 2022 Table 10.5,False
+ARMM/BARMM,2020-2021,csr_jhs,male,68.89,PSY 2022 Table 10.5,False
+ARMM/BARMM,2020-2021,csr_jhs,total,74.03,PSY 2022 Table 10.5,False
+ARMM/BARMM,2020-2021,ner_elementary,female,72.36,PSY 2022 Table 10.2b,False
+ARMM/BARMM,2020-2021,ner_elementary,male,66.1,PSY 2022 Table 10.2b,False
+ARMM/BARMM,2020-2021,ner_elementary,total,69.17,PSY 2022 Table 10.2b,False
+ARMM/BARMM,2020-2021,ner_jhs,female,42.89,PSY 2022 Table 10.3a,False
+ARMM/BARMM,2020-2021,ner_jhs,male,31.54,PSY 2022 Table 10.3a,False
+ARMM/BARMM,2020-2021,ner_jhs,total,37.19,PSY 2022 Table 10.3a,False
+ARMM/BARMM,2020-2021,ner_shs,female,16.17,PSY 2022 Table 10.3b,False
+ARMM/BARMM,2020-2021,ner_shs,male,9.43,PSY 2022 Table 10.3b,False
+ARMM/BARMM,2020-2021,ner_shs,total,12.78,PSY 2022 Table 10.3b,False
+CAR,2014-2015,nat_g10_english,total,47.73,PSY 2019 Table 10.9,False
+CAR,2014-2015,nat_g10_mathematics,total,45.51,PSY 2019 Table 10.9,False
+CAR,2014-2015,nat_g10_overall,total,49.73,PSY 2019 Table 10.9,False
+CAR,2014-2015,nat_g10_science,total,46.69,PSY 2019 Table 10.9,False
+CAR,2014-2015,nat_g6_english,total,74.42,PSY 2019 Table 10.8,False
+CAR,2014-2015,nat_g6_mathematics,total,70.6,PSY 2019 Table 10.8,False
+CAR,2014-2015,nat_g6_overall,total,69.79,PSY 2019 Table 10.8,False
+CAR,2014-2015,nat_g6_science,total,67.16,PSY 2019 Table 10.8,False
+CAR,2015-2016,csr_elementary,female,93.52,PSY 2019 Table 10.4,False
+CAR,2015-2016,csr_elementary,male,88.87,PSY 2019 Table 10.4,False
+CAR,2015-2016,csr_elementary,total,91.04,PSY 2019 Table 10.4,False
+CAR,2015-2016,csr_jhs,female,90.64,PSY 2019 Table 10.5,False
+CAR,2015-2016,csr_jhs,male,75.26,PSY 2019 Table 10.5,False
+CAR,2015-2016,csr_jhs,total,82.8,PSY 2019 Table 10.5,False
+CAR,2015-2016,nat_g6_english,total,40.66,PSY 2019 Table 10.8,False
+CAR,2015-2016,nat_g6_mathematics,total,39.42,PSY 2019 Table 10.8,False
+CAR,2015-2016,nat_g6_overall,total,42.96,PSY 2019 Table 10.8,False
+CAR,2015-2016,nat_g6_science,total,36.13,PSY 2019 Table 10.8,False
+CAR,2016-2017,csr_elementary,female,96.69,PSY 2019 Table 10.4,False
+CAR,2016-2017,csr_elementary,male,92.16,PSY 2019 Table 10.4,False
+CAR,2016-2017,csr_elementary,total,94.3,PSY 2019 Table 10.4,False
+CAR,2016-2017,csr_jhs,female,88.84,PSY 2019 Table 10.5,False
+CAR,2016-2017,csr_jhs,male,76.01,PSY 2019 Table 10.5,False
+CAR,2016-2017,csr_jhs,total,82.42,PSY 2019 Table 10.5,False
+CAR,2016-2017,nat_g10_english,total,50.98,PSY 2019 Table 10.9,False
+CAR,2016-2017,nat_g10_mathematics,total,39.82,PSY 2019 Table 10.9,False
+CAR,2016-2017,nat_g10_overall,total,47.09,PSY 2019 Table 10.9,False
+CAR,2016-2017,nat_g10_science,total,38.16,PSY 2019 Table 10.9,False
+CAR,2016-2017,nat_g6_english,total,39.9,PSY 2019 Table 10.8,False
+CAR,2016-2017,nat_g6_mathematics,total,35.09,PSY 2019 Table 10.8,False
+CAR,2016-2017,nat_g6_overall,total,39.99,PSY 2019 Table 10.8,False
+CAR,2016-2017,nat_g6_science,total,30.67,PSY 2019 Table 10.8,False
+CAR,2016-2017,ner_elementary,female,96.51,PSY 2019 Table 10.2,False
+CAR,2016-2017,ner_elementary,male,97.94,PSY 2019 Table 10.2,False
+CAR,2016-2017,ner_elementary,total,97.24,PSY 2019 Table 10.2,False
+CAR,2016-2017,ner_jhs,female,85.5,PSY 2019 Table 10.3a,False
+CAR,2016-2017,ner_jhs,male,72.37,PSY 2019 Table 10.3a,False
+CAR,2016-2017,ner_jhs,total,78.72,PSY 2019 Table 10.3a,False
+CAR,2016-2017,ner_shs,female,49.0,PSY 2019 Table 10.3b,False
+CAR,2016-2017,ner_shs,male,31.85,PSY 2019 Table 10.3b,False
+CAR,2016-2017,ner_shs,total,40.16,PSY 2019 Table 10.3b,False
+CAR,2017-2018,csr_elementary,female,94.76,PSY 2022 Table 10.4,False
+CAR,2017-2018,csr_elementary,male,90.77,PSY 2022 Table 10.4,False
+CAR,2017-2018,csr_elementary,total,92.65,PSY 2022 Table 10.4,False
+CAR,2017-2018,csr_jhs,female,88.06,PSY 2022 Table 10.5,False
+CAR,2017-2018,csr_jhs,male,76.69,PSY 2022 Table 10.5,False
+CAR,2017-2018,csr_jhs,total,82.3,PSY 2022 Table 10.5,False
+CAR,2017-2018,ner_elementary,female,93.59,PSY 2022 Table 10.2b,False
+CAR,2017-2018,ner_elementary,male,95.13,PSY 2022 Table 10.2b,False
+CAR,2017-2018,ner_elementary,total,94.37,PSY 2022 Table 10.2b,False
+CAR,2017-2018,ner_jhs,female,85.57,PSY 2022 Table 10.3a,False
+CAR,2017-2018,ner_jhs,male,74.31,PSY 2022 Table 10.3a,False
+CAR,2017-2018,ner_jhs,total,79.77,PSY 2022 Table 10.3a,False
+CAR,2017-2018,ner_shs,female,59.45,PSY 2022 Table 10.3b,False
+CAR,2017-2018,ner_shs,male,40.26,PSY 2022 Table 10.3b,False
+CAR,2017-2018,ner_shs,total,49.55,PSY 2022 Table 10.3b,False
+CAR,2018-2019,csr_elementary,female,98.76,PSY 2022 Table 10.4,False
+CAR,2018-2019,csr_elementary,male,96.49,PSY 2022 Table 10.4,False
+CAR,2018-2019,csr_elementary,total,97.65,PSY 2022 Table 10.4,False
+CAR,2018-2019,csr_jhs,female,94.2,PSY 2022 Table 10.5,False
+CAR,2018-2019,csr_jhs,male,82.13,PSY 2022 Table 10.5,False
+CAR,2018-2019,csr_jhs,total,88.06,PSY 2022 Table 10.5,False
+CAR,2018-2019,ner_elementary,female,90.99,PSY 2022 Table 10.2b,False
+CAR,2018-2019,ner_elementary,male,93.45,PSY 2022 Table 10.2b,False
+CAR,2018-2019,ner_elementary,total,92.24,PSY 2022 Table 10.2b,False
+CAR,2018-2019,ner_jhs,female,88.13,PSY 2022 Table 10.3a,False
+CAR,2018-2019,ner_jhs,male,79.4,PSY 2022 Table 10.3a,False
+CAR,2018-2019,ner_jhs,total,83.64,PSY 2022 Table 10.3a,False
+CAR,2018-2019,ner_shs,female,63.31,PSY 2022 Table 10.3b,False
+CAR,2018-2019,ner_shs,male,44.61,PSY 2022 Table 10.3b,False
+CAR,2018-2019,ner_shs,total,53.64,PSY 2022 Table 10.3b,False
+CAR,2019-2020,csr_elementary,female,98.01,PSY 2022 Table 10.4,False
+CAR,2019-2020,csr_elementary,male,95.58,PSY 2022 Table 10.4,False
+CAR,2019-2020,csr_elementary,total,96.74,PSY 2022 Table 10.4,False
+CAR,2019-2020,csr_jhs,female,90.0,PSY 2022 Table 10.5,False
+CAR,2019-2020,csr_jhs,male,79.07,PSY 2022 Table 10.5,False
+CAR,2019-2020,csr_jhs,total,84.4,PSY 2022 Table 10.5,False
+CAR,2019-2020,ner_elementary,female,90.51,PSY 2022 Table 10.2b,False
+CAR,2019-2020,ner_elementary,male,92.25,PSY 2022 Table 10.2b,False
+CAR,2019-2020,ner_elementary,total,91.4,PSY 2022 Table 10.2b,False
+CAR,2019-2020,ner_jhs,female,88.9,PSY 2022 Table 10.3a,False
+CAR,2019-2020,ner_jhs,male,80.81,PSY 2022 Table 10.3a,False
+CAR,2019-2020,ner_jhs,total,84.76,PSY 2022 Table 10.3a,False
+CAR,2019-2020,ner_shs,female,60.28,PSY 2022 Table 10.3b,False
+CAR,2019-2020,ner_shs,male,41.46,PSY 2022 Table 10.3b,False
+CAR,2019-2020,ner_shs,total,50.53,PSY 2022 Table 10.3b,False
+CAR,2020-2021,csr_elementary,female,95.93,PSY 2022 Table 10.4,False
+CAR,2020-2021,csr_elementary,male,93.97,PSY 2022 Table 10.4,False
+CAR,2020-2021,csr_elementary,total,94.92,PSY 2022 Table 10.4,False
+CAR,2020-2021,csr_jhs,female,91.79,PSY 2022 Table 10.5,False
+CAR,2020-2021,csr_jhs,male,86.01,PSY 2022 Table 10.5,False
+CAR,2020-2021,csr_jhs,total,88.83,PSY 2022 Table 10.5,False
+CAR,2020-2021,ner_elementary,female,86.47,PSY 2022 Table 10.2b,False
+CAR,2020-2021,ner_elementary,male,88.55,PSY 2022 Table 10.2b,False
+CAR,2020-2021,ner_elementary,total,87.53,PSY 2022 Table 10.2b,False
+CAR,2020-2021,ner_jhs,female,88.14,PSY 2022 Table 10.3a,False
+CAR,2020-2021,ner_jhs,male,81.87,PSY 2022 Table 10.3a,False
+CAR,2020-2021,ner_jhs,total,84.94,PSY 2022 Table 10.3a,False
+CAR,2020-2021,ner_shs,female,63.11,PSY 2022 Table 10.3b,False
+CAR,2020-2021,ner_shs,male,43.4,PSY 2022 Table 10.3b,False
+CAR,2020-2021,ner_shs,total,52.88,PSY 2022 Table 10.3b,False
+I - Ilocos Region,2014-2015,nat_g10_english,total,40.81,PSY 2019 Table 10.9,False
+I - Ilocos Region,2014-2015,nat_g10_mathematics,total,39.51,PSY 2019 Table 10.9,False
+I - Ilocos Region,2014-2015,nat_g10_overall,total,43.31,PSY 2019 Table 10.9,False
+I - Ilocos Region,2014-2015,nat_g10_science,total,40.11,PSY 2019 Table 10.9,False
+I - Ilocos Region,2014-2015,nat_g6_english,total,73.3,PSY 2019 Table 10.8,False
+I - Ilocos Region,2014-2015,nat_g6_mathematics,total,72.35,PSY 2019 Table 10.8,False
+I - Ilocos Region,2014-2015,nat_g6_overall,total,70.12,PSY 2019 Table 10.8,False
+I - Ilocos Region,2014-2015,nat_g6_science,total,67.36,PSY 2019 Table 10.8,False
+I - Ilocos Region,2015-2016,csr_elementary,female,96.05,PSY 2019 Table 10.4,False
+I - Ilocos Region,2015-2016,csr_elementary,male,93.4,PSY 2019 Table 10.4,False
+I - Ilocos Region,2015-2016,csr_elementary,total,94.65,PSY 2019 Table 10.4,False
+I - Ilocos Region,2015-2016,csr_jhs,female,87.31,PSY 2019 Table 10.5,False
+I - Ilocos Region,2015-2016,csr_jhs,male,78.7,PSY 2019 Table 10.5,False
+I - Ilocos Region,2015-2016,csr_jhs,total,82.86,PSY 2019 Table 10.5,False
+I - Ilocos Region,2015-2016,nat_g6_english,total,38.28,PSY 2019 Table 10.8,False
+I - Ilocos Region,2015-2016,nat_g6_mathematics,total,34.47,PSY 2019 Table 10.8,False
+I - Ilocos Region,2015-2016,nat_g6_overall,total,40.76,PSY 2019 Table 10.8,False
+I - Ilocos Region,2015-2016,nat_g6_science,total,35.05,PSY 2019 Table 10.8,False
+I - Ilocos Region,2016-2017,csr_elementary,female,98.98,PSY 2019 Table 10.4,False
+I - Ilocos Region,2016-2017,csr_elementary,male,96.39,PSY 2019 Table 10.4,False
+I - Ilocos Region,2016-2017,csr_elementary,total,97.61,PSY 2019 Table 10.4,False
+I - Ilocos Region,2016-2017,csr_jhs,female,92.47,PSY 2019 Table 10.5,False
+I - Ilocos Region,2016-2017,csr_jhs,male,83.23,PSY 2019 Table 10.5,False
+I - Ilocos Region,2016-2017,csr_jhs,total,87.72,PSY 2019 Table 10.5,False
+I - Ilocos Region,2016-2017,nat_g10_english,total,42.18,PSY 2019 Table 10.9,False
+I - Ilocos Region,2016-2017,nat_g10_mathematics,total,35.47,PSY 2019 Table 10.9,False
+I - Ilocos Region,2016-2017,nat_g10_overall,total,41.38,PSY 2019 Table 10.9,False
+I - Ilocos Region,2016-2017,nat_g10_science,total,33.39,PSY 2019 Table 10.9,False
+I - Ilocos Region,2016-2017,nat_g6_english,total,39.38,PSY 2019 Table 10.8,False
+I - Ilocos Region,2016-2017,nat_g6_mathematics,total,34.16,PSY 2019 Table 10.8,False
+I - Ilocos Region,2016-2017,nat_g6_overall,total,40.01,PSY 2019 Table 10.8,False
+I - Ilocos Region,2016-2017,nat_g6_science,total,30.69,PSY 2019 Table 10.8,False
+I - Ilocos Region,2016-2017,ner_elementary,female,94.14,PSY 2019 Table 10.2,False
+I - Ilocos Region,2016-2017,ner_elementary,male,95.5,PSY 2019 Table 10.2,False
+I - Ilocos Region,2016-2017,ner_elementary,total,94.84,PSY 2019 Table 10.2,False
+I - Ilocos Region,2016-2017,ner_jhs,female,89.18,PSY 2019 Table 10.3a,False
+I - Ilocos Region,2016-2017,ner_jhs,male,80.86,PSY 2019 Table 10.3a,False
+I - Ilocos Region,2016-2017,ner_jhs,total,84.85,PSY 2019 Table 10.3a,False
+I - Ilocos Region,2016-2017,ner_shs,female,58.42,PSY 2019 Table 10.3b,False
+I - Ilocos Region,2016-2017,ner_shs,male,44.4,PSY 2019 Table 10.3b,False
+I - Ilocos Region,2016-2017,ner_shs,total,51.11,PSY 2019 Table 10.3b,False
+I - Ilocos Region,2017-2018,csr_elementary,female,98.59,PSY 2022 Table 10.4,False
+I - Ilocos Region,2017-2018,csr_elementary,male,97.25,PSY 2022 Table 10.4,False
+I - Ilocos Region,2017-2018,csr_elementary,total,97.88,PSY 2022 Table 10.4,False
+I - Ilocos Region,2017-2018,csr_jhs,female,93.2,PSY 2022 Table 10.5,False
+I - Ilocos Region,2017-2018,csr_jhs,male,86.15,PSY 2022 Table 10.5,False
+I - Ilocos Region,2017-2018,csr_jhs,total,89.58,PSY 2022 Table 10.5,False
+I - Ilocos Region,2017-2018,ner_elementary,female,91.83,PSY 2022 Table 10.2b,False
+I - Ilocos Region,2017-2018,ner_elementary,male,93.13,PSY 2022 Table 10.2b,False
+I - Ilocos Region,2017-2018,ner_elementary,total,92.5,PSY 2022 Table 10.2b,False
+I - Ilocos Region,2017-2018,ner_jhs,female,89.64,PSY 2022 Table 10.3a,False
+I - Ilocos Region,2017-2018,ner_jhs,male,81.77,PSY 2022 Table 10.3a,False
+I - Ilocos Region,2017-2018,ner_jhs,total,85.56,PSY 2022 Table 10.3a,False
+I - Ilocos Region,2017-2018,ner_shs,female,68.15,PSY 2022 Table 10.3b,False
+I - Ilocos Region,2017-2018,ner_shs,male,53.26,PSY 2022 Table 10.3b,False
+I - Ilocos Region,2017-2018,ner_shs,total,60.39,PSY 2022 Table 10.3b,False
+I - Ilocos Region,2018-2019,csr_elementary,female,99.39,PSY 2022 Table 10.4,False
+I - Ilocos Region,2018-2019,csr_elementary,male,97.43,PSY 2022 Table 10.4,False
+I - Ilocos Region,2018-2019,csr_elementary,total,98.39,PSY 2022 Table 10.4,False
+I - Ilocos Region,2018-2019,csr_jhs,female,95.19,PSY 2022 Table 10.5,False
+I - Ilocos Region,2018-2019,csr_jhs,male,88.3,PSY 2022 Table 10.5,False
+I - Ilocos Region,2018-2019,csr_jhs,total,91.66,PSY 2022 Table 10.5,False
+I - Ilocos Region,2018-2019,ner_elementary,female,89.67,PSY 2022 Table 10.2b,False
+I - Ilocos Region,2018-2019,ner_elementary,male,91.26,PSY 2022 Table 10.2b,False
+I - Ilocos Region,2018-2019,ner_elementary,total,90.48,PSY 2022 Table 10.2b,False
+I - Ilocos Region,2018-2019,ner_jhs,female,90.68,PSY 2022 Table 10.3a,False
+I - Ilocos Region,2018-2019,ner_jhs,male,85.14,PSY 2022 Table 10.3a,False
+I - Ilocos Region,2018-2019,ner_jhs,total,87.81,PSY 2022 Table 10.3a,False
+I - Ilocos Region,2018-2019,ner_shs,female,71.24,PSY 2022 Table 10.3b,False
+I - Ilocos Region,2018-2019,ner_shs,male,57.48,PSY 2022 Table 10.3b,False
+I - Ilocos Region,2018-2019,ner_shs,total,64.06,PSY 2022 Table 10.3b,False
+I - Ilocos Region,2019-2020,csr_elementary,female,99.58,PSY 2022 Table 10.4,False
+I - Ilocos Region,2019-2020,csr_elementary,male,98.77,PSY 2022 Table 10.4,False
+I - Ilocos Region,2019-2020,csr_elementary,total,99.17,PSY 2022 Table 10.4,False
+I - Ilocos Region,2019-2020,csr_jhs,female,94.15,PSY 2022 Table 10.5,False
+I - Ilocos Region,2019-2020,csr_jhs,male,87.4,PSY 2022 Table 10.5,False
+I - Ilocos Region,2019-2020,csr_jhs,total,90.66,PSY 2022 Table 10.5,False
+I - Ilocos Region,2019-2020,ner_elementary,female,89.61,PSY 2022 Table 10.2b,False
+I - Ilocos Region,2019-2020,ner_elementary,male,90.35,PSY 2022 Table 10.2b,False
+I - Ilocos Region,2019-2020,ner_elementary,total,89.99,PSY 2022 Table 10.2b,False
+I - Ilocos Region,2019-2020,ner_jhs,female,92.83,PSY 2022 Table 10.3a,False
+I - Ilocos Region,2019-2020,ner_jhs,male,87.06,PSY 2022 Table 10.3a,False
+I - Ilocos Region,2019-2020,ner_jhs,total,89.85,PSY 2022 Table 10.3a,False
+I - Ilocos Region,2019-2020,ner_shs,female,69.23,PSY 2022 Table 10.3b,False
+I - Ilocos Region,2019-2020,ner_shs,male,54.5,PSY 2022 Table 10.3b,False
+I - Ilocos Region,2019-2020,ner_shs,total,61.54,PSY 2022 Table 10.3b,False
+I - Ilocos Region,2020-2021,csr_elementary,female,98.08,PSY 2022 Table 10.4,False
+I - Ilocos Region,2020-2021,csr_elementary,male,97.11,PSY 2022 Table 10.4,False
+I - Ilocos Region,2020-2021,csr_elementary,total,97.58,PSY 2022 Table 10.4,False
+I - Ilocos Region,2020-2021,csr_jhs,female,94.67,PSY 2022 Table 10.5,False
+I - Ilocos Region,2020-2021,csr_jhs,male,90.53,PSY 2022 Table 10.5,False
+I - Ilocos Region,2020-2021,csr_jhs,total,92.53,PSY 2022 Table 10.5,False
+I - Ilocos Region,2020-2021,ner_elementary,female,85.8,PSY 2022 Table 10.2b,False
+I - Ilocos Region,2020-2021,ner_elementary,male,86.61,PSY 2022 Table 10.2b,False
+I - Ilocos Region,2020-2021,ner_elementary,total,86.22,PSY 2022 Table 10.2b,False
+I - Ilocos Region,2020-2021,ner_jhs,female,92.38,PSY 2022 Table 10.3a,False
+I - Ilocos Region,2020-2021,ner_jhs,male,87.97,PSY 2022 Table 10.3a,False
+I - Ilocos Region,2020-2021,ner_jhs,total,90.1,PSY 2022 Table 10.3a,False
+I - Ilocos Region,2020-2021,ner_shs,female,73.23,PSY 2022 Table 10.3b,False
+I - Ilocos Region,2020-2021,ner_shs,male,58.71,PSY 2022 Table 10.3b,False
+I - Ilocos Region,2020-2021,ner_shs,total,65.64,PSY 2022 Table 10.3b,False
+II - Cagayan Valley,2014-2015,nat_g10_english,total,46.64,PSY 2019 Table 10.9,False
+II - Cagayan Valley,2014-2015,nat_g10_mathematics,total,48.92,PSY 2019 Table 10.9,False
+II - Cagayan Valley,2014-2015,nat_g10_overall,total,49.36,PSY 2019 Table 10.9,False
+II - Cagayan Valley,2014-2015,nat_g10_science,total,47.0,PSY 2019 Table 10.9,False
+II - Cagayan Valley,2014-2015,nat_g6_english,total,75.29,PSY 2019 Table 10.8,False
+II - Cagayan Valley,2014-2015,nat_g6_mathematics,total,74.68,PSY 2019 Table 10.8,False
+II - Cagayan Valley,2014-2015,nat_g6_overall,total,72.7,PSY 2019 Table 10.8,False
+II - Cagayan Valley,2014-2015,nat_g6_science,total,69.73,PSY 2019 Table 10.8,False
+II - Cagayan Valley,2015-2016,csr_elementary,female,95.39,PSY 2019 Table 10.4,False
+II - Cagayan Valley,2015-2016,csr_elementary,male,88.82,PSY 2019 Table 10.4,False
+II - Cagayan Valley,2015-2016,csr_elementary,total,91.9,PSY 2019 Table 10.4,False
+II - Cagayan Valley,2015-2016,csr_jhs,female,87.24,PSY 2019 Table 10.5,False
+II - Cagayan Valley,2015-2016,csr_jhs,male,77.06,PSY 2019 Table 10.5,False
+II - Cagayan Valley,2015-2016,csr_jhs,total,82.07,PSY 2019 Table 10.5,False
+II - Cagayan Valley,2015-2016,nat_g6_english,total,39.75,PSY 2019 Table 10.8,False
+II - Cagayan Valley,2015-2016,nat_g6_mathematics,total,36.16,PSY 2019 Table 10.8,False
+II - Cagayan Valley,2015-2016,nat_g6_overall,total,42.55,PSY 2019 Table 10.8,False
+II - Cagayan Valley,2015-2016,nat_g6_science,total,36.17,PSY 2019 Table 10.8,False
+II - Cagayan Valley,2016-2017,csr_elementary,female,97.76,PSY 2019 Table 10.4,False
+II - Cagayan Valley,2016-2017,csr_elementary,male,93.66,PSY 2019 Table 10.4,False
+II - Cagayan Valley,2016-2017,csr_elementary,total,95.6,PSY 2019 Table 10.4,False
+II - Cagayan Valley,2016-2017,csr_jhs,female,87.36,PSY 2019 Table 10.5,False
+II - Cagayan Valley,2016-2017,csr_jhs,male,79.25,PSY 2019 Table 10.5,False
+II - Cagayan Valley,2016-2017,csr_jhs,total,83.3,PSY 2019 Table 10.5,False
+II - Cagayan Valley,2016-2017,nat_g10_english,total,44.55,PSY 2019 Table 10.9,False
+II - Cagayan Valley,2016-2017,nat_g10_mathematics,total,37.24,PSY 2019 Table 10.9,False
+II - Cagayan Valley,2016-2017,nat_g10_overall,total,43.11,PSY 2019 Table 10.9,False
+II - Cagayan Valley,2016-2017,nat_g10_science,total,34.54,PSY 2019 Table 10.9,False
+II - Cagayan Valley,2016-2017,nat_g6_english,total,42.36,PSY 2019 Table 10.8,False
+II - Cagayan Valley,2016-2017,nat_g6_mathematics,total,35.78,PSY 2019 Table 10.8,False
+II - Cagayan Valley,2016-2017,nat_g6_overall,total,42.42,PSY 2019 Table 10.8,False
+II - Cagayan Valley,2016-2017,nat_g6_science,total,32.08,PSY 2019 Table 10.8,False
+II - Cagayan Valley,2016-2017,ner_elementary,female,99.82,PSY 2019 Table 10.2,False
+II - Cagayan Valley,2016-2017,ner_elementary,male,100.68,PSY 2019 Table 10.2,False
+II - Cagayan Valley,2016-2017,ner_elementary,total,100.26,PSY 2019 Table 10.2,False
+II - Cagayan Valley,2016-2017,ner_jhs,female,84.53,PSY 2019 Table 10.3a,False
+II - Cagayan Valley,2016-2017,ner_jhs,male,73.82,PSY 2019 Table 10.3a,False
+II - Cagayan Valley,2016-2017,ner_jhs,total,78.97,PSY 2019 Table 10.3a,False
+II - Cagayan Valley,2016-2017,ner_shs,female,51.07,PSY 2019 Table 10.3b,False
+II - Cagayan Valley,2016-2017,ner_shs,male,36.37,PSY 2019 Table 10.3b,False
+II - Cagayan Valley,2016-2017,ner_shs,total,43.41,PSY 2019 Table 10.3b,False
+II - Cagayan Valley,2017-2018,csr_elementary,female,96.69,PSY 2022 Table 10.4,False
+II - Cagayan Valley,2017-2018,csr_elementary,male,93.34,PSY 2022 Table 10.4,False
+II - Cagayan Valley,2017-2018,csr_elementary,total,94.93,PSY 2022 Table 10.4,False
+II - Cagayan Valley,2017-2018,csr_jhs,female,89.75,PSY 2022 Table 10.5,False
+II - Cagayan Valley,2017-2018,csr_jhs,male,81.42,PSY 2022 Table 10.5,False
+II - Cagayan Valley,2017-2018,csr_jhs,total,85.55,PSY 2022 Table 10.5,False
+II - Cagayan Valley,2017-2018,ner_elementary,female,98.15,PSY 2022 Table 10.2b,False
+II - Cagayan Valley,2017-2018,ner_elementary,male,98.73,PSY 2022 Table 10.2b,False
+II - Cagayan Valley,2017-2018,ner_elementary,total,98.45,PSY 2022 Table 10.2b,False
+II - Cagayan Valley,2017-2018,ner_jhs,female,86.24,PSY 2022 Table 10.3a,False
+II - Cagayan Valley,2017-2018,ner_jhs,male,75.91,PSY 2022 Table 10.3a,False
+II - Cagayan Valley,2017-2018,ner_jhs,total,80.89,PSY 2022 Table 10.3a,False
+II - Cagayan Valley,2017-2018,ner_shs,female,59.56,PSY 2022 Table 10.3b,False
+II - Cagayan Valley,2017-2018,ner_shs,male,44.08,PSY 2022 Table 10.3b,False
+II - Cagayan Valley,2017-2018,ner_shs,total,51.49,PSY 2022 Table 10.3b,False
+II - Cagayan Valley,2018-2019,csr_elementary,female,99.17,PSY 2022 Table 10.4,False
+II - Cagayan Valley,2018-2019,csr_elementary,male,96.6,PSY 2022 Table 10.4,False
+II - Cagayan Valley,2018-2019,csr_elementary,total,97.83,PSY 2022 Table 10.4,False
+II - Cagayan Valley,2018-2019,csr_jhs,female,93.65,PSY 2022 Table 10.5,False
+II - Cagayan Valley,2018-2019,csr_jhs,male,85.47,PSY 2022 Table 10.5,False
+II - Cagayan Valley,2018-2019,csr_jhs,total,89.58,PSY 2022 Table 10.5,False
+II - Cagayan Valley,2018-2019,ner_elementary,female,96.36,PSY 2022 Table 10.2b,False
+II - Cagayan Valley,2018-2019,ner_elementary,male,97.32,PSY 2022 Table 10.2b,False
+II - Cagayan Valley,2018-2019,ner_elementary,total,96.86,PSY 2022 Table 10.2b,False
+II - Cagayan Valley,2018-2019,ner_jhs,female,89.01,PSY 2022 Table 10.3a,False
+II - Cagayan Valley,2018-2019,ner_jhs,male,80.78,PSY 2022 Table 10.3a,False
+II - Cagayan Valley,2018-2019,ner_jhs,total,84.76,PSY 2022 Table 10.3a,False
+II - Cagayan Valley,2018-2019,ner_shs,female,64.13,PSY 2022 Table 10.3b,False
+II - Cagayan Valley,2018-2019,ner_shs,male,48.96,PSY 2022 Table 10.3b,False
+II - Cagayan Valley,2018-2019,ner_shs,total,56.21,PSY 2022 Table 10.3b,False
+II - Cagayan Valley,2019-2020,csr_elementary,female,99.57,PSY 2022 Table 10.4,False
+II - Cagayan Valley,2019-2020,csr_elementary,male,97.03,PSY 2022 Table 10.4,False
+II - Cagayan Valley,2019-2020,csr_elementary,total,98.29,PSY 2022 Table 10.4,False
+II - Cagayan Valley,2019-2020,csr_jhs,female,92.68,PSY 2022 Table 10.5,False
+II - Cagayan Valley,2019-2020,csr_jhs,male,85.29,PSY 2022 Table 10.5,False
+II - Cagayan Valley,2019-2020,csr_jhs,total,88.92,PSY 2022 Table 10.5,False
+II - Cagayan Valley,2019-2020,ner_elementary,female,97.02,PSY 2022 Table 10.2b,False
+II - Cagayan Valley,2019-2020,ner_elementary,male,97.31,PSY 2022 Table 10.2b,False
+II - Cagayan Valley,2019-2020,ner_elementary,total,97.17,PSY 2022 Table 10.2b,False
+II - Cagayan Valley,2019-2020,ner_jhs,female,93.13,PSY 2022 Table 10.3a,False
+II - Cagayan Valley,2019-2020,ner_jhs,male,84.75,PSY 2022 Table 10.3a,False
+II - Cagayan Valley,2019-2020,ner_jhs,total,88.81,PSY 2022 Table 10.3a,False
+II - Cagayan Valley,2019-2020,ner_shs,female,65.2,PSY 2022 Table 10.3b,False
+II - Cagayan Valley,2019-2020,ner_shs,male,48.45,PSY 2022 Table 10.3b,False
+II - Cagayan Valley,2019-2020,ner_shs,total,56.46,PSY 2022 Table 10.3b,False
+II - Cagayan Valley,2020-2021,csr_elementary,female,99.31,PSY 2022 Table 10.4,False
+II - Cagayan Valley,2020-2021,csr_elementary,male,98.36,PSY 2022 Table 10.4,False
+II - Cagayan Valley,2020-2021,csr_elementary,total,98.89,PSY 2022 Table 10.4,False
+II - Cagayan Valley,2020-2021,csr_jhs,female,98.67,PSY 2022 Table 10.5,False
+II - Cagayan Valley,2020-2021,csr_jhs,male,94.57,PSY 2022 Table 10.5,False
+II - Cagayan Valley,2020-2021,csr_jhs,total,96.59,PSY 2022 Table 10.5,False
+II - Cagayan Valley,2020-2021,ner_elementary,female,93.19,PSY 2022 Table 10.2b,False
+II - Cagayan Valley,2020-2021,ner_elementary,male,94.05,PSY 2022 Table 10.2b,False
+II - Cagayan Valley,2020-2021,ner_elementary,total,93.63,PSY 2022 Table 10.2b,False
+II - Cagayan Valley,2020-2021,ner_jhs,female,97.02,PSY 2022 Table 10.3a,False
+II - Cagayan Valley,2020-2021,ner_jhs,male,90.04,PSY 2022 Table 10.3a,False
+II - Cagayan Valley,2020-2021,ner_jhs,total,93.44,PSY 2022 Table 10.3a,False
+II - Cagayan Valley,2020-2021,ner_shs,female,70.83,PSY 2022 Table 10.3b,False
+II - Cagayan Valley,2020-2021,ner_shs,male,52.86,PSY 2022 Table 10.3b,False
+II - Cagayan Valley,2020-2021,ner_shs,total,61.44,PSY 2022 Table 10.3b,False
+III - Central Luzon,2014-2015,nat_g10_english,total,46.05,PSY 2019 Table 10.9,False
+III - Central Luzon,2014-2015,nat_g10_mathematics,total,45.81,PSY 2019 Table 10.9,False
+III - Central Luzon,2014-2015,nat_g10_overall,total,48.89,PSY 2019 Table 10.9,False
+III - Central Luzon,2014-2015,nat_g10_science,total,46.13,PSY 2019 Table 10.9,False
+III - Central Luzon,2014-2015,nat_g6_english,total,75.69,PSY 2019 Table 10.8,False
+III - Central Luzon,2014-2015,nat_g6_mathematics,total,74.45,PSY 2019 Table 10.8,False
+III - Central Luzon,2014-2015,nat_g6_overall,total,73.39,PSY 2019 Table 10.8,False
+III - Central Luzon,2014-2015,nat_g6_science,total,72.06,PSY 2019 Table 10.8,False
+III - Central Luzon,2015-2016,csr_elementary,female,95.62,PSY 2019 Table 10.4,False
+III - Central Luzon,2015-2016,csr_elementary,male,90.96,PSY 2019 Table 10.4,False
+III - Central Luzon,2015-2016,csr_elementary,total,93.16,PSY 2019 Table 10.4,False
+III - Central Luzon,2015-2016,csr_jhs,female,84.57,PSY 2019 Table 10.5,False
+III - Central Luzon,2015-2016,csr_jhs,male,76.66,PSY 2019 Table 10.5,False
+III - Central Luzon,2015-2016,csr_jhs,total,80.52,PSY 2019 Table 10.5,False
+III - Central Luzon,2015-2016,nat_g6_english,total,38.07,PSY 2019 Table 10.8,False
+III - Central Luzon,2015-2016,nat_g6_mathematics,total,36.11,PSY 2019 Table 10.8,False
+III - Central Luzon,2015-2016,nat_g6_overall,total,41.49,PSY 2019 Table 10.8,False
+III - Central Luzon,2015-2016,nat_g6_science,total,34.96,PSY 2019 Table 10.8,False
+III - Central Luzon,2016-2017,csr_elementary,female,99.69,PSY 2019 Table 10.4,False
+III - Central Luzon,2016-2017,csr_elementary,male,96.83,PSY 2019 Table 10.4,False
+III - Central Luzon,2016-2017,csr_elementary,total,98.45,PSY 2019 Table 10.4,False
+III - Central Luzon,2016-2017,csr_jhs,female,90.75,PSY 2019 Table 10.5,False
+III - Central Luzon,2016-2017,csr_jhs,male,82.84,PSY 2019 Table 10.5,False
+III - Central Luzon,2016-2017,csr_jhs,total,86.74,PSY 2019 Table 10.5,False
+III - Central Luzon,2016-2017,nat_g10_english,total,43.44,PSY 2019 Table 10.9,False
+III - Central Luzon,2016-2017,nat_g10_mathematics,total,35.7,PSY 2019 Table 10.9,False
+III - Central Luzon,2016-2017,nat_g10_overall,total,42.29,PSY 2019 Table 10.9,False
+III - Central Luzon,2016-2017,nat_g10_science,total,34.0,PSY 2019 Table 10.9,False
+III - Central Luzon,2016-2017,nat_g6_english,total,37.65,PSY 2019 Table 10.8,False
+III - Central Luzon,2016-2017,nat_g6_mathematics,total,32.63,PSY 2019 Table 10.8,False
+III - Central Luzon,2016-2017,nat_g6_overall,total,39.28,PSY 2019 Table 10.8,False
+III - Central Luzon,2016-2017,nat_g6_science,total,29.78,PSY 2019 Table 10.8,False
+III - Central Luzon,2016-2017,ner_elementary,female,98.44,PSY 2019 Table 10.2,False
+III - Central Luzon,2016-2017,ner_elementary,male,98.62,PSY 2019 Table 10.2,False
+III - Central Luzon,2016-2017,ner_elementary,total,98.53,PSY 2019 Table 10.2,False
+III - Central Luzon,2016-2017,ner_jhs,female,87.52,PSY 2019 Table 10.3a,False
+III - Central Luzon,2016-2017,ner_jhs,male,78.39,PSY 2019 Table 10.3a,False
+III - Central Luzon,2016-2017,ner_jhs,total,82.78,PSY 2019 Table 10.3a,False
+III - Central Luzon,2016-2017,ner_shs,female,54.35,PSY 2019 Table 10.3b,False
+III - Central Luzon,2016-2017,ner_shs,male,42.01,PSY 2019 Table 10.3b,False
+III - Central Luzon,2016-2017,ner_shs,total,47.96,PSY 2019 Table 10.3b,False
+III - Central Luzon,2017-2018,csr_elementary,female,98.92,PSY 2022 Table 10.4,False
+III - Central Luzon,2017-2018,csr_elementary,male,95.91,PSY 2022 Table 10.4,False
+III - Central Luzon,2017-2018,csr_elementary,total,97.37,PSY 2022 Table 10.4,False
+III - Central Luzon,2017-2018,csr_jhs,female,91.04,PSY 2022 Table 10.5,False
+III - Central Luzon,2017-2018,csr_jhs,male,83.17,PSY 2022 Table 10.5,False
+III - Central Luzon,2017-2018,csr_jhs,total,87.04,PSY 2022 Table 10.5,False
+III - Central Luzon,2017-2018,ner_elementary,female,97.87,PSY 2022 Table 10.2b,False
+III - Central Luzon,2017-2018,ner_elementary,male,97.95,PSY 2022 Table 10.2b,False
+III - Central Luzon,2017-2018,ner_elementary,total,97.91,PSY 2022 Table 10.2b,False
+III - Central Luzon,2017-2018,ner_jhs,female,87.46,PSY 2022 Table 10.3a,False
+III - Central Luzon,2017-2018,ner_jhs,male,78.54,PSY 2022 Table 10.3a,False
+III - Central Luzon,2017-2018,ner_jhs,total,82.84,PSY 2022 Table 10.3a,False
+III - Central Luzon,2017-2018,ner_shs,female,62.7,PSY 2022 Table 10.3b,False
+III - Central Luzon,2017-2018,ner_shs,male,49.75,PSY 2022 Table 10.3b,False
+III - Central Luzon,2017-2018,ner_shs,total,55.99,PSY 2022 Table 10.3b,False
+III - Central Luzon,2018-2019,csr_elementary,female,99.98,PSY 2022 Table 10.4,False
+III - Central Luzon,2018-2019,csr_elementary,male,98.35,PSY 2022 Table 10.4,False
+III - Central Luzon,2018-2019,csr_elementary,total,99.3,PSY 2022 Table 10.4,False
+III - Central Luzon,2018-2019,csr_jhs,female,94.35,PSY 2022 Table 10.5,False
+III - Central Luzon,2018-2019,csr_jhs,male,87.17,PSY 2022 Table 10.5,False
+III - Central Luzon,2018-2019,csr_jhs,total,90.74,PSY 2022 Table 10.5,False
+III - Central Luzon,2018-2019,ner_elementary,female,98.32,PSY 2022 Table 10.2b,False
+III - Central Luzon,2018-2019,ner_elementary,male,99.2,PSY 2022 Table 10.2b,False
+III - Central Luzon,2018-2019,ner_elementary,total,98.77,PSY 2022 Table 10.2b,False
+III - Central Luzon,2018-2019,ner_jhs,female,88.83,PSY 2022 Table 10.3a,False
+III - Central Luzon,2018-2019,ner_jhs,male,81.44,PSY 2022 Table 10.3a,False
+III - Central Luzon,2018-2019,ner_jhs,total,85.01,PSY 2022 Table 10.3a,False
+III - Central Luzon,2018-2019,ner_shs,female,66.35,PSY 2022 Table 10.3b,False
+III - Central Luzon,2018-2019,ner_shs,male,54.46,PSY 2022 Table 10.3b,False
+III - Central Luzon,2018-2019,ner_shs,total,60.19,PSY 2022 Table 10.3b,False
+III - Central Luzon,2019-2020,csr_elementary,female,99.83,PSY 2022 Table 10.4,False
+III - Central Luzon,2019-2020,csr_elementary,male,98.12,PSY 2022 Table 10.4,False
+III - Central Luzon,2019-2020,csr_elementary,total,99.09,PSY 2022 Table 10.4,False
+III - Central Luzon,2019-2020,csr_jhs,female,93.29,PSY 2022 Table 10.5,False
+III - Central Luzon,2019-2020,csr_jhs,male,87.05,PSY 2022 Table 10.5,False
+III - Central Luzon,2019-2020,csr_jhs,total,90.12,PSY 2022 Table 10.5,False
+III - Central Luzon,2019-2020,ner_elementary,female,100.03,PSY 2022 Table 10.2b,False
+III - Central Luzon,2019-2020,ner_elementary,male,100.02,PSY 2022 Table 10.2b,False
+III - Central Luzon,2019-2020,ner_elementary,total,100.03,PSY 2022 Table 10.2b,False
+III - Central Luzon,2019-2020,ner_jhs,female,91.57,PSY 2022 Table 10.3a,False
+III - Central Luzon,2019-2020,ner_jhs,male,84.04,PSY 2022 Table 10.3a,False
+III - Central Luzon,2019-2020,ner_jhs,total,87.69,PSY 2022 Table 10.3a,False
+III - Central Luzon,2019-2020,ner_shs,female,64.94,PSY 2022 Table 10.3b,False
+III - Central Luzon,2019-2020,ner_shs,male,51.62,PSY 2022 Table 10.3b,False
+III - Central Luzon,2019-2020,ner_shs,total,58.03,PSY 2022 Table 10.3b,False
+III - Central Luzon,2020-2021,csr_elementary,female,87.01,PSY 2022 Table 10.4,False
+III - Central Luzon,2020-2021,csr_elementary,male,82.97,PSY 2022 Table 10.4,False
+III - Central Luzon,2020-2021,csr_elementary,total,84.91,PSY 2022 Table 10.4,False
+III - Central Luzon,2020-2021,csr_jhs,female,88.21,PSY 2022 Table 10.5,False
+III - Central Luzon,2020-2021,csr_jhs,male,80.78,PSY 2022 Table 10.5,False
+III - Central Luzon,2020-2021,csr_jhs,total,84.4,PSY 2022 Table 10.5,False
+III - Central Luzon,2020-2021,ner_elementary,female,95.35,PSY 2022 Table 10.2b,False
+III - Central Luzon,2020-2021,ner_elementary,male,95.46,PSY 2022 Table 10.2b,False
+III - Central Luzon,2020-2021,ner_elementary,total,95.41,PSY 2022 Table 10.2b,False
+III - Central Luzon,2020-2021,ner_jhs,female,89.95,PSY 2022 Table 10.3a,False
+III - Central Luzon,2020-2021,ner_jhs,male,82.46,PSY 2022 Table 10.3a,False
+III - Central Luzon,2020-2021,ner_jhs,total,86.09,PSY 2022 Table 10.3a,False
+III - Central Luzon,2020-2021,ner_shs,female,67.58,PSY 2022 Table 10.3b,False
+III - Central Luzon,2020-2021,ner_shs,male,53.02,PSY 2022 Table 10.3b,False
+III - Central Luzon,2020-2021,ner_shs,total,60.02,PSY 2022 Table 10.3b,False
+IV-A CALABARZON,2014-2015,nat_g10_english,total,41.13,PSY 2019 Table 10.9,False
+IV-A CALABARZON,2014-2015,nat_g10_mathematics,total,36.74,PSY 2019 Table 10.9,False
+IV-A CALABARZON,2014-2015,nat_g10_overall,total,44.45,PSY 2019 Table 10.9,False
+IV-A CALABARZON,2014-2015,nat_g10_science,total,39.47,PSY 2019 Table 10.9,False
+IV-A CALABARZON,2014-2015,nat_g6_english,total,59.73,PSY 2019 Table 10.8,False
+IV-A CALABARZON,2014-2015,nat_g6_mathematics,total,55.53,PSY 2019 Table 10.8,False
+IV-A CALABARZON,2014-2015,nat_g6_overall,total,57.89,PSY 2019 Table 10.8,False
+IV-A CALABARZON,2014-2015,nat_g6_science,total,54.82,PSY 2019 Table 10.8,False
+IV-A CALABARZON,2015-2016,csr_elementary,female,94.13,PSY 2019 Table 10.4,False
+IV-A CALABARZON,2015-2016,csr_elementary,male,89.74,PSY 2019 Table 10.4,False
+IV-A CALABARZON,2015-2016,csr_elementary,total,91.82,PSY 2019 Table 10.4,False
+IV-A CALABARZON,2015-2016,csr_jhs,female,90.09,PSY 2019 Table 10.5,False
+IV-A CALABARZON,2015-2016,csr_jhs,male,83.83,PSY 2019 Table 10.5,False
+IV-A CALABARZON,2015-2016,csr_jhs,total,86.93,PSY 2019 Table 10.5,False
+IV-A CALABARZON,2015-2016,nat_g10_english,total,48.01,PSY 2019 Table 10.9,False
+IV-A CALABARZON,2015-2016,nat_g10_mathematics,total,33.09,PSY 2019 Table 10.9,False
+IV-A CALABARZON,2015-2016,nat_g10_overall,total,41.8,PSY 2019 Table 10.9,False
+IV-A CALABARZON,2015-2016,nat_g10_science,total,30.18,PSY 2019 Table 10.9,False
+IV-A CALABARZON,2015-2016,nat_g6_english,total,35.6,PSY 2019 Table 10.8,False
+IV-A CALABARZON,2015-2016,nat_g6_mathematics,total,33.87,PSY 2019 Table 10.8,False
+IV-A CALABARZON,2015-2016,nat_g6_overall,total,38.68,PSY 2019 Table 10.8,False
+IV-A CALABARZON,2015-2016,nat_g6_science,total,32.64,PSY 2019 Table 10.8,False
+IV-A CALABARZON,2016-2017,csr_elementary,female,100.0,PSY 2019 Table 10.4,False
+IV-A CALABARZON,2016-2017,csr_elementary,male,99.98,PSY 2019 Table 10.4,False
+IV-A CALABARZON,2016-2017,csr_elementary,total,100.0,PSY 2019 Table 10.4,False
+IV-A CALABARZON,2016-2017,csr_jhs,female,95.01,PSY 2019 Table 10.5,False
+IV-A CALABARZON,2016-2017,csr_jhs,male,87.16,PSY 2019 Table 10.5,False
+IV-A CALABARZON,2016-2017,csr_jhs,total,91.05,PSY 2019 Table 10.5,False
+IV-A CALABARZON,2016-2017,nat_g10_english,total,46.3,PSY 2019 Table 10.9,False
+IV-A CALABARZON,2016-2017,nat_g10_mathematics,total,36.93,PSY 2019 Table 10.9,False
+IV-A CALABARZON,2016-2017,nat_g10_overall,total,44.68,PSY 2019 Table 10.9,False
+IV-A CALABARZON,2016-2017,nat_g10_science,total,35.41,PSY 2019 Table 10.9,False
+IV-A CALABARZON,2016-2017,nat_g6_english,total,36.72,PSY 2019 Table 10.8,False
+IV-A CALABARZON,2016-2017,nat_g6_mathematics,total,32.06,PSY 2019 Table 10.8,False
+IV-A CALABARZON,2016-2017,nat_g6_overall,total,37.67,PSY 2019 Table 10.8,False
+IV-A CALABARZON,2016-2017,nat_g6_science,total,28.75,PSY 2019 Table 10.8,False
+IV-A CALABARZON,2016-2017,ner_elementary,female,97.46,PSY 2019 Table 10.2,False
+IV-A CALABARZON,2016-2017,ner_elementary,male,96.94,PSY 2019 Table 10.2,False
+IV-A CALABARZON,2016-2017,ner_elementary,total,97.2,PSY 2019 Table 10.2,False
+IV-A CALABARZON,2016-2017,ner_jhs,female,86.46,PSY 2019 Table 10.3a,False
+IV-A CALABARZON,2016-2017,ner_jhs,male,76.69,PSY 2019 Table 10.3a,False
+IV-A CALABARZON,2016-2017,ner_jhs,total,81.41,PSY 2019 Table 10.3a,False
+IV-A CALABARZON,2016-2017,ner_shs,female,52.07,PSY 2019 Table 10.3b,False
+IV-A CALABARZON,2016-2017,ner_shs,male,39.51,PSY 2019 Table 10.3b,False
+IV-A CALABARZON,2016-2017,ner_shs,total,45.61,PSY 2019 Table 10.3b,False
+IV-A CALABARZON,2017-2018,csr_elementary,female,99.94,PSY 2022 Table 10.4,False
+IV-A CALABARZON,2017-2018,csr_elementary,male,97.89,PSY 2022 Table 10.4,False
+IV-A CALABARZON,2017-2018,csr_elementary,total,98.96,PSY 2022 Table 10.4,False
+IV-A CALABARZON,2017-2018,csr_jhs,female,94.47,PSY 2022 Table 10.5,False
+IV-A CALABARZON,2017-2018,csr_jhs,male,88.43,PSY 2022 Table 10.5,False
+IV-A CALABARZON,2017-2018,csr_jhs,total,91.43,PSY 2022 Table 10.5,False
+IV-A CALABARZON,2017-2018,ner_elementary,female,96.59,PSY 2022 Table 10.2b,False
+IV-A CALABARZON,2017-2018,ner_elementary,male,96.04,PSY 2022 Table 10.2b,False
+IV-A CALABARZON,2017-2018,ner_elementary,total,96.31,PSY 2022 Table 10.2b,False
+IV-A CALABARZON,2017-2018,ner_jhs,female,87.21,PSY 2022 Table 10.3a,False
+IV-A CALABARZON,2017-2018,ner_jhs,male,78.09,PSY 2022 Table 10.3a,False
+IV-A CALABARZON,2017-2018,ner_jhs,total,82.51,PSY 2022 Table 10.3a,False
+IV-A CALABARZON,2017-2018,ner_shs,female,60.55,PSY 2022 Table 10.3b,False
+IV-A CALABARZON,2017-2018,ner_shs,male,47.62,PSY 2022 Table 10.3b,False
+IV-A CALABARZON,2017-2018,ner_shs,total,53.9,PSY 2022 Table 10.3b,False
+IV-A CALABARZON,2018-2019,csr_elementary,female,100.0,PSY 2022 Table 10.4,False
+IV-A CALABARZON,2018-2019,csr_elementary,male,98.83,PSY 2022 Table 10.4,False
+IV-A CALABARZON,2018-2019,csr_elementary,total,99.8,PSY 2022 Table 10.4,False
+IV-A CALABARZON,2018-2019,csr_jhs,female,96.71,PSY 2022 Table 10.5,False
+IV-A CALABARZON,2018-2019,csr_jhs,male,90.31,PSY 2022 Table 10.5,False
+IV-A CALABARZON,2018-2019,csr_jhs,total,93.66,PSY 2022 Table 10.5,False
+IV-A CALABARZON,2018-2019,ner_elementary,female,97.37,PSY 2022 Table 10.2b,False
+IV-A CALABARZON,2018-2019,ner_elementary,male,97.34,PSY 2022 Table 10.2b,False
+IV-A CALABARZON,2018-2019,ner_elementary,total,97.36,PSY 2022 Table 10.2b,False
+IV-A CALABARZON,2018-2019,ner_jhs,female,89.97,PSY 2022 Table 10.3a,False
+IV-A CALABARZON,2018-2019,ner_jhs,male,83.01,PSY 2022 Table 10.3a,False
+IV-A CALABARZON,2018-2019,ner_jhs,total,86.38,PSY 2022 Table 10.3a,False
+IV-A CALABARZON,2018-2019,ner_shs,female,65.05,PSY 2022 Table 10.3b,False
+IV-A CALABARZON,2018-2019,ner_shs,male,52.0,PSY 2022 Table 10.3b,False
+IV-A CALABARZON,2018-2019,ner_shs,total,58.33,PSY 2022 Table 10.3b,False
+IV-A CALABARZON,2019-2020,csr_elementary,female,100.0,PSY 2022 Table 10.4,False
+IV-A CALABARZON,2019-2020,csr_elementary,male,99.39,PSY 2022 Table 10.4,False
+IV-A CALABARZON,2019-2020,csr_elementary,total,99.86,PSY 2022 Table 10.4,False
+IV-A CALABARZON,2019-2020,csr_jhs,female,94.26,PSY 2022 Table 10.5,False
+IV-A CALABARZON,2019-2020,csr_jhs,male,88.94,PSY 2022 Table 10.5,False
+IV-A CALABARZON,2019-2020,csr_jhs,total,91.55,PSY 2022 Table 10.5,False
+IV-A CALABARZON,2019-2020,ner_elementary,female,98.61,PSY 2022 Table 10.2b,False
+IV-A CALABARZON,2019-2020,ner_elementary,male,97.87,PSY 2022 Table 10.2b,False
+IV-A CALABARZON,2019-2020,ner_elementary,total,98.23,PSY 2022 Table 10.2b,False
+IV-A CALABARZON,2019-2020,ner_jhs,female,91.62,PSY 2022 Table 10.3a,False
+IV-A CALABARZON,2019-2020,ner_jhs,male,84.29,PSY 2022 Table 10.3a,False
+IV-A CALABARZON,2019-2020,ner_jhs,total,87.85,PSY 2022 Table 10.3a,False
+IV-A CALABARZON,2019-2020,ner_shs,female,61.84,PSY 2022 Table 10.3b,False
+IV-A CALABARZON,2019-2020,ner_shs,male,48.16,PSY 2022 Table 10.3b,False
+IV-A CALABARZON,2019-2020,ner_shs,total,54.79,PSY 2022 Table 10.3b,False
+IV-A CALABARZON,2020-2021,csr_elementary,female,80.78,PSY 2022 Table 10.4,False
+IV-A CALABARZON,2020-2021,csr_elementary,male,76.18,PSY 2022 Table 10.4,False
+IV-A CALABARZON,2020-2021,csr_elementary,total,78.39,PSY 2022 Table 10.4,False
+IV-A CALABARZON,2020-2021,csr_jhs,female,85.87,PSY 2022 Table 10.5,False
+IV-A CALABARZON,2020-2021,csr_jhs,male,78.11,PSY 2022 Table 10.5,False
+IV-A CALABARZON,2020-2021,csr_jhs,total,81.89,PSY 2022 Table 10.5,False
+IV-A CALABARZON,2020-2021,ner_elementary,female,92.5,PSY 2022 Table 10.2b,False
+IV-A CALABARZON,2020-2021,ner_elementary,male,91.51,PSY 2022 Table 10.2b,False
+IV-A CALABARZON,2020-2021,ner_elementary,total,91.99,PSY 2022 Table 10.2b,False
+IV-A CALABARZON,2020-2021,ner_jhs,female,88.36,PSY 2022 Table 10.3a,False
+IV-A CALABARZON,2020-2021,ner_jhs,male,80.83,PSY 2022 Table 10.3a,False
+IV-A CALABARZON,2020-2021,ner_jhs,total,84.49,PSY 2022 Table 10.3a,False
+IV-A CALABARZON,2020-2021,ner_shs,female,61.85,PSY 2022 Table 10.3b,False
+IV-A CALABARZON,2020-2021,ner_shs,male,48.19,PSY 2022 Table 10.3b,False
+IV-A CALABARZON,2020-2021,ner_shs,total,54.8,PSY 2022 Table 10.3b,False
+IX - Zamboanga Peninsula,2014-2015,nat_g10_english,total,51.73,PSY 2019 Table 10.9,False
+IX - Zamboanga Peninsula,2014-2015,nat_g10_mathematics,total,58.52,PSY 2019 Table 10.9,False
+IX - Zamboanga Peninsula,2014-2015,nat_g10_overall,total,54.28,PSY 2019 Table 10.9,False
+IX - Zamboanga Peninsula,2014-2015,nat_g10_science,total,53.2,PSY 2019 Table 10.9,False
+IX - Zamboanga Peninsula,2014-2015,nat_g6_english,total,77.92,PSY 2019 Table 10.8,False
+IX - Zamboanga Peninsula,2014-2015,nat_g6_mathematics,total,77.81,PSY 2019 Table 10.8,False
+IX - Zamboanga Peninsula,2014-2015,nat_g6_overall,total,74.84,PSY 2019 Table 10.8,False
+IX - Zamboanga Peninsula,2014-2015,nat_g6_science,total,73.67,PSY 2019 Table 10.8,False
+IX - Zamboanga Peninsula,2015-2016,csr_elementary,female,86.54,PSY 2019 Table 10.4,False
+IX - Zamboanga Peninsula,2015-2016,csr_elementary,male,79.4,PSY 2019 Table 10.4,False
+IX - Zamboanga Peninsula,2015-2016,csr_elementary,total,82.74,PSY 2019 Table 10.4,False
+IX - Zamboanga Peninsula,2015-2016,csr_jhs,female,84.89,PSY 2019 Table 10.5,False
+IX - Zamboanga Peninsula,2015-2016,csr_jhs,male,74.19,PSY 2019 Table 10.5,False
+IX - Zamboanga Peninsula,2015-2016,csr_jhs,total,79.62,PSY 2019 Table 10.5,False
+IX - Zamboanga Peninsula,2015-2016,nat_g6_english,total,40.31,PSY 2019 Table 10.8,False
+IX - Zamboanga Peninsula,2015-2016,nat_g6_mathematics,total,37.02,PSY 2019 Table 10.8,False
+IX - Zamboanga Peninsula,2015-2016,nat_g6_overall,total,41.4,PSY 2019 Table 10.8,False
+IX - Zamboanga Peninsula,2015-2016,nat_g6_science,total,36.08,PSY 2019 Table 10.8,False
+IX - Zamboanga Peninsula,2016-2017,csr_elementary,female,90.66,PSY 2019 Table 10.4,False
+IX - Zamboanga Peninsula,2016-2017,csr_elementary,male,83.56,PSY 2019 Table 10.4,False
+IX - Zamboanga Peninsula,2016-2017,csr_elementary,total,86.89,PSY 2019 Table 10.4,False
+IX - Zamboanga Peninsula,2016-2017,csr_jhs,female,80.11,PSY 2019 Table 10.5,False
+IX - Zamboanga Peninsula,2016-2017,csr_jhs,male,69.91,PSY 2019 Table 10.5,False
+IX - Zamboanga Peninsula,2016-2017,csr_jhs,total,75.17,PSY 2019 Table 10.5,False
+IX - Zamboanga Peninsula,2016-2017,nat_g10_english,total,42.33,PSY 2019 Table 10.9,False
+IX - Zamboanga Peninsula,2016-2017,nat_g10_mathematics,total,35.95,PSY 2019 Table 10.9,False
+IX - Zamboanga Peninsula,2016-2017,nat_g10_overall,total,40.68,PSY 2019 Table 10.9,False
+IX - Zamboanga Peninsula,2016-2017,nat_g10_science,total,33.18,PSY 2019 Table 10.9,False
+IX - Zamboanga Peninsula,2016-2017,nat_g6_english,total,38.9,PSY 2019 Table 10.8,False
+IX - Zamboanga Peninsula,2016-2017,nat_g6_mathematics,total,33.07,PSY 2019 Table 10.8,False
+IX - Zamboanga Peninsula,2016-2017,nat_g6_overall,total,38.0,PSY 2019 Table 10.8,False
+IX - Zamboanga Peninsula,2016-2017,nat_g6_science,total,29.82,PSY 2019 Table 10.8,False
+IX - Zamboanga Peninsula,2016-2017,ner_elementary,female,90.91,PSY 2019 Table 10.2,False
+IX - Zamboanga Peninsula,2016-2017,ner_elementary,male,91.56,PSY 2019 Table 10.2,False
+IX - Zamboanga Peninsula,2016-2017,ner_elementary,total,91.24,PSY 2019 Table 10.2,False
+IX - Zamboanga Peninsula,2016-2017,ner_jhs,female,69.02,PSY 2019 Table 10.3a,False
+IX - Zamboanga Peninsula,2016-2017,ner_jhs,male,55.73,PSY 2019 Table 10.3a,False
+IX - Zamboanga Peninsula,2016-2017,ner_jhs,total,62.18,PSY 2019 Table 10.3a,False
+IX - Zamboanga Peninsula,2016-2017,ner_shs,female,29.84,PSY 2019 Table 10.3b,False
+IX - Zamboanga Peninsula,2016-2017,ner_shs,male,18.34,PSY 2019 Table 10.3b,False
+IX - Zamboanga Peninsula,2016-2017,ner_shs,total,23.92,PSY 2019 Table 10.3b,False
+IX - Zamboanga Peninsula,2017-2018,csr_elementary,female,94.06,PSY 2022 Table 10.4,False
+IX - Zamboanga Peninsula,2017-2018,csr_elementary,male,87.26,PSY 2022 Table 10.4,False
+IX - Zamboanga Peninsula,2017-2018,csr_elementary,total,90.46,PSY 2022 Table 10.4,False
+IX - Zamboanga Peninsula,2017-2018,csr_jhs,female,83.97,PSY 2022 Table 10.5,False
+IX - Zamboanga Peninsula,2017-2018,csr_jhs,male,75.3,PSY 2022 Table 10.5,False
+IX - Zamboanga Peninsula,2017-2018,csr_jhs,total,79.73,PSY 2022 Table 10.5,False
+IX - Zamboanga Peninsula,2017-2018,ner_elementary,female,90.4,PSY 2022 Table 10.2b,False
+IX - Zamboanga Peninsula,2017-2018,ner_elementary,male,90.21,PSY 2022 Table 10.2b,False
+IX - Zamboanga Peninsula,2017-2018,ner_elementary,total,90.3,PSY 2022 Table 10.2b,False
+IX - Zamboanga Peninsula,2017-2018,ner_jhs,female,71.71,PSY 2022 Table 10.3a,False
+IX - Zamboanga Peninsula,2017-2018,ner_jhs,male,59.49,PSY 2022 Table 10.3a,False
+IX - Zamboanga Peninsula,2017-2018,ner_jhs,total,65.44,PSY 2022 Table 10.3a,False
+IX - Zamboanga Peninsula,2017-2018,ner_shs,female,37.34,PSY 2022 Table 10.3b,False
+IX - Zamboanga Peninsula,2017-2018,ner_shs,male,23.87,PSY 2022 Table 10.3b,False
+IX - Zamboanga Peninsula,2017-2018,ner_shs,total,30.4,PSY 2022 Table 10.3b,False
+IX - Zamboanga Peninsula,2018-2019,csr_elementary,female,99.08,PSY 2022 Table 10.4,False
+IX - Zamboanga Peninsula,2018-2019,csr_elementary,male,95.14,PSY 2022 Table 10.4,False
+IX - Zamboanga Peninsula,2018-2019,csr_elementary,total,97.38,PSY 2022 Table 10.4,False
+IX - Zamboanga Peninsula,2018-2019,csr_jhs,female,89.79,PSY 2022 Table 10.5,False
+IX - Zamboanga Peninsula,2018-2019,csr_jhs,male,78.13,PSY 2022 Table 10.5,False
+IX - Zamboanga Peninsula,2018-2019,csr_jhs,total,84.04,PSY 2022 Table 10.5,False
+IX - Zamboanga Peninsula,2018-2019,ner_elementary,female,91.23,PSY 2022 Table 10.2b,False
+IX - Zamboanga Peninsula,2018-2019,ner_elementary,male,91.25,PSY 2022 Table 10.2b,False
+IX - Zamboanga Peninsula,2018-2019,ner_elementary,total,91.24,PSY 2022 Table 10.2b,False
+IX - Zamboanga Peninsula,2018-2019,ner_jhs,female,79.2,PSY 2022 Table 10.3a,False
+IX - Zamboanga Peninsula,2018-2019,ner_jhs,male,68.79,PSY 2022 Table 10.3a,False
+IX - Zamboanga Peninsula,2018-2019,ner_jhs,total,73.88,PSY 2022 Table 10.3a,False
+IX - Zamboanga Peninsula,2018-2019,ner_shs,female,43.56,PSY 2022 Table 10.3b,False
+IX - Zamboanga Peninsula,2018-2019,ner_shs,male,28.98,PSY 2022 Table 10.3b,False
+IX - Zamboanga Peninsula,2018-2019,ner_shs,total,36.04,PSY 2022 Table 10.3b,False
+IX - Zamboanga Peninsula,2019-2020,csr_elementary,female,98.13,PSY 2022 Table 10.4,False
+IX - Zamboanga Peninsula,2019-2020,csr_elementary,male,93.19,PSY 2022 Table 10.4,False
+IX - Zamboanga Peninsula,2019-2020,csr_elementary,total,95.58,PSY 2022 Table 10.4,False
+IX - Zamboanga Peninsula,2019-2020,csr_jhs,female,84.51,PSY 2022 Table 10.5,False
+IX - Zamboanga Peninsula,2019-2020,csr_jhs,male,73.27,PSY 2022 Table 10.5,False
+IX - Zamboanga Peninsula,2019-2020,csr_jhs,total,78.9,PSY 2022 Table 10.5,False
+IX - Zamboanga Peninsula,2019-2020,ner_elementary,female,92.2,PSY 2022 Table 10.2b,False
+IX - Zamboanga Peninsula,2019-2020,ner_elementary,male,91.22,PSY 2022 Table 10.2b,False
+IX - Zamboanga Peninsula,2019-2020,ner_elementary,total,91.7,PSY 2022 Table 10.2b,False
+IX - Zamboanga Peninsula,2019-2020,ner_jhs,female,79.54,PSY 2022 Table 10.3a,False
+IX - Zamboanga Peninsula,2019-2020,ner_jhs,male,69.13,PSY 2022 Table 10.3a,False
+IX - Zamboanga Peninsula,2019-2020,ner_jhs,total,74.24,PSY 2022 Table 10.3a,False
+IX - Zamboanga Peninsula,2019-2020,ner_shs,female,42.28,PSY 2022 Table 10.3b,False
+IX - Zamboanga Peninsula,2019-2020,ner_shs,male,27.06,PSY 2022 Table 10.3b,False
+IX - Zamboanga Peninsula,2019-2020,ner_shs,total,34.43,PSY 2022 Table 10.3b,False
+IX - Zamboanga Peninsula,2020-2021,csr_elementary,female,87.51,PSY 2022 Table 10.4,False
+IX - Zamboanga Peninsula,2020-2021,csr_elementary,male,82.76,PSY 2022 Table 10.4,False
+IX - Zamboanga Peninsula,2020-2021,csr_elementary,total,85.07,PSY 2022 Table 10.4,False
+IX - Zamboanga Peninsula,2020-2021,csr_jhs,female,90.79,PSY 2022 Table 10.5,False
+IX - Zamboanga Peninsula,2020-2021,csr_jhs,male,84.51,PSY 2022 Table 10.5,False
+IX - Zamboanga Peninsula,2020-2021,csr_jhs,total,87.69,PSY 2022 Table 10.5,False
+IX - Zamboanga Peninsula,2020-2021,ner_elementary,female,89.7,PSY 2022 Table 10.2b,False
+IX - Zamboanga Peninsula,2020-2021,ner_elementary,male,88.71,PSY 2022 Table 10.2b,False
+IX - Zamboanga Peninsula,2020-2021,ner_elementary,total,89.19,PSY 2022 Table 10.2b,False
+IX - Zamboanga Peninsula,2020-2021,ner_jhs,female,79.48,PSY 2022 Table 10.3a,False
+IX - Zamboanga Peninsula,2020-2021,ner_jhs,male,70.35,PSY 2022 Table 10.3a,False
+IX - Zamboanga Peninsula,2020-2021,ner_jhs,total,74.84,PSY 2022 Table 10.3a,False
+IX - Zamboanga Peninsula,2020-2021,ner_shs,female,47.0,PSY 2022 Table 10.3b,False
+IX - Zamboanga Peninsula,2020-2021,ner_shs,male,30.44,PSY 2022 Table 10.3b,False
+IX - Zamboanga Peninsula,2020-2021,ner_shs,total,38.45,PSY 2022 Table 10.3b,False
+MIMAROPA,2014-2015,nat_g10_english,total,46.71,PSY 2019 Table 10.9,False
+MIMAROPA,2014-2015,nat_g10_mathematics,total,52.11,PSY 2019 Table 10.9,False
+MIMAROPA,2014-2015,nat_g10_overall,total,52.1,PSY 2019 Table 10.9,False
+MIMAROPA,2014-2015,nat_g10_science,total,48.96,PSY 2019 Table 10.9,False
+MIMAROPA,2014-2015,nat_g6_english,total,77.48,PSY 2019 Table 10.8,False
+MIMAROPA,2014-2015,nat_g6_mathematics,total,77.8,PSY 2019 Table 10.8,False
+MIMAROPA,2014-2015,nat_g6_overall,total,75.93,PSY 2019 Table 10.8,False
+MIMAROPA,2014-2015,nat_g6_science,total,73.96,PSY 2019 Table 10.8,False
+MIMAROPA,2015-2016,csr_elementary,female,95.96,PSY 2019 Table 10.4,False
+MIMAROPA,2015-2016,csr_elementary,male,89.19,PSY 2019 Table 10.4,False
+MIMAROPA,2015-2016,csr_elementary,total,92.35,PSY 2019 Table 10.4,False
+MIMAROPA,2015-2016,csr_jhs,female,87.56,PSY 2019 Table 10.5,False
+MIMAROPA,2015-2016,csr_jhs,male,77.87,PSY 2019 Table 10.5,False
+MIMAROPA,2015-2016,csr_jhs,total,82.65,PSY 2019 Table 10.5,False
+MIMAROPA,2015-2016,nat_g6_english,total,41.49,PSY 2019 Table 10.8,False
+MIMAROPA,2015-2016,nat_g6_mathematics,total,39.11,PSY 2019 Table 10.8,False
+MIMAROPA,2015-2016,nat_g6_overall,total,43.38,PSY 2019 Table 10.8,False
+MIMAROPA,2015-2016,nat_g6_science,total,37.95,PSY 2019 Table 10.8,False
+MIMAROPA,2016-2017,csr_elementary,female,94.98,PSY 2019 Table 10.4,False
+MIMAROPA,2016-2017,csr_elementary,male,90.86,PSY 2019 Table 10.4,False
+MIMAROPA,2016-2017,csr_elementary,total,92.8,PSY 2019 Table 10.4,False
+MIMAROPA,2016-2017,csr_jhs,female,85.09,PSY 2019 Table 10.5,False
+MIMAROPA,2016-2017,csr_jhs,male,76.91,PSY 2019 Table 10.5,False
+MIMAROPA,2016-2017,csr_jhs,total,81.02,PSY 2019 Table 10.5,False
+MIMAROPA,2016-2017,nat_g10_english,total,42.77,PSY 2019 Table 10.9,False
+MIMAROPA,2016-2017,nat_g10_mathematics,total,36.28,PSY 2019 Table 10.9,False
+MIMAROPA,2016-2017,nat_g10_overall,total,43.09,PSY 2019 Table 10.9,False
+MIMAROPA,2016-2017,nat_g10_science,total,34.29,PSY 2019 Table 10.9,False
+MIMAROPA,2016-2017,nat_g6_english,total,39.51,PSY 2019 Table 10.8,False
+MIMAROPA,2016-2017,nat_g6_mathematics,total,33.66,PSY 2019 Table 10.8,False
+MIMAROPA,2016-2017,nat_g6_overall,total,38.86,PSY 2019 Table 10.8,False
+MIMAROPA,2016-2017,nat_g6_science,total,30.48,PSY 2019 Table 10.8,False
+MIMAROPA,2016-2017,ner_elementary,female,94.88,PSY 2019 Table 10.2,False
+MIMAROPA,2016-2017,ner_elementary,male,95.07,PSY 2019 Table 10.2,False
+MIMAROPA,2016-2017,ner_elementary,total,94.98,PSY 2019 Table 10.2,False
+MIMAROPA,2016-2017,ner_jhs,female,79.26,PSY 2019 Table 10.3a,False
+MIMAROPA,2016-2017,ner_jhs,male,68.1,PSY 2019 Table 10.3a,False
+MIMAROPA,2016-2017,ner_jhs,total,73.48,PSY 2019 Table 10.3a,False
+MIMAROPA,2016-2017,ner_shs,female,41.66,PSY 2019 Table 10.3b,False
+MIMAROPA,2016-2017,ner_shs,male,28.95,PSY 2019 Table 10.3b,False
+MIMAROPA,2016-2017,ner_shs,total,35.09,PSY 2019 Table 10.3b,False
+MIMAROPA,2017-2018,csr_elementary,female,96.0,PSY 2022 Table 10.4,False
+MIMAROPA,2017-2018,csr_elementary,male,91.64,PSY 2022 Table 10.4,False
+MIMAROPA,2017-2018,csr_elementary,total,93.7,PSY 2022 Table 10.4,False
+MIMAROPA,2017-2018,csr_jhs,female,89.36,PSY 2022 Table 10.5,False
+MIMAROPA,2017-2018,csr_jhs,male,81.26,PSY 2022 Table 10.5,False
+MIMAROPA,2017-2018,csr_jhs,total,85.29,PSY 2022 Table 10.5,False
+MIMAROPA,2017-2018,ner_elementary,female,92.44,PSY 2022 Table 10.2b,False
+MIMAROPA,2017-2018,ner_elementary,male,92.24,PSY 2022 Table 10.2b,False
+MIMAROPA,2017-2018,ner_elementary,total,92.33,PSY 2022 Table 10.2b,False
+MIMAROPA,2017-2018,ner_jhs,female,81.04,PSY 2022 Table 10.3a,False
+MIMAROPA,2017-2018,ner_jhs,male,70.72,PSY 2022 Table 10.3a,False
+MIMAROPA,2017-2018,ner_jhs,total,75.71,PSY 2022 Table 10.3a,False
+MIMAROPA,2017-2018,ner_shs,female,50.67,PSY 2022 Table 10.3b,False
+MIMAROPA,2017-2018,ner_shs,male,36.37,PSY 2022 Table 10.3b,False
+MIMAROPA,2017-2018,ner_shs,total,43.27,PSY 2022 Table 10.3b,False
+MIMAROPA,2018-2019,csr_elementary,female,97.33,PSY 2022 Table 10.4,False
+MIMAROPA,2018-2019,csr_elementary,male,93.55,PSY 2022 Table 10.4,False
+MIMAROPA,2018-2019,csr_elementary,total,95.37,PSY 2022 Table 10.4,False
+MIMAROPA,2018-2019,csr_jhs,female,88.91,PSY 2022 Table 10.5,False
+MIMAROPA,2018-2019,csr_jhs,male,80.36,PSY 2022 Table 10.5,False
+MIMAROPA,2018-2019,csr_jhs,total,84.59,PSY 2022 Table 10.5,False
+MIMAROPA,2018-2019,ner_elementary,female,91.1,PSY 2022 Table 10.2b,False
+MIMAROPA,2018-2019,ner_elementary,male,90.88,PSY 2022 Table 10.2b,False
+MIMAROPA,2018-2019,ner_elementary,total,90.99,PSY 2022 Table 10.2b,False
+MIMAROPA,2018-2019,ner_jhs,female,83.95,PSY 2022 Table 10.3a,False
+MIMAROPA,2018-2019,ner_jhs,male,75.79,PSY 2022 Table 10.3a,False
+MIMAROPA,2018-2019,ner_jhs,total,79.74,PSY 2022 Table 10.3a,False
+MIMAROPA,2018-2019,ner_shs,female,55.51,PSY 2022 Table 10.3b,False
+MIMAROPA,2018-2019,ner_shs,male,41.29,PSY 2022 Table 10.3b,False
+MIMAROPA,2018-2019,ner_shs,total,48.14,PSY 2022 Table 10.3b,False
+MIMAROPA,2019-2020,csr_elementary,female,98.83,PSY 2022 Table 10.4,False
+MIMAROPA,2019-2020,csr_elementary,male,95.93,PSY 2022 Table 10.4,False
+MIMAROPA,2019-2020,csr_elementary,total,97.34,PSY 2022 Table 10.4,False
+MIMAROPA,2019-2020,csr_jhs,female,89.9,PSY 2022 Table 10.5,False
+MIMAROPA,2019-2020,csr_jhs,male,82.6,PSY 2022 Table 10.5,False
+MIMAROPA,2019-2020,csr_jhs,total,86.18,PSY 2022 Table 10.5,False
+MIMAROPA,2019-2020,ner_elementary,female,90.75,PSY 2022 Table 10.2b,False
+MIMAROPA,2019-2020,ner_elementary,male,89.79,PSY 2022 Table 10.2b,False
+MIMAROPA,2019-2020,ner_elementary,total,90.26,PSY 2022 Table 10.2b,False
+MIMAROPA,2019-2020,ner_jhs,female,85.31,PSY 2022 Table 10.3a,False
+MIMAROPA,2019-2020,ner_jhs,male,77.19,PSY 2022 Table 10.3a,False
+MIMAROPA,2019-2020,ner_jhs,total,81.12,PSY 2022 Table 10.3a,False
+MIMAROPA,2019-2020,ner_shs,female,53.52,PSY 2022 Table 10.3b,False
+MIMAROPA,2019-2020,ner_shs,male,39.02,PSY 2022 Table 10.3b,False
+MIMAROPA,2019-2020,ner_shs,total,46.0,PSY 2022 Table 10.3b,False
+MIMAROPA,2020-2021,csr_elementary,female,92.49,PSY 2022 Table 10.4,False
+MIMAROPA,2020-2021,csr_elementary,male,89.54,PSY 2022 Table 10.4,False
+MIMAROPA,2020-2021,csr_elementary,total,90.97,PSY 2022 Table 10.4,False
+MIMAROPA,2020-2021,csr_jhs,female,89.11,PSY 2022 Table 10.5,False
+MIMAROPA,2020-2021,csr_jhs,male,81.09,PSY 2022 Table 10.5,False
+MIMAROPA,2020-2021,csr_jhs,total,85.02,PSY 2022 Table 10.5,False
+MIMAROPA,2020-2021,ner_elementary,female,86.61,PSY 2022 Table 10.2b,False
+MIMAROPA,2020-2021,ner_elementary,male,85.82,PSY 2022 Table 10.2b,False
+MIMAROPA,2020-2021,ner_elementary,total,86.21,PSY 2022 Table 10.2b,False
+MIMAROPA,2020-2021,ner_jhs,female,84.97,PSY 2022 Table 10.3a,False
+MIMAROPA,2020-2021,ner_jhs,male,76.79,PSY 2022 Table 10.3a,False
+MIMAROPA,2020-2021,ner_jhs,total,80.76,PSY 2022 Table 10.3a,False
+MIMAROPA,2020-2021,ner_shs,female,57.96,PSY 2022 Table 10.3b,False
+MIMAROPA,2020-2021,ner_shs,male,43.0,PSY 2022 Table 10.3b,False
+MIMAROPA,2020-2021,ner_shs,total,50.2,PSY 2022 Table 10.3b,False
+NCR,2014-2015,nat_g10_english,total,46.08,PSY 2019 Table 10.9,False
+NCR,2014-2015,nat_g10_mathematics,total,44.37,PSY 2019 Table 10.9,False
+NCR,2014-2015,nat_g10_overall,total,49.28,PSY 2019 Table 10.9,False
+NCR,2014-2015,nat_g10_science,total,45.12,PSY 2019 Table 10.9,False
+NCR,2014-2015,nat_g6_english,total,60.58,PSY 2019 Table 10.8,False
+NCR,2014-2015,nat_g6_mathematics,total,54.74,PSY 2019 Table 10.8,False
+NCR,2014-2015,nat_g6_overall,total,58.05,PSY 2019 Table 10.8,False
+NCR,2014-2015,nat_g6_science,total,56.29,PSY 2019 Table 10.8,False
+NCR,2015-2016,csr_elementary,female,93.24,PSY 2019 Table 10.4,False
+NCR,2015-2016,csr_elementary,male,87.96,PSY 2019 Table 10.4,False
+NCR,2015-2016,csr_elementary,total,90.48,PSY 2019 Table 10.4,False
+NCR,2015-2016,csr_jhs,female,89.62,PSY 2019 Table 10.5,False
+NCR,2015-2016,csr_jhs,male,82.26,PSY 2019 Table 10.5,False
+NCR,2015-2016,csr_jhs,total,85.88,PSY 2019 Table 10.5,False
+NCR,2015-2016,nat_g10_english,total,56.0,PSY 2019 Table 10.9,False
+NCR,2015-2016,nat_g10_mathematics,total,37.26,PSY 2019 Table 10.9,False
+NCR,2015-2016,nat_g10_overall,total,47.05,PSY 2019 Table 10.9,False
+NCR,2015-2016,nat_g10_science,total,33.42,PSY 2019 Table 10.9,False
+NCR,2015-2016,nat_g6_english,total,37.78,PSY 2019 Table 10.8,False
+NCR,2015-2016,nat_g6_mathematics,total,35.33,PSY 2019 Table 10.8,False
+NCR,2015-2016,nat_g6_overall,total,39.71,PSY 2019 Table 10.8,False
+NCR,2015-2016,nat_g6_science,total,33.98,PSY 2019 Table 10.8,False
+NCR,2016-2017,csr_elementary,female,88.49,PSY 2019 Table 10.4,False
+NCR,2016-2017,csr_elementary,male,86.15,PSY 2019 Table 10.4,False
+NCR,2016-2017,csr_elementary,total,87.28,PSY 2019 Table 10.4,False
+NCR,2016-2017,csr_jhs,female,86.54,PSY 2019 Table 10.5,False
+NCR,2016-2017,csr_jhs,male,78.77,PSY 2019 Table 10.5,False
+NCR,2016-2017,csr_jhs,total,82.65,PSY 2019 Table 10.5,False
+NCR,2016-2017,nat_g10_english,total,51.41,PSY 2019 Table 10.9,False
+NCR,2016-2017,nat_g10_mathematics,total,39.91,PSY 2019 Table 10.9,False
+NCR,2016-2017,nat_g10_overall,total,48.28,PSY 2019 Table 10.9,False
+NCR,2016-2017,nat_g10_science,total,39.17,PSY 2019 Table 10.9,False
+NCR,2016-2017,nat_g6_english,total,37.85,PSY 2019 Table 10.8,False
+NCR,2016-2017,nat_g6_mathematics,total,33.91,PSY 2019 Table 10.8,False
+NCR,2016-2017,nat_g6_overall,total,38.48,PSY 2019 Table 10.8,False
+NCR,2016-2017,nat_g6_science,total,29.89,PSY 2019 Table 10.8,False
+NCR,2016-2017,ner_elementary,female,96.58,PSY 2019 Table 10.2,False
+NCR,2016-2017,ner_elementary,male,95.3,PSY 2019 Table 10.2,False
+NCR,2016-2017,ner_elementary,total,95.92,PSY 2019 Table 10.2,False
+NCR,2016-2017,ner_jhs,female,88.33,PSY 2019 Table 10.3a,False
+NCR,2016-2017,ner_jhs,male,78.7,PSY 2019 Table 10.3a,False
+NCR,2016-2017,ner_jhs,total,83.37,PSY 2019 Table 10.3a,False
+NCR,2016-2017,ner_shs,female,63.06,PSY 2019 Table 10.3b,False
+NCR,2016-2017,ner_shs,male,47.9,PSY 2019 Table 10.3b,False
+NCR,2016-2017,ner_shs,total,55.32,PSY 2019 Table 10.3b,False
+NCR,2017-2018,csr_elementary,female,97.28,PSY 2022 Table 10.4,False
+NCR,2017-2018,csr_elementary,male,94.64,PSY 2022 Table 10.4,False
+NCR,2017-2018,csr_elementary,total,95.91,PSY 2022 Table 10.4,False
+NCR,2017-2018,csr_jhs,female,94.91,PSY 2022 Table 10.5,False
+NCR,2017-2018,csr_jhs,male,87.87,PSY 2022 Table 10.5,False
+NCR,2017-2018,csr_jhs,total,91.38,PSY 2022 Table 10.5,False
+NCR,2017-2018,ner_elementary,female,93.5,PSY 2022 Table 10.2b,False
+NCR,2017-2018,ner_elementary,male,92.2,PSY 2022 Table 10.2b,False
+NCR,2017-2018,ner_elementary,total,92.83,PSY 2022 Table 10.2b,False
+NCR,2017-2018,ner_jhs,female,89.56,PSY 2022 Table 10.3a,False
+NCR,2017-2018,ner_jhs,male,80.22,PSY 2022 Table 10.3a,False
+NCR,2017-2018,ner_jhs,total,84.76,PSY 2022 Table 10.3a,False
+NCR,2017-2018,ner_shs,female,70.11,PSY 2022 Table 10.3b,False
+NCR,2017-2018,ner_shs,male,55.67,PSY 2022 Table 10.3b,False
+NCR,2017-2018,ner_shs,total,62.74,PSY 2022 Table 10.3b,False
+NCR,2018-2019,csr_elementary,female,100.0,PSY 2022 Table 10.4,False
+NCR,2018-2019,csr_elementary,male,97.85,PSY 2022 Table 10.4,False
+NCR,2018-2019,csr_elementary,total,99.04,PSY 2022 Table 10.4,False
+NCR,2018-2019,csr_jhs,female,96.13,PSY 2022 Table 10.5,False
+NCR,2018-2019,csr_jhs,male,89.49,PSY 2022 Table 10.5,False
+NCR,2018-2019,csr_jhs,total,92.8,PSY 2022 Table 10.5,False
+NCR,2018-2019,ner_elementary,female,92.38,PSY 2022 Table 10.2b,False
+NCR,2018-2019,ner_elementary,male,91.85,PSY 2022 Table 10.2b,False
+NCR,2018-2019,ner_elementary,total,92.11,PSY 2022 Table 10.2b,False
+NCR,2018-2019,ner_jhs,female,92.64,PSY 2022 Table 10.3a,False
+NCR,2018-2019,ner_jhs,male,85.04,PSY 2022 Table 10.3a,False
+NCR,2018-2019,ner_jhs,total,88.74,PSY 2022 Table 10.3a,False
+NCR,2018-2019,ner_shs,female,76.42,PSY 2022 Table 10.3b,False
+NCR,2018-2019,ner_shs,male,61.17,PSY 2022 Table 10.3b,False
+NCR,2018-2019,ner_shs,total,68.63,PSY 2022 Table 10.3b,False
+NCR,2019-2020,csr_elementary,female,95.89,PSY 2022 Table 10.4,False
+NCR,2019-2020,csr_elementary,male,94.43,PSY 2022 Table 10.4,False
+NCR,2019-2020,csr_elementary,total,95.17,PSY 2022 Table 10.4,False
+NCR,2019-2020,csr_jhs,female,91.63,PSY 2022 Table 10.5,False
+NCR,2019-2020,csr_jhs,male,85.74,PSY 2022 Table 10.5,False
+NCR,2019-2020,csr_jhs,total,88.66,PSY 2022 Table 10.5,False
+NCR,2019-2020,ner_elementary,female,90.42,PSY 2022 Table 10.2b,False
+NCR,2019-2020,ner_elementary,male,89.43,PSY 2022 Table 10.2b,False
+NCR,2019-2020,ner_elementary,total,89.91,PSY 2022 Table 10.2b,False
+NCR,2019-2020,ner_jhs,female,93.47,PSY 2022 Table 10.3a,False
+NCR,2019-2020,ner_jhs,male,86.06,PSY 2022 Table 10.3a,False
+NCR,2019-2020,ner_jhs,total,89.68,PSY 2022 Table 10.3a,False
+NCR,2019-2020,ner_shs,female,70.0,PSY 2022 Table 10.3b,False
+NCR,2019-2020,ner_shs,male,54.93,PSY 2022 Table 10.3b,False
+NCR,2019-2020,ner_shs,total,62.28,PSY 2022 Table 10.3b,False
+NCR,2020-2021,csr_elementary,female,72.04,PSY 2022 Table 10.4,False
+NCR,2020-2021,csr_elementary,male,67.78,PSY 2022 Table 10.4,False
+NCR,2020-2021,csr_elementary,total,69.83,PSY 2022 Table 10.4,False
+NCR,2020-2021,csr_jhs,female,78.47,PSY 2022 Table 10.5,False
+NCR,2020-2021,csr_jhs,male,70.85,PSY 2022 Table 10.5,False
+NCR,2020-2021,csr_jhs,total,74.58,PSY 2022 Table 10.5,False
+NCR,2020-2021,ner_elementary,female,81.69,PSY 2022 Table 10.2b,False
+NCR,2020-2021,ner_elementary,male,80.63,PSY 2022 Table 10.2b,False
+NCR,2020-2021,ner_elementary,total,81.15,PSY 2022 Table 10.2b,False
+NCR,2020-2021,ner_jhs,female,88.96,PSY 2022 Table 10.3a,False
+NCR,2020-2021,ner_jhs,male,81.52,PSY 2022 Table 10.3a,False
+NCR,2020-2021,ner_jhs,total,85.16,PSY 2022 Table 10.3a,False
+NCR,2020-2021,ner_shs,female,63.81,PSY 2022 Table 10.3b,False
+NCR,2020-2021,ner_shs,male,49.44,PSY 2022 Table 10.3b,False
+NCR,2020-2021,ner_shs,total,56.44,PSY 2022 Table 10.3b,False
+Philippines,2014-2015,nat_g10_english,total,46.45,PSY 2019 Table 10.9,True
+Philippines,2014-2015,nat_g10_mathematics,total,47.37,PSY 2019 Table 10.9,True
+Philippines,2014-2015,nat_g10_overall,total,49.48,PSY 2019 Table 10.9,True
+Philippines,2014-2015,nat_g10_science,total,46.56,PSY 2019 Table 10.9,True
+Philippines,2014-2015,nat_g6_english,total,71.8,PSY 2019 Table 10.8,True
+Philippines,2014-2015,nat_g6_mathematics,total,69.71,PSY 2019 Table 10.8,True
+Philippines,2014-2015,nat_g6_overall,total,69.1,PSY 2019 Table 10.8,True
+Philippines,2014-2015,nat_g6_science,total,67.19,PSY 2019 Table 10.8,True
+Philippines,2015-2016,csr_elementary,female,90.55,PSY 2019 Table 10.4,True
+Philippines,2015-2016,csr_elementary,male,84.81,PSY 2019 Table 10.4,True
+Philippines,2015-2016,csr_elementary,total,87.52,PSY 2019 Table 10.4,True
+Philippines,2015-2016,csr_jhs,female,85.87,PSY 2019 Table 10.5,True
+Philippines,2015-2016,csr_jhs,male,77.33,PSY 2019 Table 10.5,True
+Philippines,2015-2016,csr_jhs,total,81.56,PSY 2019 Table 10.5,True
+Philippines,2015-2016,nat_g10_english,total,51.97,PSY 2019 Table 10.9,True
+Philippines,2015-2016,nat_g10_mathematics,total,35.55,PSY 2019 Table 10.9,True
+Philippines,2015-2016,nat_g10_overall,total,44.66,PSY 2019 Table 10.9,True
+Philippines,2015-2016,nat_g10_science,total,32.17,PSY 2019 Table 10.9,True
+Philippines,2015-2016,nat_g6_english,total,39.8,PSY 2019 Table 10.8,True
+Philippines,2015-2016,nat_g6_mathematics,total,36.63,PSY 2019 Table 10.8,True
+Philippines,2015-2016,nat_g6_overall,total,41.45,PSY 2019 Table 10.8,True
+Philippines,2015-2016,nat_g6_science,total,35.97,PSY 2019 Table 10.8,True
+Philippines,2016-2017,csr_elementary,female,95.98,PSY 2019 Table 10.4,True
+Philippines,2016-2017,csr_elementary,male,91.84,PSY 2019 Table 10.4,True
+Philippines,2016-2017,csr_elementary,total,93.81,PSY 2019 Table 10.4,True
+Philippines,2016-2017,csr_jhs,female,87.44,PSY 2019 Table 10.5,True
+Philippines,2016-2017,csr_jhs,male,78.65,PSY 2019 Table 10.5,True
+Philippines,2016-2017,csr_jhs,total,83.06,PSY 2019 Table 10.5,True
+Philippines,2016-2017,nat_g10_english,total,46.01,PSY 2019 Table 10.9,True
+Philippines,2016-2017,nat_g10_mathematics,total,37.3,PSY 2019 Table 10.9,True
+Philippines,2016-2017,nat_g10_overall,total,44.08,PSY 2019 Table 10.9,True
+Philippines,2016-2017,nat_g10_science,total,35.68,PSY 2019 Table 10.9,True
+Philippines,2016-2017,nat_g6_english,total,40.37,PSY 2019 Table 10.8,True
+Philippines,2016-2017,nat_g6_mathematics,total,34.75,PSY 2019 Table 10.8,True
+Philippines,2016-2017,nat_g6_overall,total,39.95,PSY 2019 Table 10.8,True
+Philippines,2016-2017,nat_g6_science,total,30.94,PSY 2019 Table 10.8,True
+Philippines,2016-2017,ner_elementary,female,96.12,PSY 2019 Table 10.2,True
+Philippines,2016-2017,ner_elementary,male,96.17,PSY 2019 Table 10.2,True
+Philippines,2016-2017,ner_elementary,total,96.15,PSY 2019 Table 10.2,True
+Philippines,2016-2017,ner_jhs,female,79.94,PSY 2019 Table 10.3a,True
+Philippines,2016-2017,ner_jhs,male,68.79,PSY 2019 Table 10.3a,True
+Philippines,2016-2017,ner_jhs,total,74.19,PSY 2019 Table 10.3a,True
+Philippines,2016-2017,ner_shs,female,44.14,PSY 2019 Table 10.3b,True
+Philippines,2016-2017,ner_shs,male,31.03,PSY 2019 Table 10.3b,True
+Philippines,2016-2017,ner_shs,total,37.38,PSY 2019 Table 10.3b,True
+Philippines,2017-2018,csr_elementary,female,95.65,PSY 2022 Table 10.4,True
+Philippines,2017-2018,csr_elementary,male,91.87,PSY 2022 Table 10.4,True
+Philippines,2017-2018,csr_elementary,total,93.67,PSY 2022 Table 10.4,True
+Philippines,2017-2018,csr_jhs,female,89.38,PSY 2022 Table 10.5,True
+Philippines,2017-2018,csr_jhs,male,81.91,PSY 2022 Table 10.5,True
+Philippines,2017-2018,csr_jhs,total,85.65,PSY 2022 Table 10.5,True
+Philippines,2017-2018,ner_elementary,female,94.27,PSY 2022 Table 10.2b,True
+Philippines,2017-2018,ner_elementary,male,94.12,PSY 2022 Table 10.2b,True
+Philippines,2017-2018,ner_elementary,total,94.19,PSY 2022 Table 10.2b,True
+Philippines,2017-2018,ner_jhs,female,81.42,PSY 2022 Table 10.3a,True
+Philippines,2017-2018,ner_jhs,male,70.88,PSY 2022 Table 10.3a,True
+Philippines,2017-2018,ner_jhs,total,75.99,PSY 2022 Table 10.3a,True
+Philippines,2017-2018,ner_shs,female,53.48,PSY 2022 Table 10.3b,True
+Philippines,2017-2018,ner_shs,male,39.2,PSY 2022 Table 10.3b,True
+Philippines,2017-2018,ner_shs,total,46.12,PSY 2022 Table 10.3b,True
+Philippines,2018-2019,csr_elementary,female,99.12,PSY 2022 Table 10.4,True
+Philippines,2018-2019,csr_elementary,male,95.74,PSY 2022 Table 10.4,True
+Philippines,2018-2019,csr_elementary,total,97.37,PSY 2022 Table 10.4,True
+Philippines,2018-2019,csr_jhs,female,93.55,PSY 2022 Table 10.5,True
+Philippines,2018-2019,csr_jhs,male,85.4,PSY 2022 Table 10.5,True
+Philippines,2018-2019,csr_jhs,total,89.47,PSY 2022 Table 10.5,True
+Philippines,2018-2019,ner_elementary,female,93.85,PSY 2022 Table 10.2b,True
+Philippines,2018-2019,ner_elementary,male,94.25,PSY 2022 Table 10.2b,True
+Philippines,2018-2019,ner_elementary,total,94.05,PSY 2022 Table 10.2b,True
+Philippines,2018-2019,ner_jhs,female,85.82,PSY 2022 Table 10.3a,True
+Philippines,2018-2019,ner_jhs,male,77.24,PSY 2022 Table 10.3a,True
+Philippines,2018-2019,ner_jhs,total,81.41,PSY 2022 Table 10.3a,True
+Philippines,2018-2019,ner_shs,female,58.72,PSY 2022 Table 10.3b,True
+Philippines,2018-2019,ner_shs,male,44.21,PSY 2022 Table 10.3b,True
+Philippines,2018-2019,ner_shs,total,51.24,PSY 2022 Table 10.3b,True
+Philippines,2019-2020,csr_elementary,female,98.45,PSY 2022 Table 10.4,True
+Philippines,2019-2020,csr_elementary,male,95.96,PSY 2022 Table 10.4,True
+Philippines,2019-2020,csr_elementary,total,97.18,PSY 2022 Table 10.4,True
+Philippines,2019-2020,csr_jhs,female,90.87,PSY 2022 Table 10.5,True
+Philippines,2019-2020,csr_jhs,male,83.19,PSY 2022 Table 10.5,True
+Philippines,2019-2020,csr_jhs,total,86.99,PSY 2022 Table 10.5,True
+Philippines,2019-2020,ner_elementary,female,94.15,PSY 2022 Table 10.2b,True
+Philippines,2019-2020,ner_elementary,male,93.79,PSY 2022 Table 10.2b,True
+Philippines,2019-2020,ner_elementary,total,93.96,PSY 2022 Table 10.2b,True
+Philippines,2019-2020,ner_jhs,female,87.2,PSY 2022 Table 10.3a,True
+Philippines,2019-2020,ner_jhs,male,78.8,PSY 2022 Table 10.3a,True
+Philippines,2019-2020,ner_jhs,total,82.89,PSY 2022 Table 10.3a,True
+Philippines,2019-2020,ner_shs,female,55.34,PSY 2022 Table 10.3b,True
+Philippines,2019-2020,ner_shs,male,40.65,PSY 2022 Table 10.3b,True
+Philippines,2019-2020,ner_shs,total,47.76,PSY 2022 Table 10.3b,True
+Philippines,2020-2021,csr_elementary,female,84.95,PSY 2022 Table 10.4,True
+Philippines,2020-2021,csr_elementary,male,81.22,PSY 2022 Table 10.4,True
+Philippines,2020-2021,csr_elementary,total,83.02,PSY 2022 Table 10.4,True
+Philippines,2020-2021,csr_jhs,female,86.47,PSY 2022 Table 10.5,True
+Philippines,2020-2021,csr_jhs,male,79.28,PSY 2022 Table 10.5,True
+Philippines,2020-2021,csr_jhs,total,82.82,PSY 2022 Table 10.5,True
+Philippines,2020-2021,ner_elementary,female,89.29,PSY 2022 Table 10.2b,True
+Philippines,2020-2021,ner_elementary,male,88.93,PSY 2022 Table 10.2b,True
+Philippines,2020-2021,ner_elementary,total,89.11,PSY 2022 Table 10.2b,True
+Philippines,2020-2021,ner_jhs,female,85.5,PSY 2022 Table 10.3a,True
+Philippines,2020-2021,ner_jhs,male,77.66,PSY 2022 Table 10.3a,True
+Philippines,2020-2021,ner_jhs,total,81.49,PSY 2022 Table 10.3a,True
+Philippines,2020-2021,ner_shs,female,57.41,PSY 2022 Table 10.3b,True
+Philippines,2020-2021,ner_shs,male,42.05,PSY 2022 Table 10.3b,True
+Philippines,2020-2021,ner_shs,total,49.48,PSY 2022 Table 10.3b,True
+V - Bicol Region,2014-2015,nat_g10_english,total,42.28,PSY 2019 Table 10.9,False
+V - Bicol Region,2014-2015,nat_g10_mathematics,total,43.49,PSY 2019 Table 10.9,False
+V - Bicol Region,2014-2015,nat_g10_overall,total,46.9,PSY 2019 Table 10.9,False
+V - Bicol Region,2014-2015,nat_g10_science,total,43.69,PSY 2019 Table 10.9,False
+V - Bicol Region,2014-2015,nat_g6_english,total,69.64,PSY 2019 Table 10.8,False
+V - Bicol Region,2014-2015,nat_g6_mathematics,total,68.94,PSY 2019 Table 10.8,False
+V - Bicol Region,2014-2015,nat_g6_overall,total,67.95,PSY 2019 Table 10.8,False
+V - Bicol Region,2014-2015,nat_g6_science,total,65.21,PSY 2019 Table 10.8,False
+V - Bicol Region,2015-2016,csr_elementary,female,91.06,PSY 2019 Table 10.4,False
+V - Bicol Region,2015-2016,csr_elementary,male,86.07,PSY 2019 Table 10.4,False
+V - Bicol Region,2015-2016,csr_elementary,total,88.4,PSY 2019 Table 10.4,False
+V - Bicol Region,2015-2016,csr_jhs,female,83.16,PSY 2019 Table 10.5,False
+V - Bicol Region,2015-2016,csr_jhs,male,71.21,PSY 2019 Table 10.5,False
+V - Bicol Region,2015-2016,csr_jhs,total,77.08,PSY 2019 Table 10.5,False
+V - Bicol Region,2015-2016,nat_g6_english,total,46.53,PSY 2019 Table 10.8,False
+V - Bicol Region,2015-2016,nat_g6_mathematics,total,43.23,PSY 2019 Table 10.8,False
+V - Bicol Region,2015-2016,nat_g6_overall,total,46.27,PSY 2019 Table 10.8,False
+V - Bicol Region,2015-2016,nat_g6_science,total,40.53,PSY 2019 Table 10.8,False
+V - Bicol Region,2016-2017,csr_elementary,female,97.63,PSY 2019 Table 10.4,False
+V - Bicol Region,2016-2017,csr_elementary,male,93.44,PSY 2019 Table 10.4,False
+V - Bicol Region,2016-2017,csr_elementary,total,95.41,PSY 2019 Table 10.4,False
+V - Bicol Region,2016-2017,csr_jhs,female,84.84,PSY 2019 Table 10.5,False
+V - Bicol Region,2016-2017,csr_jhs,male,73.11,PSY 2019 Table 10.5,False
+V - Bicol Region,2016-2017,csr_jhs,total,79.02,PSY 2019 Table 10.5,False
+V - Bicol Region,2016-2017,nat_g10_english,total,43.15,PSY 2019 Table 10.9,False
+V - Bicol Region,2016-2017,nat_g10_mathematics,total,35.52,PSY 2019 Table 10.9,False
+V - Bicol Region,2016-2017,nat_g10_overall,total,42.64,PSY 2019 Table 10.9,False
+V - Bicol Region,2016-2017,nat_g10_science,total,33.99,PSY 2019 Table 10.9,False
+V - Bicol Region,2016-2017,nat_g6_english,total,43.17,PSY 2019 Table 10.8,False
+V - Bicol Region,2016-2017,nat_g6_mathematics,total,35.49,PSY 2019 Table 10.8,False
+V - Bicol Region,2016-2017,nat_g6_overall,total,40.3,PSY 2019 Table 10.8,False
+V - Bicol Region,2016-2017,nat_g6_science,total,31.39,PSY 2019 Table 10.8,False
+V - Bicol Region,2016-2017,ner_elementary,female,95.12,PSY 2019 Table 10.2,False
+V - Bicol Region,2016-2017,ner_elementary,male,96.38,PSY 2019 Table 10.2,False
+V - Bicol Region,2016-2017,ner_elementary,total,95.77,PSY 2019 Table 10.2,False
+V - Bicol Region,2016-2017,ner_jhs,female,79.33,PSY 2019 Table 10.3a,False
+V - Bicol Region,2016-2017,ner_jhs,male,66.68,PSY 2019 Table 10.3a,False
+V - Bicol Region,2016-2017,ner_jhs,total,72.78,PSY 2019 Table 10.3a,False
+V - Bicol Region,2016-2017,ner_shs,female,34.98,PSY 2019 Table 10.3b,False
+V - Bicol Region,2016-2017,ner_shs,male,22.19,PSY 2019 Table 10.3b,False
+V - Bicol Region,2016-2017,ner_shs,total,28.35,PSY 2019 Table 10.3b,False
+V - Bicol Region,2017-2018,csr_elementary,female,96.16,PSY 2022 Table 10.4,False
+V - Bicol Region,2017-2018,csr_elementary,male,92.98,PSY 2022 Table 10.4,False
+V - Bicol Region,2017-2018,csr_elementary,total,94.48,PSY 2022 Table 10.4,False
+V - Bicol Region,2017-2018,csr_jhs,female,89.29,PSY 2022 Table 10.5,False
+V - Bicol Region,2017-2018,csr_jhs,male,80.69,PSY 2022 Table 10.5,False
+V - Bicol Region,2017-2018,csr_jhs,total,85.02,PSY 2022 Table 10.5,False
+V - Bicol Region,2017-2018,ner_elementary,female,92.96,PSY 2022 Table 10.2b,False
+V - Bicol Region,2017-2018,ner_elementary,male,94.13,PSY 2022 Table 10.2b,False
+V - Bicol Region,2017-2018,ner_elementary,total,93.56,PSY 2022 Table 10.2b,False
+V - Bicol Region,2017-2018,ner_jhs,female,81.86,PSY 2022 Table 10.3a,False
+V - Bicol Region,2017-2018,ner_jhs,male,70.27,PSY 2022 Table 10.3a,False
+V - Bicol Region,2017-2018,ner_jhs,total,75.88,PSY 2022 Table 10.3a,False
+V - Bicol Region,2017-2018,ner_shs,female,47.68,PSY 2022 Table 10.3b,False
+V - Bicol Region,2017-2018,ner_shs,male,32.16,PSY 2022 Table 10.3b,False
+V - Bicol Region,2017-2018,ner_shs,total,39.63,PSY 2022 Table 10.3b,False
+V - Bicol Region,2018-2019,csr_elementary,female,98.79,PSY 2022 Table 10.4,False
+V - Bicol Region,2018-2019,csr_elementary,male,95.56,PSY 2022 Table 10.4,False
+V - Bicol Region,2018-2019,csr_elementary,total,97.11,PSY 2022 Table 10.4,False
+V - Bicol Region,2018-2019,csr_jhs,female,92.99,PSY 2022 Table 10.5,False
+V - Bicol Region,2018-2019,csr_jhs,male,82.52,PSY 2022 Table 10.5,False
+V - Bicol Region,2018-2019,csr_jhs,total,87.73,PSY 2022 Table 10.5,False
+V - Bicol Region,2018-2019,ner_elementary,female,92.38,PSY 2022 Table 10.2b,False
+V - Bicol Region,2018-2019,ner_elementary,male,93.82,PSY 2022 Table 10.2b,False
+V - Bicol Region,2018-2019,ner_elementary,total,93.12,PSY 2022 Table 10.2b,False
+V - Bicol Region,2018-2019,ner_jhs,female,87.51,PSY 2022 Table 10.3a,False
+V - Bicol Region,2018-2019,ner_jhs,male,78.71,PSY 2022 Table 10.3a,False
+V - Bicol Region,2018-2019,ner_jhs,total,82.97,PSY 2022 Table 10.3a,False
+V - Bicol Region,2018-2019,ner_shs,female,54.49,PSY 2022 Table 10.3b,False
+V - Bicol Region,2018-2019,ner_shs,male,37.74,PSY 2022 Table 10.3b,False
+V - Bicol Region,2018-2019,ner_shs,total,45.8,PSY 2022 Table 10.3b,False
+V - Bicol Region,2019-2020,csr_elementary,female,97.96,PSY 2022 Table 10.4,False
+V - Bicol Region,2019-2020,csr_elementary,male,95.03,PSY 2022 Table 10.4,False
+V - Bicol Region,2019-2020,csr_elementary,total,96.44,PSY 2022 Table 10.4,False
+V - Bicol Region,2019-2020,csr_jhs,female,89.06,PSY 2022 Table 10.5,False
+V - Bicol Region,2019-2020,csr_jhs,male,79.38,PSY 2022 Table 10.5,False
+V - Bicol Region,2019-2020,csr_jhs,total,84.11,PSY 2022 Table 10.5,False
+V - Bicol Region,2019-2020,ner_elementary,female,92.25,PSY 2022 Table 10.2b,False
+V - Bicol Region,2019-2020,ner_elementary,male,93.09,PSY 2022 Table 10.2b,False
+V - Bicol Region,2019-2020,ner_elementary,total,92.68,PSY 2022 Table 10.2b,False
+V - Bicol Region,2019-2020,ner_jhs,female,86.59,PSY 2022 Table 10.3a,False
+V - Bicol Region,2019-2020,ner_jhs,male,78.18,PSY 2022 Table 10.3a,False
+V - Bicol Region,2019-2020,ner_jhs,total,82.27,PSY 2022 Table 10.3a,False
+V - Bicol Region,2019-2020,ner_shs,female,50.91,PSY 2022 Table 10.3b,False
+V - Bicol Region,2019-2020,ner_shs,male,34.35,PSY 2022 Table 10.3b,False
+V - Bicol Region,2019-2020,ner_shs,total,42.31,PSY 2022 Table 10.3b,False
+V - Bicol Region,2020-2021,csr_elementary,female,80.52,PSY 2022 Table 10.4,False
+V - Bicol Region,2020-2021,csr_elementary,male,76.18,PSY 2022 Table 10.4,False
+V - Bicol Region,2020-2021,csr_elementary,total,78.26,PSY 2022 Table 10.4,False
+V - Bicol Region,2020-2021,csr_jhs,female,74.75,PSY 2022 Table 10.5,False
+V - Bicol Region,2020-2021,csr_jhs,male,63.55,PSY 2022 Table 10.5,False
+V - Bicol Region,2020-2021,csr_jhs,total,68.96,PSY 2022 Table 10.5,False
+V - Bicol Region,2020-2021,ner_elementary,female,86.88,PSY 2022 Table 10.2b,False
+V - Bicol Region,2020-2021,ner_elementary,male,87.62,PSY 2022 Table 10.2b,False
+V - Bicol Region,2020-2021,ner_elementary,total,87.26,PSY 2022 Table 10.2b,False
+V - Bicol Region,2020-2021,ner_jhs,female,79.44,PSY 2022 Table 10.3a,False
+V - Bicol Region,2020-2021,ner_jhs,male,70.95,PSY 2022 Table 10.3a,False
+V - Bicol Region,2020-2021,ner_jhs,total,75.09,PSY 2022 Table 10.3a,False
+V - Bicol Region,2020-2021,ner_shs,female,52.47,PSY 2022 Table 10.3b,False
+V - Bicol Region,2020-2021,ner_shs,male,35.23,PSY 2022 Table 10.3b,False
+V - Bicol Region,2020-2021,ner_shs,total,43.52,PSY 2022 Table 10.3b,False
+VI - Western Visayas,2014-2015,nat_g10_english,total,50.23,PSY 2019 Table 10.9,False
+VI - Western Visayas,2014-2015,nat_g10_mathematics,total,53.43,PSY 2019 Table 10.9,False
+VI - Western Visayas,2014-2015,nat_g10_overall,total,52.98,PSY 2019 Table 10.9,False
+VI - Western Visayas,2014-2015,nat_g10_science,total,51.52,PSY 2019 Table 10.9,False
+VI - Western Visayas,2014-2015,nat_g6_english,total,76.44,PSY 2019 Table 10.8,False
+VI - Western Visayas,2014-2015,nat_g6_mathematics,total,74.15,PSY 2019 Table 10.8,False
+VI - Western Visayas,2014-2015,nat_g6_overall,total,73.8,PSY 2019 Table 10.8,False
+VI - Western Visayas,2014-2015,nat_g6_science,total,73.15,PSY 2019 Table 10.8,False
+VI - Western Visayas,2015-2016,csr_elementary,female,95.2,PSY 2019 Table 10.4,False
+VI - Western Visayas,2015-2016,csr_elementary,male,88.82,PSY 2019 Table 10.4,False
+VI - Western Visayas,2015-2016,csr_elementary,total,91.79,PSY 2019 Table 10.4,False
+VI - Western Visayas,2015-2016,csr_jhs,female,86.21,PSY 2019 Table 10.5,False
+VI - Western Visayas,2015-2016,csr_jhs,male,76.2,PSY 2019 Table 10.5,False
+VI - Western Visayas,2015-2016,csr_jhs,total,81.07,PSY 2019 Table 10.5,False
+VI - Western Visayas,2015-2016,nat_g10_english,total,57.76,PSY 2019 Table 10.9,False
+VI - Western Visayas,2015-2016,nat_g10_mathematics,total,39.75,PSY 2019 Table 10.9,False
+VI - Western Visayas,2015-2016,nat_g10_overall,total,48.94,PSY 2019 Table 10.9,False
+VI - Western Visayas,2015-2016,nat_g10_science,total,35.18,PSY 2019 Table 10.9,False
+VI - Western Visayas,2015-2016,nat_g6_english,total,40.74,PSY 2019 Table 10.8,False
+VI - Western Visayas,2015-2016,nat_g6_mathematics,total,39.3,PSY 2019 Table 10.8,False
+VI - Western Visayas,2015-2016,nat_g6_overall,total,41.93,PSY 2019 Table 10.8,False
+VI - Western Visayas,2015-2016,nat_g6_science,total,36.5,PSY 2019 Table 10.8,False
+VI - Western Visayas,2016-2017,csr_elementary,female,97.83,PSY 2019 Table 10.4,False
+VI - Western Visayas,2016-2017,csr_elementary,male,93.03,PSY 2019 Table 10.4,False
+VI - Western Visayas,2016-2017,csr_elementary,total,95.28,PSY 2019 Table 10.4,False
+VI - Western Visayas,2016-2017,csr_jhs,female,89.16,PSY 2019 Table 10.5,False
+VI - Western Visayas,2016-2017,csr_jhs,male,78.47,PSY 2019 Table 10.5,False
+VI - Western Visayas,2016-2017,csr_jhs,total,83.77,PSY 2019 Table 10.5,False
+VI - Western Visayas,2016-2017,nat_g10_english,total,47.35,PSY 2019 Table 10.9,False
+VI - Western Visayas,2016-2017,nat_g10_mathematics,total,37.73,PSY 2019 Table 10.9,False
+VI - Western Visayas,2016-2017,nat_g10_overall,total,44.51,PSY 2019 Table 10.9,False
+VI - Western Visayas,2016-2017,nat_g10_science,total,36.64,PSY 2019 Table 10.9,False
+VI - Western Visayas,2016-2017,nat_g6_english,total,38.34,PSY 2019 Table 10.8,False
+VI - Western Visayas,2016-2017,nat_g6_mathematics,total,34.54,PSY 2019 Table 10.8,False
+VI - Western Visayas,2016-2017,nat_g6_overall,total,38.07,PSY 2019 Table 10.8,False
+VI - Western Visayas,2016-2017,nat_g6_science,total,29.8,PSY 2019 Table 10.8,False
+VI - Western Visayas,2016-2017,ner_elementary,female,94.42,PSY 2019 Table 10.2,False
+VI - Western Visayas,2016-2017,ner_elementary,male,99.72,PSY 2019 Table 10.2,False
+VI - Western Visayas,2016-2017,ner_elementary,total,99.09,PSY 2019 Table 10.2,False
+VI - Western Visayas,2016-2017,ner_jhs,female,80.81,PSY 2019 Table 10.3a,False
+VI - Western Visayas,2016-2017,ner_jhs,male,68.02,PSY 2019 Table 10.3a,False
+VI - Western Visayas,2016-2017,ner_jhs,total,74.2,PSY 2019 Table 10.3a,False
+VI - Western Visayas,2016-2017,ner_shs,female,40.11,PSY 2019 Table 10.3b,False
+VI - Western Visayas,2016-2017,ner_shs,male,25.49,PSY 2019 Table 10.3b,False
+VI - Western Visayas,2016-2017,ner_shs,total,32.54,PSY 2019 Table 10.3b,False
+VI - Western Visayas,2017-2018,csr_elementary,female,98.02,PSY 2022 Table 10.4,False
+VI - Western Visayas,2017-2018,csr_elementary,male,93.02,PSY 2022 Table 10.4,False
+VI - Western Visayas,2017-2018,csr_elementary,total,95.36,PSY 2022 Table 10.4,False
+VI - Western Visayas,2017-2018,csr_jhs,female,90.6,PSY 2022 Table 10.5,False
+VI - Western Visayas,2017-2018,csr_jhs,male,81.74,PSY 2022 Table 10.5,False
+VI - Western Visayas,2017-2018,csr_jhs,total,86.14,PSY 2022 Table 10.5,False
+VI - Western Visayas,2017-2018,ner_elementary,female,96.66,PSY 2022 Table 10.2b,False
+VI - Western Visayas,2017-2018,ner_elementary,male,97.64,PSY 2022 Table 10.2b,False
+VI - Western Visayas,2017-2018,ner_elementary,total,97.16,PSY 2022 Table 10.2b,False
+VI - Western Visayas,2017-2018,ner_jhs,female,82.66,PSY 2022 Table 10.3a,False
+VI - Western Visayas,2017-2018,ner_jhs,male,70.54,PSY 2022 Table 10.3a,False
+VI - Western Visayas,2017-2018,ner_jhs,total,76.41,PSY 2022 Table 10.3a,False
+VI - Western Visayas,2017-2018,ner_shs,female,52.77,PSY 2022 Table 10.3b,False
+VI - Western Visayas,2017-2018,ner_shs,male,36.17,PSY 2022 Table 10.3b,False
+VI - Western Visayas,2017-2018,ner_shs,total,44.17,PSY 2022 Table 10.3b,False
+VI - Western Visayas,2018-2019,csr_elementary,female,98.95,PSY 2022 Table 10.4,False
+VI - Western Visayas,2018-2019,csr_elementary,male,96.3,PSY 2022 Table 10.4,False
+VI - Western Visayas,2018-2019,csr_elementary,total,97.57,PSY 2022 Table 10.4,False
+VI - Western Visayas,2018-2019,csr_jhs,female,93.01,PSY 2022 Table 10.5,False
+VI - Western Visayas,2018-2019,csr_jhs,male,85.58,PSY 2022 Table 10.5,False
+VI - Western Visayas,2018-2019,csr_jhs,total,89.27,PSY 2022 Table 10.5,False
+VI - Western Visayas,2018-2019,ner_elementary,female,96.47,PSY 2022 Table 10.2b,False
+VI - Western Visayas,2018-2019,ner_elementary,male,98.24,PSY 2022 Table 10.2b,False
+VI - Western Visayas,2018-2019,ner_elementary,total,97.38,PSY 2022 Table 10.2b,False
+VI - Western Visayas,2018-2019,ner_jhs,female,89.21,PSY 2022 Table 10.3a,False
+VI - Western Visayas,2018-2019,ner_jhs,male,80.14,PSY 2022 Table 10.3a,False
+VI - Western Visayas,2018-2019,ner_jhs,total,84.54,PSY 2022 Table 10.3a,False
+VI - Western Visayas,2018-2019,ner_shs,female,58.72,PSY 2022 Table 10.3b,False
+VI - Western Visayas,2018-2019,ner_shs,male,41.38,PSY 2022 Table 10.3b,False
+VI - Western Visayas,2018-2019,ner_shs,total,49.74,PSY 2022 Table 10.3b,False
+VI - Western Visayas,2019-2020,csr_elementary,female,98.86,PSY 2022 Table 10.4,False
+VI - Western Visayas,2019-2020,csr_elementary,male,96.66,PSY 2022 Table 10.4,False
+VI - Western Visayas,2019-2020,csr_elementary,total,97.72,PSY 2022 Table 10.4,False
+VI - Western Visayas,2019-2020,csr_jhs,female,90.73,PSY 2022 Table 10.5,False
+VI - Western Visayas,2019-2020,csr_jhs,male,82.3,PSY 2022 Table 10.5,False
+VI - Western Visayas,2019-2020,csr_jhs,total,86.41,PSY 2022 Table 10.5,False
+VI - Western Visayas,2019-2020,ner_elementary,female,96.75,PSY 2022 Table 10.2b,False
+VI - Western Visayas,2019-2020,ner_elementary,male,97.74,PSY 2022 Table 10.2b,False
+VI - Western Visayas,2019-2020,ner_elementary,total,97.25,PSY 2022 Table 10.2b,False
+VI - Western Visayas,2019-2020,ner_jhs,female,89.96,PSY 2022 Table 10.3a,False
+VI - Western Visayas,2019-2020,ner_jhs,male,81.63,PSY 2022 Table 10.3a,False
+VI - Western Visayas,2019-2020,ner_jhs,total,85.68,PSY 2022 Table 10.3a,False
+VI - Western Visayas,2019-2020,ner_shs,female,52.66,PSY 2022 Table 10.3b,False
+VI - Western Visayas,2019-2020,ner_shs,male,36.34,PSY 2022 Table 10.3b,False
+VI - Western Visayas,2019-2020,ner_shs,total,44.22,PSY 2022 Table 10.3b,False
+VI - Western Visayas,2020-2021,csr_elementary,female,95.35,PSY 2022 Table 10.4,False
+VI - Western Visayas,2020-2021,csr_elementary,male,92.69,PSY 2022 Table 10.4,False
+VI - Western Visayas,2020-2021,csr_elementary,total,93.97,PSY 2022 Table 10.4,False
+VI - Western Visayas,2020-2021,csr_jhs,female,95.53,PSY 2022 Table 10.5,False
+VI - Western Visayas,2020-2021,csr_jhs,male,92.32,PSY 2022 Table 10.5,False
+VI - Western Visayas,2020-2021,csr_jhs,total,93.9,PSY 2022 Table 10.5,False
+VI - Western Visayas,2020-2021,ner_elementary,female,93.44,PSY 2022 Table 10.2b,False
+VI - Western Visayas,2020-2021,ner_elementary,male,94.39,PSY 2022 Table 10.2b,False
+VI - Western Visayas,2020-2021,ner_elementary,total,93.93,PSY 2022 Table 10.2b,False
+VI - Western Visayas,2020-2021,ner_jhs,female,91.35,PSY 2022 Table 10.3a,False
+VI - Western Visayas,2020-2021,ner_jhs,male,84.63,PSY 2022 Table 10.3a,False
+VI - Western Visayas,2020-2021,ner_jhs,total,87.91,PSY 2022 Table 10.3a,False
+VI - Western Visayas,2020-2021,ner_shs,female,57.45,PSY 2022 Table 10.3b,False
+VI - Western Visayas,2020-2021,ner_shs,male,39.59,PSY 2022 Table 10.3b,False
+VI - Western Visayas,2020-2021,ner_shs,total,48.21,PSY 2022 Table 10.3b,False
+VII - Central Visayas,2014-2015,nat_g10_english,total,49.37,PSY 2019 Table 10.9,False
+VII - Central Visayas,2014-2015,nat_g10_mathematics,total,53.21,PSY 2019 Table 10.9,False
+VII - Central Visayas,2014-2015,nat_g10_overall,total,52.8,PSY 2019 Table 10.9,False
+VII - Central Visayas,2014-2015,nat_g10_science,total,49.89,PSY 2019 Table 10.9,False
+VII - Central Visayas,2014-2015,nat_g6_english,total,77.14,PSY 2019 Table 10.8,False
+VII - Central Visayas,2014-2015,nat_g6_mathematics,total,74.07,PSY 2019 Table 10.8,False
+VII - Central Visayas,2014-2015,nat_g6_overall,total,72.15,PSY 2019 Table 10.8,False
+VII - Central Visayas,2014-2015,nat_g6_science,total,69.51,PSY 2019 Table 10.8,False
+VII - Central Visayas,2015-2016,csr_elementary,female,95.85,PSY 2019 Table 10.4,False
+VII - Central Visayas,2015-2016,csr_elementary,male,86.76,PSY 2019 Table 10.4,False
+VII - Central Visayas,2015-2016,csr_elementary,total,91.47,PSY 2019 Table 10.4,False
+VII - Central Visayas,2015-2016,csr_jhs,female,87.68,PSY 2019 Table 10.5,False
+VII - Central Visayas,2015-2016,csr_jhs,male,78.58,PSY 2019 Table 10.5,False
+VII - Central Visayas,2015-2016,csr_jhs,total,83.11,PSY 2019 Table 10.5,False
+VII - Central Visayas,2015-2016,nat_g6_english,total,37.22,PSY 2019 Table 10.8,False
+VII - Central Visayas,2015-2016,nat_g6_mathematics,total,35.41,PSY 2019 Table 10.8,False
+VII - Central Visayas,2015-2016,nat_g6_overall,total,38.24,PSY 2019 Table 10.8,False
+VII - Central Visayas,2015-2016,nat_g6_science,total,33.48,PSY 2019 Table 10.8,False
+VII - Central Visayas,2016-2017,csr_elementary,female,96.92,PSY 2019 Table 10.4,False
+VII - Central Visayas,2016-2017,csr_elementary,male,94.26,PSY 2019 Table 10.4,False
+VII - Central Visayas,2016-2017,csr_elementary,total,95.65,PSY 2019 Table 10.4,False
+VII - Central Visayas,2016-2017,csr_jhs,female,86.69,PSY 2019 Table 10.5,False
+VII - Central Visayas,2016-2017,csr_jhs,male,74.89,PSY 2019 Table 10.5,False
+VII - Central Visayas,2016-2017,csr_jhs,total,80.78,PSY 2019 Table 10.5,False
+VII - Central Visayas,2016-2017,nat_g10_english,total,48.82,PSY 2019 Table 10.9,False
+VII - Central Visayas,2016-2017,nat_g10_mathematics,total,38.18,PSY 2019 Table 10.9,False
+VII - Central Visayas,2016-2017,nat_g10_overall,total,45.44,PSY 2019 Table 10.9,False
+VII - Central Visayas,2016-2017,nat_g10_science,total,36.89,PSY 2019 Table 10.9,False
+VII - Central Visayas,2016-2017,nat_g6_english,total,35.63,PSY 2019 Table 10.8,False
+VII - Central Visayas,2016-2017,nat_g6_mathematics,total,31.93,PSY 2019 Table 10.8,False
+VII - Central Visayas,2016-2017,nat_g6_overall,total,35.3,PSY 2019 Table 10.8,False
+VII - Central Visayas,2016-2017,nat_g6_science,total,27.88,PSY 2019 Table 10.8,False
+VII - Central Visayas,2016-2017,ner_elementary,female,101.41,PSY 2019 Table 10.2,False
+VII - Central Visayas,2016-2017,ner_elementary,male,101.69,PSY 2019 Table 10.2,False
+VII - Central Visayas,2016-2017,ner_elementary,total,101.55,PSY 2019 Table 10.2,False
+VII - Central Visayas,2016-2017,ner_jhs,female,83.73,PSY 2019 Table 10.3a,False
+VII - Central Visayas,2016-2017,ner_jhs,male,69.9,PSY 2019 Table 10.3a,False
+VII - Central Visayas,2016-2017,ner_jhs,total,76.58,PSY 2019 Table 10.3a,False
+VII - Central Visayas,2016-2017,ner_shs,female,44.43,PSY 2019 Table 10.3b,False
+VII - Central Visayas,2016-2017,ner_shs,male,27.91,PSY 2019 Table 10.3b,False
+VII - Central Visayas,2016-2017,ner_shs,total,35.9,PSY 2019 Table 10.3b,False
+VII - Central Visayas,2017-2018,csr_elementary,female,96.55,PSY 2022 Table 10.4,False
+VII - Central Visayas,2017-2018,csr_elementary,male,91.56,PSY 2022 Table 10.4,False
+VII - Central Visayas,2017-2018,csr_elementary,total,93.91,PSY 2022 Table 10.4,False
+VII - Central Visayas,2017-2018,csr_jhs,female,90.37,PSY 2022 Table 10.5,False
+VII - Central Visayas,2017-2018,csr_jhs,male,80.62,PSY 2022 Table 10.5,False
+VII - Central Visayas,2017-2018,csr_jhs,total,85.47,PSY 2022 Table 10.5,False
+VII - Central Visayas,2017-2018,ner_elementary,female,98.35,PSY 2022 Table 10.2b,False
+VII - Central Visayas,2017-2018,ner_elementary,male,98.47,PSY 2022 Table 10.2b,False
+VII - Central Visayas,2017-2018,ner_elementary,total,98.41,PSY 2022 Table 10.2b,False
+VII - Central Visayas,2017-2018,ner_jhs,female,85.53,PSY 2022 Table 10.3a,False
+VII - Central Visayas,2017-2018,ner_jhs,male,71.91,PSY 2022 Table 10.3a,False
+VII - Central Visayas,2017-2018,ner_jhs,total,78.51,PSY 2022 Table 10.3a,False
+VII - Central Visayas,2017-2018,ner_shs,female,57.06,PSY 2022 Table 10.3b,False
+VII - Central Visayas,2017-2018,ner_shs,male,37.99,PSY 2022 Table 10.3b,False
+VII - Central Visayas,2017-2018,ner_shs,total,47.21,PSY 2022 Table 10.3b,False
+VII - Central Visayas,2018-2019,csr_elementary,female,100.0,PSY 2022 Table 10.4,False
+VII - Central Visayas,2018-2019,csr_elementary,male,97.14,PSY 2022 Table 10.4,False
+VII - Central Visayas,2018-2019,csr_elementary,total,98.89,PSY 2022 Table 10.4,False
+VII - Central Visayas,2018-2019,csr_jhs,female,95.88,PSY 2022 Table 10.5,False
+VII - Central Visayas,2018-2019,csr_jhs,male,88.29,PSY 2022 Table 10.5,False
+VII - Central Visayas,2018-2019,csr_jhs,total,92.59,PSY 2022 Table 10.5,False
+VII - Central Visayas,2018-2019,ner_elementary,female,97.69,PSY 2022 Table 10.2b,False
+VII - Central Visayas,2018-2019,ner_elementary,male,98.62,PSY 2022 Table 10.2b,False
+VII - Central Visayas,2018-2019,ner_elementary,total,98.17,PSY 2022 Table 10.2b,False
+VII - Central Visayas,2018-2019,ner_jhs,female,93.34,PSY 2022 Table 10.3a,False
+VII - Central Visayas,2018-2019,ner_jhs,male,82.27,PSY 2022 Table 10.3a,False
+VII - Central Visayas,2018-2019,ner_jhs,total,87.64,PSY 2022 Table 10.3a,False
+VII - Central Visayas,2018-2019,ner_shs,female,63.24,PSY 2022 Table 10.3b,False
+VII - Central Visayas,2018-2019,ner_shs,male,43.97,PSY 2022 Table 10.3b,False
+VII - Central Visayas,2018-2019,ner_shs,total,53.28,PSY 2022 Table 10.3b,False
+VII - Central Visayas,2019-2020,csr_elementary,female,98.96,PSY 2022 Table 10.4,False
+VII - Central Visayas,2019-2020,csr_elementary,male,95.87,PSY 2022 Table 10.4,False
+VII - Central Visayas,2019-2020,csr_elementary,total,97.48,PSY 2022 Table 10.4,False
+VII - Central Visayas,2019-2020,csr_jhs,female,90.59,PSY 2022 Table 10.5,False
+VII - Central Visayas,2019-2020,csr_jhs,male,80.25,PSY 2022 Table 10.5,False
+VII - Central Visayas,2019-2020,csr_jhs,total,85.34,PSY 2022 Table 10.5,False
+VII - Central Visayas,2019-2020,ner_elementary,female,98.05,PSY 2022 Table 10.2b,False
+VII - Central Visayas,2019-2020,ner_elementary,male,98.08,PSY 2022 Table 10.2b,False
+VII - Central Visayas,2019-2020,ner_elementary,total,98.07,PSY 2022 Table 10.2b,False
+VII - Central Visayas,2019-2020,ner_jhs,female,93.97,PSY 2022 Table 10.3a,False
+VII - Central Visayas,2019-2020,ner_jhs,male,83.37,PSY 2022 Table 10.3a,False
+VII - Central Visayas,2019-2020,ner_jhs,total,88.52,PSY 2022 Table 10.3a,False
+VII - Central Visayas,2019-2020,ner_shs,female,57.12,PSY 2022 Table 10.3b,False
+VII - Central Visayas,2019-2020,ner_shs,male,39.12,PSY 2022 Table 10.3b,False
+VII - Central Visayas,2019-2020,ner_shs,total,47.81,PSY 2022 Table 10.3b,False
+VII - Central Visayas,2020-2021,csr_elementary,female,85.45,PSY 2022 Table 10.4,False
+VII - Central Visayas,2020-2021,csr_elementary,male,81.35,PSY 2022 Table 10.4,False
+VII - Central Visayas,2020-2021,csr_elementary,total,83.31,PSY 2022 Table 10.4,False
+VII - Central Visayas,2020-2021,csr_jhs,female,84.03,PSY 2022 Table 10.5,False
+VII - Central Visayas,2020-2021,csr_jhs,male,76.29,PSY 2022 Table 10.5,False
+VII - Central Visayas,2020-2021,csr_jhs,total,80.1,PSY 2022 Table 10.5,False
+VII - Central Visayas,2020-2021,ner_elementary,female,92.99,PSY 2022 Table 10.2b,False
+VII - Central Visayas,2020-2021,ner_elementary,male,93.0,PSY 2022 Table 10.2b,False
+VII - Central Visayas,2020-2021,ner_elementary,total,92.99,PSY 2022 Table 10.2b,False
+VII - Central Visayas,2020-2021,ner_jhs,female,90.43,PSY 2022 Table 10.3a,False
+VII - Central Visayas,2020-2021,ner_jhs,male,80.71,PSY 2022 Table 10.3a,False
+VII - Central Visayas,2020-2021,ner_jhs,total,85.45,PSY 2022 Table 10.3a,False
+VII - Central Visayas,2020-2021,ner_shs,female,59.31,PSY 2022 Table 10.3b,False
+VII - Central Visayas,2020-2021,ner_shs,male,40.75,PSY 2022 Table 10.3b,False
+VII - Central Visayas,2020-2021,ner_shs,total,49.71,PSY 2022 Table 10.3b,False
+VIII - Eastern Visayas,2014-2015,nat_g10_english,total,50.1,PSY 2019 Table 10.9,False
+VIII - Eastern Visayas,2014-2015,nat_g10_mathematics,total,54.3,PSY 2019 Table 10.9,False
+VIII - Eastern Visayas,2014-2015,nat_g10_overall,total,53.07,PSY 2019 Table 10.9,False
+VIII - Eastern Visayas,2014-2015,nat_g10_science,total,51.98,PSY 2019 Table 10.9,False
+VIII - Eastern Visayas,2014-2015,nat_g6_english,total,78.99,PSY 2019 Table 10.8,False
+VIII - Eastern Visayas,2014-2015,nat_g6_mathematics,total,80.05,PSY 2019 Table 10.8,False
+VIII - Eastern Visayas,2014-2015,nat_g6_overall,total,77.06,PSY 2019 Table 10.8,False
+VIII - Eastern Visayas,2014-2015,nat_g6_science,total,75.91,PSY 2019 Table 10.8,False
+VIII - Eastern Visayas,2015-2016,csr_elementary,female,94.22,PSY 2019 Table 10.4,False
+VIII - Eastern Visayas,2015-2016,csr_elementary,male,87.51,PSY 2019 Table 10.4,False
+VIII - Eastern Visayas,2015-2016,csr_elementary,total,90.64,PSY 2019 Table 10.4,False
+VIII - Eastern Visayas,2015-2016,csr_jhs,female,83.08,PSY 2019 Table 10.5,False
+VIII - Eastern Visayas,2015-2016,csr_jhs,male,71.7,PSY 2019 Table 10.5,False
+VIII - Eastern Visayas,2015-2016,csr_jhs,total,77.27,PSY 2019 Table 10.5,False
+VIII - Eastern Visayas,2015-2016,nat_g6_english,total,39.35,PSY 2019 Table 10.8,False
+VIII - Eastern Visayas,2015-2016,nat_g6_mathematics,total,35.81,PSY 2019 Table 10.8,False
+VIII - Eastern Visayas,2015-2016,nat_g6_overall,total,39.88,PSY 2019 Table 10.8,False
+VIII - Eastern Visayas,2015-2016,nat_g6_science,total,34.99,PSY 2019 Table 10.8,False
+VIII - Eastern Visayas,2016-2017,csr_elementary,female,97.24,PSY 2019 Table 10.4,False
+VIII - Eastern Visayas,2016-2017,csr_elementary,male,92.51,PSY 2019 Table 10.4,False
+VIII - Eastern Visayas,2016-2017,csr_elementary,total,94.76,PSY 2019 Table 10.4,False
+VIII - Eastern Visayas,2016-2017,csr_jhs,female,82.87,PSY 2019 Table 10.5,False
+VIII - Eastern Visayas,2016-2017,csr_jhs,male,72.34,PSY 2019 Table 10.5,False
+VIII - Eastern Visayas,2016-2017,csr_jhs,total,77.61,PSY 2019 Table 10.5,False
+VIII - Eastern Visayas,2016-2017,nat_g10_english,total,47.36,PSY 2019 Table 10.9,False
+VIII - Eastern Visayas,2016-2017,nat_g10_mathematics,total,39.29,PSY 2019 Table 10.9,False
+VIII - Eastern Visayas,2016-2017,nat_g10_overall,total,45.09,PSY 2019 Table 10.9,False
+VIII - Eastern Visayas,2016-2017,nat_g10_science,total,37.82,PSY 2019 Table 10.9,False
+VIII - Eastern Visayas,2016-2017,nat_g6_english,total,39.05,PSY 2019 Table 10.8,False
+VIII - Eastern Visayas,2016-2017,nat_g6_mathematics,total,33.73,PSY 2019 Table 10.8,False
+VIII - Eastern Visayas,2016-2017,nat_g6_overall,total,37.75,PSY 2019 Table 10.8,False
+VIII - Eastern Visayas,2016-2017,nat_g6_science,total,29.82,PSY 2019 Table 10.8,False
+VIII - Eastern Visayas,2016-2017,ner_elementary,female,93.79,PSY 2019 Table 10.2,False
+VIII - Eastern Visayas,2016-2017,ner_elementary,male,94.19,PSY 2019 Table 10.2,False
+VIII - Eastern Visayas,2016-2017,ner_elementary,total,94.0,PSY 2019 Table 10.2,False
+VIII - Eastern Visayas,2016-2017,ner_jhs,female,77.28,PSY 2019 Table 10.3a,False
+VIII - Eastern Visayas,2016-2017,ner_jhs,male,64.9,PSY 2019 Table 10.3a,False
+VIII - Eastern Visayas,2016-2017,ner_jhs,total,70.89,PSY 2019 Table 10.3a,False
+VIII - Eastern Visayas,2016-2017,ner_shs,female,34.79,PSY 2019 Table 10.3b,False
+VIII - Eastern Visayas,2016-2017,ner_shs,male,21.95,PSY 2019 Table 10.3b,False
+VIII - Eastern Visayas,2016-2017,ner_shs,total,28.15,PSY 2019 Table 10.3b,False
+VIII - Eastern Visayas,2017-2018,csr_elementary,female,96.44,PSY 2022 Table 10.4,False
+VIII - Eastern Visayas,2017-2018,csr_elementary,male,92.34,PSY 2022 Table 10.4,False
+VIII - Eastern Visayas,2017-2018,csr_elementary,total,94.27,PSY 2022 Table 10.4,False
+VIII - Eastern Visayas,2017-2018,csr_jhs,female,86.31,PSY 2022 Table 10.5,False
+VIII - Eastern Visayas,2017-2018,csr_jhs,male,76.21,PSY 2022 Table 10.5,False
+VIII - Eastern Visayas,2017-2018,csr_jhs,total,81.25,PSY 2022 Table 10.5,False
+VIII - Eastern Visayas,2017-2018,ner_elementary,female,92.5,PSY 2022 Table 10.2b,False
+VIII - Eastern Visayas,2017-2018,ner_elementary,male,92.76,PSY 2022 Table 10.2b,False
+VIII - Eastern Visayas,2017-2018,ner_elementary,total,92.64,PSY 2022 Table 10.2b,False
+VIII - Eastern Visayas,2017-2018,ner_jhs,female,80.55,PSY 2022 Table 10.3a,False
+VIII - Eastern Visayas,2017-2018,ner_jhs,male,68.24,PSY 2022 Table 10.3a,False
+VIII - Eastern Visayas,2017-2018,ner_jhs,total,74.21,PSY 2022 Table 10.3a,False
+VIII - Eastern Visayas,2017-2018,ner_shs,female,45.87,PSY 2022 Table 10.3b,False
+VIII - Eastern Visayas,2017-2018,ner_shs,male,30.7,PSY 2022 Table 10.3b,False
+VIII - Eastern Visayas,2017-2018,ner_shs,total,38.02,PSY 2022 Table 10.3b,False
+VIII - Eastern Visayas,2018-2019,csr_elementary,female,97.04,PSY 2022 Table 10.4,False
+VIII - Eastern Visayas,2018-2019,csr_elementary,male,92.55,PSY 2022 Table 10.4,False
+VIII - Eastern Visayas,2018-2019,csr_elementary,total,94.68,PSY 2022 Table 10.4,False
+VIII - Eastern Visayas,2018-2019,csr_jhs,female,88.83,PSY 2022 Table 10.5,False
+VIII - Eastern Visayas,2018-2019,csr_jhs,male,78.58,PSY 2022 Table 10.5,False
+VIII - Eastern Visayas,2018-2019,csr_jhs,total,83.69,PSY 2022 Table 10.5,False
+VIII - Eastern Visayas,2018-2019,ner_elementary,female,91.23,PSY 2022 Table 10.2b,False
+VIII - Eastern Visayas,2018-2019,ner_elementary,male,91.82,PSY 2022 Table 10.2b,False
+VIII - Eastern Visayas,2018-2019,ner_elementary,total,91.53,PSY 2022 Table 10.2b,False
+VIII - Eastern Visayas,2018-2019,ner_jhs,female,84.51,PSY 2022 Table 10.3a,False
+VIII - Eastern Visayas,2018-2019,ner_jhs,male,74.33,PSY 2022 Table 10.3a,False
+VIII - Eastern Visayas,2018-2019,ner_jhs,total,79.27,PSY 2022 Table 10.3a,False
+VIII - Eastern Visayas,2018-2019,ner_shs,female,51.2,PSY 2022 Table 10.3b,False
+VIII - Eastern Visayas,2018-2019,ner_shs,male,35.74,PSY 2022 Table 10.3b,False
+VIII - Eastern Visayas,2018-2019,ner_shs,total,43.2,PSY 2022 Table 10.3b,False
+VIII - Eastern Visayas,2019-2020,csr_elementary,female,96.96,PSY 2022 Table 10.4,False
+VIII - Eastern Visayas,2019-2020,csr_elementary,male,95.08,PSY 2022 Table 10.4,False
+VIII - Eastern Visayas,2019-2020,csr_elementary,total,95.99,PSY 2022 Table 10.4,False
+VIII - Eastern Visayas,2019-2020,csr_jhs,female,87.77,PSY 2022 Table 10.5,False
+VIII - Eastern Visayas,2019-2020,csr_jhs,male,77.82,PSY 2022 Table 10.5,False
+VIII - Eastern Visayas,2019-2020,csr_jhs,total,82.73,PSY 2022 Table 10.5,False
+VIII - Eastern Visayas,2019-2020,ner_elementary,female,91.76,PSY 2022 Table 10.2b,False
+VIII - Eastern Visayas,2019-2020,ner_elementary,male,91.44,PSY 2022 Table 10.2b,False
+VIII - Eastern Visayas,2019-2020,ner_elementary,total,91.6,PSY 2022 Table 10.2b,False
+VIII - Eastern Visayas,2019-2020,ner_jhs,female,84.85,PSY 2022 Table 10.3a,False
+VIII - Eastern Visayas,2019-2020,ner_jhs,male,75.5,PSY 2022 Table 10.3a,False
+VIII - Eastern Visayas,2019-2020,ner_jhs,total,80.05,PSY 2022 Table 10.3a,False
+VIII - Eastern Visayas,2019-2020,ner_shs,female,50.92,PSY 2022 Table 10.3b,False
+VIII - Eastern Visayas,2019-2020,ner_shs,male,33.84,PSY 2022 Table 10.3b,False
+VIII - Eastern Visayas,2019-2020,ner_shs,total,42.08,PSY 2022 Table 10.3b,False
+VIII - Eastern Visayas,2020-2021,csr_elementary,female,97.02,PSY 2022 Table 10.4,False
+VIII - Eastern Visayas,2020-2021,csr_elementary,male,94.78,PSY 2022 Table 10.4,False
+VIII - Eastern Visayas,2020-2021,csr_elementary,total,95.86,PSY 2022 Table 10.4,False
+VIII - Eastern Visayas,2020-2021,csr_jhs,female,94.18,PSY 2022 Table 10.5,False
+VIII - Eastern Visayas,2020-2021,csr_jhs,male,86.56,PSY 2022 Table 10.5,False
+VIII - Eastern Visayas,2020-2021,csr_jhs,total,90.31,PSY 2022 Table 10.5,False
+VIII - Eastern Visayas,2020-2021,ner_elementary,female,89.03,PSY 2022 Table 10.2b,False
+VIII - Eastern Visayas,2020-2021,ner_elementary,male,89.12,PSY 2022 Table 10.2b,False
+VIII - Eastern Visayas,2020-2021,ner_elementary,total,89.08,PSY 2022 Table 10.2b,False
+VIII - Eastern Visayas,2020-2021,ner_jhs,female,85.86,PSY 2022 Table 10.3a,False
+VIII - Eastern Visayas,2020-2021,ner_jhs,male,77.58,PSY 2022 Table 10.3a,False
+VIII - Eastern Visayas,2020-2021,ner_jhs,total,81.61,PSY 2022 Table 10.3a,False
+VIII - Eastern Visayas,2020-2021,ner_shs,female,58.11,PSY 2022 Table 10.3b,False
+VIII - Eastern Visayas,2020-2021,ner_shs,male,38.99,PSY 2022 Table 10.3b,False
+VIII - Eastern Visayas,2020-2021,ner_shs,total,48.21,PSY 2022 Table 10.3b,False
+X - Northern Mindanao,2014-2015,nat_g10_english,total,49.34,PSY 2019 Table 10.9,False
+X - Northern Mindanao,2014-2015,nat_g10_mathematics,total,51.62,PSY 2019 Table 10.9,False
+X - Northern Mindanao,2014-2015,nat_g10_overall,total,51.52,PSY 2019 Table 10.9,False
+X - Northern Mindanao,2014-2015,nat_g10_science,total,50.22,PSY 2019 Table 10.9,False
+X - Northern Mindanao,2014-2015,nat_g6_english,total,75.64,PSY 2019 Table 10.8,False
+X - Northern Mindanao,2014-2015,nat_g6_mathematics,total,74.73,PSY 2019 Table 10.8,False
+X - Northern Mindanao,2014-2015,nat_g6_overall,total,72.23,PSY 2019 Table 10.8,False
+X - Northern Mindanao,2014-2015,nat_g6_science,total,71.05,PSY 2019 Table 10.8,False
+X - Northern Mindanao,2015-2016,csr_elementary,female,90.72,PSY 2019 Table 10.4,False
+X - Northern Mindanao,2015-2016,csr_elementary,male,82.25,PSY 2019 Table 10.4,False
+X - Northern Mindanao,2015-2016,csr_elementary,total,86.2,PSY 2019 Table 10.4,False
+X - Northern Mindanao,2015-2016,csr_jhs,female,82.72,PSY 2019 Table 10.5,False
+X - Northern Mindanao,2015-2016,csr_jhs,male,73.02,PSY 2019 Table 10.5,False
+X - Northern Mindanao,2015-2016,csr_jhs,total,77.89,PSY 2019 Table 10.5,False
+X - Northern Mindanao,2015-2016,nat_g6_english,total,38.44,PSY 2019 Table 10.8,False
+X - Northern Mindanao,2015-2016,nat_g6_mathematics,total,35.61,PSY 2019 Table 10.8,False
+X - Northern Mindanao,2015-2016,nat_g6_overall,total,39.78,PSY 2019 Table 10.8,False
+X - Northern Mindanao,2015-2016,nat_g6_science,total,34.83,PSY 2019 Table 10.8,False
+X - Northern Mindanao,2016-2017,csr_elementary,female,95.68,PSY 2019 Table 10.4,False
+X - Northern Mindanao,2016-2017,csr_elementary,male,90.12,PSY 2019 Table 10.4,False
+X - Northern Mindanao,2016-2017,csr_elementary,total,92.76,PSY 2019 Table 10.4,False
+X - Northern Mindanao,2016-2017,csr_jhs,female,86.36,PSY 2019 Table 10.5,False
+X - Northern Mindanao,2016-2017,csr_jhs,male,76.56,PSY 2019 Table 10.5,False
+X - Northern Mindanao,2016-2017,csr_jhs,total,81.54,PSY 2019 Table 10.5,False
+X - Northern Mindanao,2016-2017,nat_g10_english,total,45.59,PSY 2019 Table 10.9,False
+X - Northern Mindanao,2016-2017,nat_g10_mathematics,total,37.52,PSY 2019 Table 10.9,False
+X - Northern Mindanao,2016-2017,nat_g10_overall,total,43.21,PSY 2019 Table 10.9,False
+X - Northern Mindanao,2016-2017,nat_g10_science,total,35.32,PSY 2019 Table 10.9,False
+X - Northern Mindanao,2016-2017,nat_g6_english,total,37.54,PSY 2019 Table 10.8,False
+X - Northern Mindanao,2016-2017,nat_g6_mathematics,total,34.46,PSY 2019 Table 10.8,False
+X - Northern Mindanao,2016-2017,nat_g6_overall,total,37.91,PSY 2019 Table 10.8,False
+X - Northern Mindanao,2016-2017,nat_g6_science,total,30.17,PSY 2019 Table 10.8,False
+X - Northern Mindanao,2016-2017,ner_elementary,female,95.52,PSY 2019 Table 10.2,False
+X - Northern Mindanao,2016-2017,ner_elementary,male,97.58,PSY 2019 Table 10.2,False
+X - Northern Mindanao,2016-2017,ner_elementary,total,96.57,PSY 2019 Table 10.2,False
+X - Northern Mindanao,2016-2017,ner_jhs,female,71.11,PSY 2019 Table 10.3a,False
+X - Northern Mindanao,2016-2017,ner_jhs,male,59.33,PSY 2019 Table 10.3a,False
+X - Northern Mindanao,2016-2017,ner_jhs,total,65.08,PSY 2019 Table 10.3a,False
+X - Northern Mindanao,2016-2017,ner_shs,female,36.0,PSY 2019 Table 10.3b,False
+X - Northern Mindanao,2016-2017,ner_shs,male,22.33,PSY 2019 Table 10.3b,False
+X - Northern Mindanao,2016-2017,ner_shs,total,28.97,PSY 2019 Table 10.3b,False
+X - Northern Mindanao,2017-2018,csr_elementary,female,96.51,PSY 2022 Table 10.4,False
+X - Northern Mindanao,2017-2018,csr_elementary,male,89.76,PSY 2022 Table 10.4,False
+X - Northern Mindanao,2017-2018,csr_elementary,total,92.95,PSY 2022 Table 10.4,False
+X - Northern Mindanao,2017-2018,csr_jhs,female,85.51,PSY 2022 Table 10.5,False
+X - Northern Mindanao,2017-2018,csr_jhs,male,76.1,PSY 2022 Table 10.5,False
+X - Northern Mindanao,2017-2018,csr_jhs,total,80.86,PSY 2022 Table 10.5,False
+X - Northern Mindanao,2017-2018,ner_elementary,female,95.68,PSY 2022 Table 10.2b,False
+X - Northern Mindanao,2017-2018,ner_elementary,male,97.15,PSY 2022 Table 10.2b,False
+X - Northern Mindanao,2017-2018,ner_elementary,total,96.43,PSY 2022 Table 10.2b,False
+X - Northern Mindanao,2017-2018,ner_jhs,female,73.86,PSY 2022 Table 10.3a,False
+X - Northern Mindanao,2017-2018,ner_jhs,male,62.55,PSY 2022 Table 10.3a,False
+X - Northern Mindanao,2017-2018,ner_jhs,total,68.09,PSY 2022 Table 10.3a,False
+X - Northern Mindanao,2017-2018,ner_shs,female,45.29,PSY 2022 Table 10.3b,False
+X - Northern Mindanao,2017-2018,ner_shs,male,29.78,PSY 2022 Table 10.3b,False
+X - Northern Mindanao,2017-2018,ner_shs,total,37.31,PSY 2022 Table 10.3b,False
+X - Northern Mindanao,2018-2019,csr_elementary,female,96.68,PSY 2022 Table 10.4,False
+X - Northern Mindanao,2018-2019,csr_elementary,male,93.08,PSY 2022 Table 10.4,False
+X - Northern Mindanao,2018-2019,csr_elementary,total,94.81,PSY 2022 Table 10.4,False
+X - Northern Mindanao,2018-2019,csr_jhs,female,90.32,PSY 2022 Table 10.5,False
+X - Northern Mindanao,2018-2019,csr_jhs,male,82.2,PSY 2022 Table 10.5,False
+X - Northern Mindanao,2018-2019,csr_jhs,total,86.3,PSY 2022 Table 10.5,False
+X - Northern Mindanao,2018-2019,ner_elementary,female,96.49,PSY 2022 Table 10.2b,False
+X - Northern Mindanao,2018-2019,ner_elementary,male,98.93,PSY 2022 Table 10.2b,False
+X - Northern Mindanao,2018-2019,ner_elementary,total,97.73,PSY 2022 Table 10.2b,False
+X - Northern Mindanao,2018-2019,ner_jhs,female,79.85,PSY 2022 Table 10.3a,False
+X - Northern Mindanao,2018-2019,ner_jhs,male,70.83,PSY 2022 Table 10.3a,False
+X - Northern Mindanao,2018-2019,ner_jhs,total,75.27,PSY 2022 Table 10.3a,False
+X - Northern Mindanao,2018-2019,ner_shs,female,49.74,PSY 2022 Table 10.3b,False
+X - Northern Mindanao,2018-2019,ner_shs,male,34.42,PSY 2022 Table 10.3b,False
+X - Northern Mindanao,2018-2019,ner_shs,total,41.87,PSY 2022 Table 10.3b,False
+X - Northern Mindanao,2019-2020,csr_elementary,female,97.54,PSY 2022 Table 10.4,False
+X - Northern Mindanao,2019-2020,csr_elementary,male,93.7,PSY 2022 Table 10.4,False
+X - Northern Mindanao,2019-2020,csr_elementary,total,95.54,PSY 2022 Table 10.4,False
+X - Northern Mindanao,2019-2020,csr_jhs,female,86.91,PSY 2022 Table 10.5,False
+X - Northern Mindanao,2019-2020,csr_jhs,male,78.9,PSY 2022 Table 10.5,False
+X - Northern Mindanao,2019-2020,csr_jhs,total,82.91,PSY 2022 Table 10.5,False
+X - Northern Mindanao,2019-2020,ner_elementary,female,98.33,PSY 2022 Table 10.2b,False
+X - Northern Mindanao,2019-2020,ner_elementary,male,100.1,PSY 2022 Table 10.2b,False
+X - Northern Mindanao,2019-2020,ner_elementary,total,99.23,PSY 2022 Table 10.2b,False
+X - Northern Mindanao,2019-2020,ner_jhs,female,81.13,PSY 2022 Table 10.3a,False
+X - Northern Mindanao,2019-2020,ner_jhs,male,72.47,PSY 2022 Table 10.3a,False
+X - Northern Mindanao,2019-2020,ner_jhs,total,76.75,PSY 2022 Table 10.3a,False
+X - Northern Mindanao,2019-2020,ner_shs,female,45.48,PSY 2022 Table 10.3b,False
+X - Northern Mindanao,2019-2020,ner_shs,male,31.02,PSY 2022 Table 10.3b,False
+X - Northern Mindanao,2019-2020,ner_shs,total,38.05,PSY 2022 Table 10.3b,False
+X - Northern Mindanao,2020-2021,csr_elementary,female,86.2,PSY 2022 Table 10.4,False
+X - Northern Mindanao,2020-2021,csr_elementary,male,81.41,PSY 2022 Table 10.4,False
+X - Northern Mindanao,2020-2021,csr_elementary,total,83.71,PSY 2022 Table 10.4,False
+X - Northern Mindanao,2020-2021,csr_jhs,female,87.44,PSY 2022 Table 10.5,False
+X - Northern Mindanao,2020-2021,csr_jhs,male,80.0,PSY 2022 Table 10.5,False
+X - Northern Mindanao,2020-2021,csr_jhs,total,83.7,PSY 2022 Table 10.5,False
+X - Northern Mindanao,2020-2021,ner_elementary,female,96.17,PSY 2022 Table 10.2b,False
+X - Northern Mindanao,2020-2021,ner_elementary,male,97.97,PSY 2022 Table 10.2b,False
+X - Northern Mindanao,2020-2021,ner_elementary,total,97.08,PSY 2022 Table 10.2b,False
+X - Northern Mindanao,2020-2021,ner_jhs,female,80.2,PSY 2022 Table 10.3a,False
+X - Northern Mindanao,2020-2021,ner_jhs,male,72.92,PSY 2022 Table 10.3a,False
+X - Northern Mindanao,2020-2021,ner_jhs,total,76.53,PSY 2022 Table 10.3a,False
+X - Northern Mindanao,2020-2021,ner_shs,female,49.29,PSY 2022 Table 10.3b,False
+X - Northern Mindanao,2020-2021,ner_shs,male,33.57,PSY 2022 Table 10.3b,False
+X - Northern Mindanao,2020-2021,ner_shs,total,41.22,PSY 2022 Table 10.3b,False
+XI - Davao Region,2014-2015,nat_g10_english,total,48.89,PSY 2019 Table 10.9,False
+XI - Davao Region,2014-2015,nat_g10_mathematics,total,50.54,PSY 2019 Table 10.9,False
+XI - Davao Region,2014-2015,nat_g10_overall,total,51.57,PSY 2019 Table 10.9,False
+XI - Davao Region,2014-2015,nat_g10_science,total,49.92,PSY 2019 Table 10.9,False
+XI - Davao Region,2014-2015,nat_g6_english,total,76.67,PSY 2019 Table 10.8,False
+XI - Davao Region,2014-2015,nat_g6_mathematics,total,74.56,PSY 2019 Table 10.8,False
+XI - Davao Region,2014-2015,nat_g6_overall,total,73.73,PSY 2019 Table 10.8,False
+XI - Davao Region,2014-2015,nat_g6_science,total,73.7,PSY 2019 Table 10.8,False
+XI - Davao Region,2015-2016,csr_elementary,female,95.37,PSY 2019 Table 10.4,False
+XI - Davao Region,2015-2016,csr_elementary,male,87.38,PSY 2019 Table 10.4,False
+XI - Davao Region,2015-2016,csr_elementary,total,91.12,PSY 2019 Table 10.4,False
+XI - Davao Region,2015-2016,csr_jhs,female,84.42,PSY 2019 Table 10.5,False
+XI - Davao Region,2015-2016,csr_jhs,male,75.4,PSY 2019 Table 10.5,False
+XI - Davao Region,2015-2016,csr_jhs,total,79.95,PSY 2019 Table 10.5,False
+XI - Davao Region,2015-2016,nat_g6_english,total,38.34,PSY 2019 Table 10.8,False
+XI - Davao Region,2015-2016,nat_g6_mathematics,total,36.04,PSY 2019 Table 10.8,False
+XI - Davao Region,2015-2016,nat_g6_overall,total,39.4,PSY 2019 Table 10.8,False
+XI - Davao Region,2015-2016,nat_g6_science,total,35.04,PSY 2019 Table 10.8,False
+XI - Davao Region,2016-2017,csr_elementary,female,96.06,PSY 2019 Table 10.4,False
+XI - Davao Region,2016-2017,csr_elementary,male,90.13,PSY 2019 Table 10.4,False
+XI - Davao Region,2016-2017,csr_elementary,total,92.93,PSY 2019 Table 10.4,False
+XI - Davao Region,2016-2017,csr_jhs,female,85.03,PSY 2019 Table 10.5,False
+XI - Davao Region,2016-2017,csr_jhs,male,76.54,PSY 2019 Table 10.5,False
+XI - Davao Region,2016-2017,csr_jhs,total,80.87,PSY 2019 Table 10.5,False
+XI - Davao Region,2016-2017,nat_g10_english,total,45.85,PSY 2019 Table 10.9,False
+XI - Davao Region,2016-2017,nat_g10_mathematics,total,36.53,PSY 2019 Table 10.9,False
+XI - Davao Region,2016-2017,nat_g10_overall,total,43.74,PSY 2019 Table 10.9,False
+XI - Davao Region,2016-2017,nat_g10_science,total,35.34,PSY 2019 Table 10.9,False
+XI - Davao Region,2016-2017,nat_g6_english,total,37.28,PSY 2019 Table 10.8,False
+XI - Davao Region,2016-2017,nat_g6_mathematics,total,33.87,PSY 2019 Table 10.8,False
+XI - Davao Region,2016-2017,nat_g6_overall,total,36.9,PSY 2019 Table 10.8,False
+XI - Davao Region,2016-2017,nat_g6_science,total,29.16,PSY 2019 Table 10.8,False
+XI - Davao Region,2016-2017,ner_elementary,female,100.2,PSY 2019 Table 10.2,False
+XI - Davao Region,2016-2017,ner_elementary,male,99.92,PSY 2019 Table 10.2,False
+XI - Davao Region,2016-2017,ner_elementary,total,100.06,PSY 2019 Table 10.2,False
+XI - Davao Region,2016-2017,ner_jhs,female,77.38,PSY 2019 Table 10.3a,False
+XI - Davao Region,2016-2017,ner_jhs,male,64.16,PSY 2019 Table 10.3a,False
+XI - Davao Region,2016-2017,ner_jhs,total,70.57,PSY 2019 Table 10.3a,False
+XI - Davao Region,2016-2017,ner_shs,female,37.03,PSY 2019 Table 10.3b,False
+XI - Davao Region,2016-2017,ner_shs,male,23.54,PSY 2019 Table 10.3b,False
+XI - Davao Region,2016-2017,ner_shs,total,30.11,PSY 2019 Table 10.3b,False
+XI - Davao Region,2017-2018,csr_elementary,female,95.91,PSY 2022 Table 10.4,False
+XI - Davao Region,2017-2018,csr_elementary,male,91.08,PSY 2022 Table 10.4,False
+XI - Davao Region,2017-2018,csr_elementary,total,93.37,PSY 2022 Table 10.4,False
+XI - Davao Region,2017-2018,csr_jhs,female,85.36,PSY 2022 Table 10.5,False
+XI - Davao Region,2017-2018,csr_jhs,male,77.59,PSY 2022 Table 10.5,False
+XI - Davao Region,2017-2018,csr_jhs,total,81.53,PSY 2022 Table 10.5,False
+XI - Davao Region,2017-2018,ner_elementary,female,97.19,PSY 2022 Table 10.2b,False
+XI - Davao Region,2017-2018,ner_elementary,male,96.59,PSY 2022 Table 10.2b,False
+XI - Davao Region,2017-2018,ner_elementary,total,96.88,PSY 2022 Table 10.2b,False
+XI - Davao Region,2017-2018,ner_jhs,female,80.6,PSY 2022 Table 10.3a,False
+XI - Davao Region,2017-2018,ner_jhs,male,68.28,PSY 2022 Table 10.3a,False
+XI - Davao Region,2017-2018,ner_jhs,total,74.27,PSY 2022 Table 10.3a,False
+XI - Davao Region,2017-2018,ner_shs,female,45.8,PSY 2022 Table 10.3b,False
+XI - Davao Region,2017-2018,ner_shs,male,31.09,PSY 2022 Table 10.3b,False
+XI - Davao Region,2017-2018,ner_shs,total,38.26,PSY 2022 Table 10.3b,False
+XI - Davao Region,2018-2019,csr_elementary,female,99.48,PSY 2022 Table 10.4,False
+XI - Davao Region,2018-2019,csr_elementary,male,94.33,PSY 2022 Table 10.4,False
+XI - Davao Region,2018-2019,csr_elementary,total,97.09,PSY 2022 Table 10.4,False
+XI - Davao Region,2018-2019,csr_jhs,female,90.77,PSY 2022 Table 10.5,False
+XI - Davao Region,2018-2019,csr_jhs,male,79.64,PSY 2022 Table 10.5,False
+XI - Davao Region,2018-2019,csr_jhs,total,85.22,PSY 2022 Table 10.5,False
+XI - Davao Region,2018-2019,ner_elementary,female,95.76,PSY 2022 Table 10.2b,False
+XI - Davao Region,2018-2019,ner_elementary,male,95.47,PSY 2022 Table 10.2b,False
+XI - Davao Region,2018-2019,ner_elementary,total,95.61,PSY 2022 Table 10.2b,False
+XI - Davao Region,2018-2019,ner_jhs,female,87.76,PSY 2022 Table 10.3a,False
+XI - Davao Region,2018-2019,ner_jhs,male,77.01,PSY 2022 Table 10.3a,False
+XI - Davao Region,2018-2019,ner_jhs,total,82.25,PSY 2022 Table 10.3a,False
+XI - Davao Region,2018-2019,ner_shs,female,53.9,PSY 2022 Table 10.3b,False
+XI - Davao Region,2018-2019,ner_shs,male,37.99,PSY 2022 Table 10.3b,False
+XI - Davao Region,2018-2019,ner_shs,total,45.74,PSY 2022 Table 10.3b,False
+XI - Davao Region,2019-2020,csr_elementary,female,98.18,PSY 2022 Table 10.4,False
+XI - Davao Region,2019-2020,csr_elementary,male,94.1,PSY 2022 Table 10.4,False
+XI - Davao Region,2019-2020,csr_elementary,total,96.09,PSY 2022 Table 10.4,False
+XI - Davao Region,2019-2020,csr_jhs,female,87.94,PSY 2022 Table 10.5,False
+XI - Davao Region,2019-2020,csr_jhs,male,78.05,PSY 2022 Table 10.5,False
+XI - Davao Region,2019-2020,csr_jhs,total,82.99,PSY 2022 Table 10.5,False
+XI - Davao Region,2019-2020,ner_elementary,female,94.63,PSY 2022 Table 10.2b,False
+XI - Davao Region,2019-2020,ner_elementary,male,93.15,PSY 2022 Table 10.2b,False
+XI - Davao Region,2019-2020,ner_elementary,total,93.87,PSY 2022 Table 10.2b,False
+XI - Davao Region,2019-2020,ner_jhs,female,90.98,PSY 2022 Table 10.3a,False
+XI - Davao Region,2019-2020,ner_jhs,male,80.15,PSY 2022 Table 10.3a,False
+XI - Davao Region,2019-2020,ner_jhs,total,85.44,PSY 2022 Table 10.3a,False
+XI - Davao Region,2019-2020,ner_shs,female,49.67,PSY 2022 Table 10.3b,False
+XI - Davao Region,2019-2020,ner_shs,male,33.81,PSY 2022 Table 10.3b,False
+XI - Davao Region,2019-2020,ner_shs,total,41.53,PSY 2022 Table 10.3b,False
+XI - Davao Region,2020-2021,csr_elementary,female,77.09,PSY 2022 Table 10.4,False
+XI - Davao Region,2020-2021,csr_elementary,male,71.44,PSY 2022 Table 10.4,False
+XI - Davao Region,2020-2021,csr_elementary,total,74.15,PSY 2022 Table 10.4,False
+XI - Davao Region,2020-2021,csr_jhs,female,79.89,PSY 2022 Table 10.5,False
+XI - Davao Region,2020-2021,csr_jhs,male,71.32,PSY 2022 Table 10.5,False
+XI - Davao Region,2020-2021,csr_jhs,total,75.58,PSY 2022 Table 10.5,False
+XI - Davao Region,2020-2021,ner_elementary,female,87.11,PSY 2022 Table 10.2b,False
+XI - Davao Region,2020-2021,ner_elementary,male,85.47,PSY 2022 Table 10.2b,False
+XI - Davao Region,2020-2021,ner_elementary,total,86.27,PSY 2022 Table 10.2b,False
+XI - Davao Region,2020-2021,ner_jhs,female,86.94,PSY 2022 Table 10.3a,False
+XI - Davao Region,2020-2021,ner_jhs,male,76.63,PSY 2022 Table 10.3a,False
+XI - Davao Region,2020-2021,ner_jhs,total,81.67,PSY 2022 Table 10.3a,False
+XI - Davao Region,2020-2021,ner_shs,female,51.68,PSY 2022 Table 10.3b,False
+XI - Davao Region,2020-2021,ner_shs,male,35.35,PSY 2022 Table 10.3b,False
+XI - Davao Region,2020-2021,ner_shs,total,43.3,PSY 2022 Table 10.3b,False
+XII - SOCCSKSARGEN,2014-2015,nat_g10_english,total,49.32,PSY 2019 Table 10.9,False
+XII - SOCCSKSARGEN,2014-2015,nat_g10_mathematics,total,54.61,PSY 2019 Table 10.9,False
+XII - SOCCSKSARGEN,2014-2015,nat_g10_overall,total,52.44,PSY 2019 Table 10.9,False
+XII - SOCCSKSARGEN,2014-2015,nat_g10_science,total,50.59,PSY 2019 Table 10.9,False
+XII - SOCCSKSARGEN,2014-2015,nat_g6_english,total,78.43,PSY 2019 Table 10.8,False
+XII - SOCCSKSARGEN,2014-2015,nat_g6_mathematics,total,78.7,PSY 2019 Table 10.8,False
+XII - SOCCSKSARGEN,2014-2015,nat_g6_overall,total,76.12,PSY 2019 Table 10.8,False
+XII - SOCCSKSARGEN,2014-2015,nat_g6_science,total,75.03,PSY 2019 Table 10.8,False
+XII - SOCCSKSARGEN,2015-2016,csr_elementary,female,88.74,PSY 2019 Table 10.4,False
+XII - SOCCSKSARGEN,2015-2016,csr_elementary,male,81.95,PSY 2019 Table 10.4,False
+XII - SOCCSKSARGEN,2015-2016,csr_elementary,total,85.18,PSY 2019 Table 10.4,False
+XII - SOCCSKSARGEN,2015-2016,csr_jhs,female,80.51,PSY 2019 Table 10.5,False
+XII - SOCCSKSARGEN,2015-2016,csr_jhs,male,74.18,PSY 2019 Table 10.5,False
+XII - SOCCSKSARGEN,2015-2016,csr_jhs,total,77.38,PSY 2019 Table 10.5,False
+XII - SOCCSKSARGEN,2015-2016,nat_g10_english,total,45.78,PSY 2019 Table 10.9,False
+XII - SOCCSKSARGEN,2015-2016,nat_g10_mathematics,total,33.01,PSY 2019 Table 10.9,False
+XII - SOCCSKSARGEN,2015-2016,nat_g10_overall,total,41.23,PSY 2019 Table 10.9,False
+XII - SOCCSKSARGEN,2015-2016,nat_g10_science,total,30.69,PSY 2019 Table 10.9,False
+XII - SOCCSKSARGEN,2015-2016,nat_g6_english,total,45.21,PSY 2019 Table 10.8,False
+XII - SOCCSKSARGEN,2015-2016,nat_g6_mathematics,total,46.12,PSY 2019 Table 10.8,False
+XII - SOCCSKSARGEN,2015-2016,nat_g6_overall,total,44.94,PSY 2019 Table 10.8,False
+XII - SOCCSKSARGEN,2015-2016,nat_g6_science,total,41.28,PSY 2019 Table 10.8,False
+XII - SOCCSKSARGEN,2016-2017,csr_elementary,female,89.51,PSY 2019 Table 10.4,False
+XII - SOCCSKSARGEN,2016-2017,csr_elementary,male,83.66,PSY 2019 Table 10.4,False
+XII - SOCCSKSARGEN,2016-2017,csr_elementary,total,86.44,PSY 2019 Table 10.4,False
+XII - SOCCSKSARGEN,2016-2017,csr_jhs,female,79.37,PSY 2019 Table 10.5,False
+XII - SOCCSKSARGEN,2016-2017,csr_jhs,male,73.24,PSY 2019 Table 10.5,False
+XII - SOCCSKSARGEN,2016-2017,csr_jhs,total,76.37,PSY 2019 Table 10.5,False
+XII - SOCCSKSARGEN,2016-2017,nat_g10_english,total,42.79,PSY 2019 Table 10.9,False
+XII - SOCCSKSARGEN,2016-2017,nat_g10_mathematics,total,36.48,PSY 2019 Table 10.9,False
+XII - SOCCSKSARGEN,2016-2017,nat_g10_overall,total,41.62,PSY 2019 Table 10.9,False
+XII - SOCCSKSARGEN,2016-2017,nat_g10_science,total,33.99,PSY 2019 Table 10.9,False
+XII - SOCCSKSARGEN,2016-2017,nat_g6_english,total,38.6,PSY 2019 Table 10.8,False
+XII - SOCCSKSARGEN,2016-2017,nat_g6_mathematics,total,38.17,PSY 2019 Table 10.8,False
+XII - SOCCSKSARGEN,2016-2017,nat_g6_overall,total,38.25,PSY 2019 Table 10.8,False
+XII - SOCCSKSARGEN,2016-2017,nat_g6_science,total,31.62,PSY 2019 Table 10.8,False
+XII - SOCCSKSARGEN,2016-2017,ner_elementary,female,93.53,PSY 2019 Table 10.2,False
+XII - SOCCSKSARGEN,2016-2017,ner_elementary,male,93.07,PSY 2019 Table 10.2,False
+XII - SOCCSKSARGEN,2016-2017,ner_elementary,total,93.3,PSY 2019 Table 10.2,False
+XII - SOCCSKSARGEN,2016-2017,ner_jhs,female,71.36,PSY 2019 Table 10.3a,False
+XII - SOCCSKSARGEN,2016-2017,ner_jhs,male,58.99,PSY 2019 Table 10.3a,False
+XII - SOCCSKSARGEN,2016-2017,ner_jhs,total,65.0,PSY 2019 Table 10.3a,False
+XII - SOCCSKSARGEN,2016-2017,ner_shs,female,33.12,PSY 2019 Table 10.3b,False
+XII - SOCCSKSARGEN,2016-2017,ner_shs,male,21.02,PSY 2019 Table 10.3b,False
+XII - SOCCSKSARGEN,2016-2017,ner_shs,total,26.9,PSY 2019 Table 10.3b,False
+XII - SOCCSKSARGEN,2017-2018,csr_elementary,female,95.27,PSY 2022 Table 10.4,False
+XII - SOCCSKSARGEN,2017-2018,csr_elementary,male,90.39,PSY 2022 Table 10.4,False
+XII - SOCCSKSARGEN,2017-2018,csr_elementary,total,92.72,PSY 2022 Table 10.4,False
+XII - SOCCSKSARGEN,2017-2018,csr_jhs,female,84.6,PSY 2022 Table 10.5,False
+XII - SOCCSKSARGEN,2017-2018,csr_jhs,male,77.91,PSY 2022 Table 10.5,False
+XII - SOCCSKSARGEN,2017-2018,csr_jhs,total,81.31,PSY 2022 Table 10.5,False
+XII - SOCCSKSARGEN,2017-2018,ner_elementary,female,92.3,PSY 2022 Table 10.2b,False
+XII - SOCCSKSARGEN,2017-2018,ner_elementary,male,91.44,PSY 2022 Table 10.2b,False
+XII - SOCCSKSARGEN,2017-2018,ner_elementary,total,91.86,PSY 2022 Table 10.2b,False
+XII - SOCCSKSARGEN,2017-2018,ner_jhs,female,74.2,PSY 2022 Table 10.3a,False
+XII - SOCCSKSARGEN,2017-2018,ner_jhs,male,62.26,PSY 2022 Table 10.3a,False
+XII - SOCCSKSARGEN,2017-2018,ner_jhs,total,68.08,PSY 2022 Table 10.3a,False
+XII - SOCCSKSARGEN,2017-2018,ner_shs,female,42.84,PSY 2022 Table 10.3b,False
+XII - SOCCSKSARGEN,2017-2018,ner_shs,male,29.22,PSY 2022 Table 10.3b,False
+XII - SOCCSKSARGEN,2017-2018,ner_shs,total,35.84,PSY 2022 Table 10.3b,False
+XII - SOCCSKSARGEN,2018-2019,csr_elementary,female,97.47,PSY 2022 Table 10.4,False
+XII - SOCCSKSARGEN,2018-2019,csr_elementary,male,92.35,PSY 2022 Table 10.4,False
+XII - SOCCSKSARGEN,2018-2019,csr_elementary,total,94.81,PSY 2022 Table 10.4,False
+XII - SOCCSKSARGEN,2018-2019,csr_jhs,female,87.32,PSY 2022 Table 10.5,False
+XII - SOCCSKSARGEN,2018-2019,csr_jhs,male,78.53,PSY 2022 Table 10.5,False
+XII - SOCCSKSARGEN,2018-2019,csr_jhs,total,82.98,PSY 2022 Table 10.5,False
+XII - SOCCSKSARGEN,2018-2019,ner_elementary,female,92.1,PSY 2022 Table 10.2b,False
+XII - SOCCSKSARGEN,2018-2019,ner_elementary,male,91.98,PSY 2022 Table 10.2b,False
+XII - SOCCSKSARGEN,2018-2019,ner_elementary,total,92.04,PSY 2022 Table 10.2b,False
+XII - SOCCSKSARGEN,2018-2019,ner_jhs,female,80.14,PSY 2022 Table 10.3a,False
+XII - SOCCSKSARGEN,2018-2019,ner_jhs,male,69.11,PSY 2022 Table 10.3a,False
+XII - SOCCSKSARGEN,2018-2019,ner_jhs,total,74.49,PSY 2022 Table 10.3a,False
+XII - SOCCSKSARGEN,2018-2019,ner_shs,female,48.58,PSY 2022 Table 10.3b,False
+XII - SOCCSKSARGEN,2018-2019,ner_shs,male,34.83,PSY 2022 Table 10.3b,False
+XII - SOCCSKSARGEN,2018-2019,ner_shs,total,41.5,PSY 2022 Table 10.3b,False
+XII - SOCCSKSARGEN,2019-2020,csr_elementary,female,98.11,PSY 2022 Table 10.4,False
+XII - SOCCSKSARGEN,2019-2020,csr_elementary,male,94.57,PSY 2022 Table 10.4,False
+XII - SOCCSKSARGEN,2019-2020,csr_elementary,total,96.28,PSY 2022 Table 10.4,False
+XII - SOCCSKSARGEN,2019-2020,csr_jhs,female,87.8,PSY 2022 Table 10.5,False
+XII - SOCCSKSARGEN,2019-2020,csr_jhs,male,78.96,PSY 2022 Table 10.5,False
+XII - SOCCSKSARGEN,2019-2020,csr_jhs,total,83.42,PSY 2022 Table 10.5,False
+XII - SOCCSKSARGEN,2019-2020,ner_elementary,female,92.68,PSY 2022 Table 10.2b,False
+XII - SOCCSKSARGEN,2019-2020,ner_elementary,male,91.82,PSY 2022 Table 10.2b,False
+XII - SOCCSKSARGEN,2019-2020,ner_elementary,total,92.24,PSY 2022 Table 10.2b,False
+XII - SOCCSKSARGEN,2019-2020,ner_jhs,female,81.29,PSY 2022 Table 10.3a,False
+XII - SOCCSKSARGEN,2019-2020,ner_jhs,male,70.7,PSY 2022 Table 10.3a,False
+XII - SOCCSKSARGEN,2019-2020,ner_jhs,total,75.89,PSY 2022 Table 10.3a,False
+XII - SOCCSKSARGEN,2019-2020,ner_shs,female,44.41,PSY 2022 Table 10.3b,False
+XII - SOCCSKSARGEN,2019-2020,ner_shs,male,30.88,PSY 2022 Table 10.3b,False
+XII - SOCCSKSARGEN,2019-2020,ner_shs,total,37.45,PSY 2022 Table 10.3b,False
+XII - SOCCSKSARGEN,2020-2021,csr_elementary,female,89.08,PSY 2022 Table 10.4,False
+XII - SOCCSKSARGEN,2020-2021,csr_elementary,male,86.03,PSY 2022 Table 10.4,False
+XII - SOCCSKSARGEN,2020-2021,csr_elementary,total,87.51,PSY 2022 Table 10.4,False
+XII - SOCCSKSARGEN,2020-2021,csr_jhs,female,86.94,PSY 2022 Table 10.5,False
+XII - SOCCSKSARGEN,2020-2021,csr_jhs,male,80.03,PSY 2022 Table 10.5,False
+XII - SOCCSKSARGEN,2020-2021,csr_jhs,total,83.51,PSY 2022 Table 10.5,False
+XII - SOCCSKSARGEN,2020-2021,ner_elementary,female,89.17,PSY 2022 Table 10.2b,False
+XII - SOCCSKSARGEN,2020-2021,ner_elementary,male,88.31,PSY 2022 Table 10.2b,False
+XII - SOCCSKSARGEN,2020-2021,ner_elementary,total,88.73,PSY 2022 Table 10.2b,False
+XII - SOCCSKSARGEN,2020-2021,ner_jhs,female,82.08,PSY 2022 Table 10.3a,False
+XII - SOCCSKSARGEN,2020-2021,ner_jhs,male,72.54,PSY 2022 Table 10.3a,False
+XII - SOCCSKSARGEN,2020-2021,ner_jhs,total,77.23,PSY 2022 Table 10.3a,False
+XII - SOCCSKSARGEN,2020-2021,ner_shs,female,48.31,PSY 2022 Table 10.3b,False
+XII - SOCCSKSARGEN,2020-2021,ner_shs,male,33.21,PSY 2022 Table 10.3b,False
+XII - SOCCSKSARGEN,2020-2021,ner_shs,total,40.54,PSY 2022 Table 10.3b,False
+XIII - Caraga,2014-2015,nat_g10_english,total,59.45,PSY 2019 Table 10.9,False
+XIII - Caraga,2014-2015,nat_g10_mathematics,total,67.79,PSY 2019 Table 10.9,False
+XIII - Caraga,2014-2015,nat_g10_overall,total,61.4,PSY 2019 Table 10.9,False
+XIII - Caraga,2014-2015,nat_g10_science,total,61.16,PSY 2019 Table 10.9,False
+XIII - Caraga,2014-2015,nat_g6_english,total,82.15,PSY 2019 Table 10.8,False
+XIII - Caraga,2014-2015,nat_g6_mathematics,total,83.39,PSY 2019 Table 10.8,False
+XIII - Caraga,2014-2015,nat_g6_overall,total,79.58,PSY 2019 Table 10.8,False
+XIII - Caraga,2014-2015,nat_g6_science,total,78.42,PSY 2019 Table 10.8,False
+XIII - Caraga,2015-2016,csr_elementary,female,89.94,PSY 2019 Table 10.4,False
+XIII - Caraga,2015-2016,csr_elementary,male,84.05,PSY 2019 Table 10.4,False
+XIII - Caraga,2015-2016,csr_elementary,total,86.82,PSY 2019 Table 10.4,False
+XIII - Caraga,2015-2016,csr_jhs,female,80.36,PSY 2019 Table 10.5,False
+XIII - Caraga,2015-2016,csr_jhs,male,73.62,PSY 2019 Table 10.5,False
+XIII - Caraga,2015-2016,csr_jhs,total,77.0,PSY 2019 Table 10.5,False
+XIII - Caraga,2015-2016,nat_g6_english,total,47.77,PSY 2019 Table 10.8,False
+XIII - Caraga,2015-2016,nat_g6_mathematics,total,43.99,PSY 2019 Table 10.8,False
+XIII - Caraga,2015-2016,nat_g6_overall,total,47.9,PSY 2019 Table 10.8,False
+XIII - Caraga,2015-2016,nat_g6_science,total,41.87,PSY 2019 Table 10.8,False
+XIII - Caraga,2016-2017,csr_elementary,female,94.7,PSY 2019 Table 10.4,False
+XIII - Caraga,2016-2017,csr_elementary,male,90.95,PSY 2019 Table 10.4,False
+XIII - Caraga,2016-2017,csr_elementary,total,92.73,PSY 2019 Table 10.4,False
+XIII - Caraga,2016-2017,csr_jhs,female,81.78,PSY 2019 Table 10.5,False
+XIII - Caraga,2016-2017,csr_jhs,male,76.51,PSY 2019 Table 10.5,False
+XIII - Caraga,2016-2017,csr_jhs,total,79.16,PSY 2019 Table 10.5,False
+XIII - Caraga,2016-2017,nat_g10_english,total,45.27,PSY 2019 Table 10.9,False
+XIII - Caraga,2016-2017,nat_g10_mathematics,total,39.02,PSY 2019 Table 10.9,False
+XIII - Caraga,2016-2017,nat_g10_overall,total,43.61,PSY 2019 Table 10.9,False
+XIII - Caraga,2016-2017,nat_g10_science,total,36.5,PSY 2019 Table 10.9,False
+XIII - Caraga,2016-2017,nat_g6_english,total,48.39,PSY 2019 Table 10.8,False
+XIII - Caraga,2016-2017,nat_g6_mathematics,total,40.17,PSY 2019 Table 10.8,False
+XIII - Caraga,2016-2017,nat_g6_overall,total,45.39,PSY 2019 Table 10.8,False
+XIII - Caraga,2016-2017,nat_g6_science,total,35.35,PSY 2019 Table 10.8,False
+XIII - Caraga,2016-2017,ner_elementary,female,96.65,PSY 2019 Table 10.2,False
+XIII - Caraga,2016-2017,ner_elementary,male,99.0,PSY 2019 Table 10.2,False
+XIII - Caraga,2016-2017,ner_elementary,total,97.85,PSY 2019 Table 10.2,False
+XIII - Caraga,2016-2017,ner_jhs,female,76.97,PSY 2019 Table 10.3a,False
+XIII - Caraga,2016-2017,ner_jhs,male,65.5,PSY 2019 Table 10.3a,False
+XIII - Caraga,2016-2017,ner_jhs,total,71.07,PSY 2019 Table 10.3a,False
+XIII - Caraga,2016-2017,ner_shs,female,34.25,PSY 2019 Table 10.3b,False
+XIII - Caraga,2016-2017,ner_shs,male,22.25,PSY 2019 Table 10.3b,False
+XIII - Caraga,2016-2017,ner_shs,total,28.04,PSY 2019 Table 10.3b,False
+XIII - Caraga,2017-2018,csr_elementary,female,95.13,PSY 2022 Table 10.4,False
+XIII - Caraga,2017-2018,csr_elementary,male,89.72,PSY 2022 Table 10.4,False
+XIII - Caraga,2017-2018,csr_elementary,total,92.27,PSY 2022 Table 10.4,False
+XIII - Caraga,2017-2018,csr_jhs,female,86.68,PSY 2022 Table 10.5,False
+XIII - Caraga,2017-2018,csr_jhs,male,81.99,PSY 2022 Table 10.5,False
+XIII - Caraga,2017-2018,csr_jhs,total,84.36,PSY 2022 Table 10.5,False
+XIII - Caraga,2017-2018,ner_elementary,female,95.07,PSY 2022 Table 10.2b,False
+XIII - Caraga,2017-2018,ner_elementary,male,96.69,PSY 2022 Table 10.2b,False
+XIII - Caraga,2017-2018,ner_elementary,total,95.89,PSY 2022 Table 10.2b,False
+XIII - Caraga,2017-2018,ner_jhs,female,79.83,PSY 2022 Table 10.3a,False
+XIII - Caraga,2017-2018,ner_jhs,male,69.5,PSY 2022 Table 10.3a,False
+XIII - Caraga,2017-2018,ner_jhs,total,74.54,PSY 2022 Table 10.3a,False
+XIII - Caraga,2017-2018,ner_shs,female,45.02,PSY 2022 Table 10.3b,False
+XIII - Caraga,2017-2018,ner_shs,male,31.67,PSY 2022 Table 10.3b,False
+XIII - Caraga,2017-2018,ner_shs,total,38.11,PSY 2022 Table 10.3b,False
+XIII - Caraga,2018-2019,csr_elementary,female,98.17,PSY 2022 Table 10.4,False
+XIII - Caraga,2018-2019,csr_elementary,male,93.43,PSY 2022 Table 10.4,False
+XIII - Caraga,2018-2019,csr_elementary,total,95.69,PSY 2022 Table 10.4,False
+XIII - Caraga,2018-2019,csr_jhs,female,90.8,PSY 2022 Table 10.5,False
+XIII - Caraga,2018-2019,csr_jhs,male,82.61,PSY 2022 Table 10.5,False
+XIII - Caraga,2018-2019,csr_jhs,total,86.67,PSY 2022 Table 10.5,False
+XIII - Caraga,2018-2019,ner_elementary,female,93.68,PSY 2022 Table 10.2b,False
+XIII - Caraga,2018-2019,ner_elementary,male,95.76,PSY 2022 Table 10.2b,False
+XIII - Caraga,2018-2019,ner_elementary,total,94.74,PSY 2022 Table 10.2b,False
+XIII - Caraga,2018-2019,ner_jhs,female,84.84,PSY 2022 Table 10.3a,False
+XIII - Caraga,2018-2019,ner_jhs,male,76.74,PSY 2022 Table 10.3a,False
+XIII - Caraga,2018-2019,ner_jhs,total,80.7,PSY 2022 Table 10.3a,False
+XIII - Caraga,2018-2019,ner_shs,female,51.42,PSY 2022 Table 10.3b,False
+XIII - Caraga,2018-2019,ner_shs,male,37.76,PSY 2022 Table 10.3b,False
+XIII - Caraga,2018-2019,ner_shs,total,44.36,PSY 2022 Table 10.3b,False
+XIII - Caraga,2019-2020,csr_elementary,female,97.62,PSY 2022 Table 10.4,False
+XIII - Caraga,2019-2020,csr_elementary,male,95.2,PSY 2022 Table 10.4,False
+XIII - Caraga,2019-2020,csr_elementary,total,96.36,PSY 2022 Table 10.4,False
+XIII - Caraga,2019-2020,csr_jhs,female,88.19,PSY 2022 Table 10.5,False
+XIII - Caraga,2019-2020,csr_jhs,male,82.01,PSY 2022 Table 10.5,False
+XIII - Caraga,2019-2020,csr_jhs,total,85.06,PSY 2022 Table 10.5,False
+XIII - Caraga,2019-2020,ner_elementary,female,94.2,PSY 2022 Table 10.2b,False
+XIII - Caraga,2019-2020,ner_elementary,male,95.46,PSY 2022 Table 10.2b,False
+XIII - Caraga,2019-2020,ner_elementary,total,94.84,PSY 2022 Table 10.2b,False
+XIII - Caraga,2019-2020,ner_jhs,female,85.99,PSY 2022 Table 10.3a,False
+XIII - Caraga,2019-2020,ner_jhs,male,78.54,PSY 2022 Table 10.3a,False
+XIII - Caraga,2019-2020,ner_jhs,total,82.2,PSY 2022 Table 10.3a,False
+XIII - Caraga,2019-2020,ner_shs,female,47.7,PSY 2022 Table 10.3b,False
+XIII - Caraga,2019-2020,ner_shs,male,34.27,PSY 2022 Table 10.3b,False
+XIII - Caraga,2019-2020,ner_shs,total,40.77,PSY 2022 Table 10.3b,False
+XIII - Caraga,2020-2021,csr_elementary,female,94.72,PSY 2022 Table 10.4,False
+XIII - Caraga,2020-2021,csr_elementary,male,93.19,PSY 2022 Table 10.4,False
+XIII - Caraga,2020-2021,csr_elementary,total,93.93,PSY 2022 Table 10.4,False
+XIII - Caraga,2020-2021,csr_jhs,female,93.46,PSY 2022 Table 10.5,False
+XIII - Caraga,2020-2021,csr_jhs,male,88.66,PSY 2022 Table 10.5,False
+XIII - Caraga,2020-2021,csr_jhs,total,91.02,PSY 2022 Table 10.5,False
+XIII - Caraga,2020-2021,ner_elementary,female,91.18,PSY 2022 Table 10.2b,False
+XIII - Caraga,2020-2021,ner_elementary,male,92.86,PSY 2022 Table 10.2b,False
+XIII - Caraga,2020-2021,ner_elementary,total,92.04,PSY 2022 Table 10.2b,False
+XIII - Caraga,2020-2021,ner_jhs,female,87.29,PSY 2022 Table 10.3a,False
+XIII - Caraga,2020-2021,ner_jhs,male,81.55,PSY 2022 Table 10.3a,False
+XIII - Caraga,2020-2021,ner_jhs,total,84.38,PSY 2022 Table 10.3a,False
+XIII - Caraga,2020-2021,ner_shs,female,53.98,PSY 2022 Table 10.3b,False
+XIII - Caraga,2020-2021,ner_shs,male,38.82,PSY 2022 Table 10.3b,False
+XIII - Caraga,2020-2021,ner_shs,total,46.17,PSY 2022 Table 10.3b,False

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+data/interim/
+.Rhistory
+.RData
+.DS_Store

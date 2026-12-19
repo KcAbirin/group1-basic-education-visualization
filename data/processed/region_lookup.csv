@@ -1,0 +1,18 @@
+region,short_name,island_group,color
+NCR,NCR,Luzon,#0F9D8F
+CAR,CAR,Luzon,#E9A23B
+I - Ilocos Region,Ilocos,Luzon,#6C5CE7
+II - Cagayan Valley,Cagayan Valley,Luzon,#D1495B
+III - Central Luzon,Central Luzon,Luzon,#2E86AB
+IV-A CALABARZON,CALABARZON,Luzon,#7A9E3E
+MIMAROPA,MIMAROPA,Luzon,#B5651D
+V - Bicol Region,Bicol,Luzon,#8E44AD
+VI - Western Visayas,Western Visayas,Visayas,#0F9D8F
+VII - Central Visayas,Central Visayas,Visayas,#E9A23B
+VIII - Eastern Visayas,Eastern Visayas,Visayas,#6C5CE7
+IX - Zamboanga Peninsula,Zamboanga Pen.,Mindanao,#0F9D8F
+X - Northern Mindanao,Northern Mindanao,Mindanao,#E9A23B
+XI - Davao Region,Davao,Mindanao,#6C5CE7
+XII - SOCCSKSARGEN,SOCCSKSARGEN,Mindanao,#D1495B
+XIII - Caraga,Caraga,Mindanao,#2E86AB
+ARMM/BARMM,BARMM,Mindanao,#7A9E3E

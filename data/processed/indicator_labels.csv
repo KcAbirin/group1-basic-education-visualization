@@ -1,0 +1,14 @@
+column,label,short_label,group
+ner_elementary,Net enrolment rate: elementary,Elem. NER,Participation
+ner_jhs,Net enrolment rate: junior high school,JHS NER,Participation
+ner_shs,Net enrolment rate: senior high school,SHS NER,Participation
+csr_elementary,Cohort survival rate: elementary,Elem. survival,Retention
+csr_jhs,Cohort survival rate: junior high school,JHS survival,Retention
+nat_g6_overall,Grade 6 NAT: overall,G6 NAT overall,Achievement
+nat_g6_mathematics,Grade 6 NAT: mathematics,G6 math,Achievement
+nat_g6_english,Grade 6 NAT: English,G6 English,Achievement
+nat_g6_science,Grade 6 NAT: science,G6 science,Achievement
+nat_g10_overall,Grade 10 NAT: overall,G10 NAT overall,Achievement
+nat_g10_mathematics,Grade 10 NAT: mathematics,G10 math,Achievement
+nat_g10_english,Grade 10 NAT: English,G10 English,Achievement
+nat_g10_science,Grade 10 NAT: science,G10 science,Achievement
