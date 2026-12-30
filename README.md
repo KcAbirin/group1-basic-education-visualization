@@ -2,7 +2,8 @@
 
 **Visualization of Basic Education Participation, Retention and Achievement Indicators Across Philippine Regions Using ggplot2 and Seaborn**
 
-Group 1 · IT4D · MSU-IIT · ITD112 Data Visualization Techniques and ITD105 Big Data Analytics
+Group 1 · ITD112 Data Visualization Techniques and ITD105 Big Data Analytics
+
 Members: Kc Jane Abirin, Shirley Mae S. Derong, Manuel John R. Mabalod, Alsodais Manungering
 Instructor: Johnny Logronio Curaza
 
