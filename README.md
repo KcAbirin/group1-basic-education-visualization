@@ -4,7 +4,14 @@
 
 Group 1 · ITD112 Data Visualization Techniques and ITD105 Big Data Analytics
 
-Members: Kc Jane Abirin, Shirley Mae S. Derong, Manuel John R. Mabalod, Alsodais Manungering
+## Members
+
+| Full Name | Student ID | Section |
+|---|---|---|
+| Kc Jane Abirin | 2023-3771 | IT4D |
+| Shirley Mae S. Derong | 2023-0866 | IT4D |
+| Manuel John R. Mabalod | 2023 - 1271 | IT4D |
+| Alsodais Manungering | 2023- | IT4D |
 Instructor: Johnny Logronio Curaza
 
 ![Dashboard overview](docs/screenshots/01_overview.png)
