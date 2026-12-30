@@ -119,4 +119,4 @@ DepEd data published by the Philippine Statistics Authority: *2019 Philippine St
 
 ## Credits
 
-Group 1, IT4D, College of Computer Studies, MSU-IIT. Charts made with ggplot2 (Wickham, 2016), pheatmap (Kolde, 2019), Seaborn (Waskom, 2021) and pandas (McKinney, 2010). Dashboard built with Streamlit and Plotly.
+Charts made with ggplot2 (Wickham, 2016), pheatmap (Kolde, 2019), Seaborn (Waskom, 2021) and pandas (McKinney, 2010). Dashboard built with Streamlit and Plotly.
